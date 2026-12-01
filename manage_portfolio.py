@@ -26,8 +26,8 @@ STOP_LOSS_PCT = -15
 TAKE_PROFIT_PCT = 20
 MAX_POSITIONS = 10
 PER_STOCK_MAX = 1000000
-MIN_CASH_RATIO = 0.50  # 現金比率50%以上で新規買い
-MIN_SCORE_BUY = 70     # スコア70以上で買い候補
+MIN_CASH_RATIO = 0.30  # 現金比率30%以上で新規買い（シーズン2: 少し攻め寄り）
+MIN_SCORE_BUY = 65     # スコア65以上で買い候補（シーズン2: 仕様書・公開ルールに統一）
 MAX_BUY_PER_DAY = 2    # 1日最大2銘柄新規
 
 # ══════════════════════════════════════
@@ -141,8 +141,8 @@ def check_stop_loss_take_profit(pf):
             pf["cash"] += pos["current_price"] * pos["shares"]
             print(f"  🔴 損切り: {pos['name']} {pnl:.1f}%")
             
-        # 利確: +20%で半分売却
-        elif pnl >= TAKE_PROFIT_PCT:
+        # 利確: +20%で半分売却（1ポジションにつき1回だけ。シーズン1の連続利確バグ修正）
+        elif pnl >= TAKE_PROFIT_PCT and not pos.get("tp_done", False):
             sell_shares = pos["shares"] // 2
             if sell_shares > 0:
                 sells.append({
@@ -159,6 +159,7 @@ def check_stop_loss_take_profit(pf):
                 pf["cash"] += pos["current_price"] * sell_shares
                 pos["shares"] -= sell_shares
                 pos["cost"] = pos["buy_price"] * pos["shares"]
+                pos["tp_done"] = True  # 利確は1回だけ。以後はホールド（損切り判定は継続）
                 print(f"  🟢 利確: {pos['name']} {pnl:.1f}% → {sell_shares}株売却")
                 remaining.append(pos)
             else:
@@ -168,6 +169,40 @@ def check_stop_loss_take_profit(pf):
     
     pf["positions"] = remaining
     return sells
+
+
+def build_buy_reason(c, stocks_data):
+    """買付理由を詳しく文章化する（スコア内訳・チャート・業績・業界・市況）"""
+    d = c.get("score_detail") or {}
+    lines = []
+    lines.append(f"スコア{c['score']}点（配当{d.get('dividend', 0)}、PBR{d.get('pbr', 0)}、25日線乖離{d.get('ma_dev', 0)}、RSI{d.get('rsi', 0)}、PER{d.get('per', 0)}、テーマ{d.get('theme', 0)}）")
+    chart = f"株価 ¥{c['price']:,.0f}、25日線から{c['ma25_dev']:+.1f}%、RSI {c['rsi']}"
+    if c.get("chg_60d") is not None:
+        chart += f"、60日で{c['chg_60d']:+.1f}%"
+    lines.append("チャート: " + chart)
+    lines.append(f"指標: 配当利回り{c['dividend']}%、PBR{c['pbr']}、PER{c.get('per')}")
+    perf = []
+    if c.get("rev_growth") is not None:
+        perf.append(f"売上成長{c['rev_growth']:+.1f}%")
+    if c.get("earn_growth") is not None:
+        perf.append(f"増益率{c['earn_growth']:+.1f}%")
+    if c.get("profit_margin") is not None:
+        perf.append(f"利益率{c['profit_margin']:.1f}%")
+    if c.get("roe") is not None:
+        perf.append(f"ROE{c['roe']:.1f}%")
+    lines.append("業績: " + ("、".join(perf) if perf else "データなし（取得できず）"))
+    ind = f"業界: {c.get('sector', '')}"
+    if c.get("kokusaku"):
+        ind += f"（国策テーマ: {c['kokusaku']}）"
+    lines.append(ind)
+    nk = stocks_data.get("nikkei_price")
+    nchg = stocks_data.get("nikkei_1d_chg")
+    if nk:
+        if isinstance(nchg, (int, float)):
+            lines.append(f"市況: 日経平均 ¥{nk:,.0f}（前日比{nchg:+.2f}%）")
+        else:
+            lines.append(f"市況: 日経平均 ¥{nk:,.0f}")
+    return "\n".join(lines)
 
 
 def select_new_buys(pf, stocks_data):
@@ -211,16 +246,26 @@ def select_new_buys(pf, stocks_data):
         if price <= 0:
             continue
             
+        closes60 = s.get("closes_60d") or []
+        chg_60d = round((closes60[-1] / closes60[0] - 1) * 100, 1) if len(closes60) >= 2 and closes60[0] else None
         candidates.append({
             "code": code,
             "name": s.get("name", ""),
             "score": score,
+            "score_detail": s.get("score_detail"),
             "price": price,
             "dividend": div,
             "pbr": pbr,
+            "per": s.get("per"),
             "rsi": rsi,
             "sector": s.get("sector", ""),
+            "kokusaku": s.get("kokusaku", ""),
             "ma25_dev": round((price - (s.get("ma25", price) or price)) / ((s.get("ma25", price) or price) or 1) * 100, 1),
+            "chg_60d": chg_60d,
+            "rev_growth": s.get("rev_growth"),
+            "earn_growth": s.get("earn_growth"),
+            "profit_margin": s.get("profit_margin"),
+            "roe": s.get("roe"),
         })
     
     # スコア順にソート
@@ -263,7 +308,7 @@ def select_new_buys(pf, stocks_data):
             "shares": max_shares,
             "amount": invest_amount,
             "score": c["score"],
-            "reason": f"スコア{c['score']}。配当{c['dividend']}%。RSI{c['rsi']}。",
+            "reason": build_buy_reason(c, stocks_data),
             "type": buy_type
         }
         
@@ -280,7 +325,8 @@ def select_new_buys(pf, stocks_data):
             "thesis": buy_info["reason"],
             "stop_loss": round(c["price"] * (1 + STOP_LOSS_PCT / 100)),
             "take_profit": round(c["price"] * (1 + TAKE_PROFIT_PCT / 100)),
-            "type": buy_type
+            "type": buy_type,
+            "tp_done": False
         })
         
         pf["cash"] -= invest_amount
@@ -607,6 +653,12 @@ def main():
     stocks_data = {}
     if os.path.exists(STOCKS_PATH):
         stocks_data = load_json(STOCKS_PATH)
+
+    # スキャンデータの鮮度チェック（シーズン1の「止まったデータで運用し続けた」事故の対策）
+    scan_date = (stocks_data.get("updated_at", "")[:10]).replace("/", "-")
+    scan_fresh = (scan_date == TODAY)
+    if not scan_fresh:
+        print(f"⚠ スキャンデータが当日ではありません（updated_at={stocks_data.get('updated_at', 'なし')}）→ 売買判断スキップ")
     
     # 昨日のNAVエントリ取得
     daily_nav = pf.get("daily_nav", [])
@@ -618,7 +670,7 @@ def main():
     # ② 損切り・利確判定（株価が正常な時のみ）
     sells = []
     buys = []
-    if prices_ok:
+    if prices_ok and scan_fresh:
         print("\n📋 損切り・利確チェック...")
         sells = check_stop_loss_take_profit(pf)
         if not sells:
@@ -630,7 +682,7 @@ def main():
         if not buys:
             print("  → 新規買いなし")
     else:
-        print("\n⚠ 株価データに異常あり → 売買判断スキップ（安全モード）")
+        print("\n⚠ データ異常またはスキャン鮮度不足 → 売買判断スキップ（安全モード）")
     
     # ④ daily_nav更新
     update_daily_nav(pf, stocks_data)

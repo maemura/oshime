@@ -268,66 +268,79 @@ KOKUSAKU_THEMES = {
     "6273": "観光",    # SMC（FA→インバウンド間接）
 }
 
-def calc_score(s):
-    """かぶのすけスコア（100点満点）"""
+def _score_parts(s):
+    """かぶのすけスコアの内訳を返す（合計は calc_score と一致させる）"""
     d25 = ((s.get("price", 0) / s.get("ma25", 1)) - 1) * 100 if s.get("ma25") else 0
     div = s.get("dividend", 0) or 0
-    score = 0
+    # 異常値ガード: 利回り12%超はデータ誤りとして配当なし扱い（シーズン1でアドバンテストに18%と記録され首位になった事故の対策）
+    if div > 12:
+        div = 0
+    parts = {"dividend": 0, "pbr": 0, "ma_dev": 0, "rsi": 0, "per": 0, "theme": 0, "penalty": 0}
 
     # 配当利回り（max 40）
-    if div >= 5:     score += 40
-    elif div >= 4.5: score += 32
-    elif div >= 4:   score += 25
-    elif div >= 3.5: score += 18
-    elif div >= 3:   score += 10
+    if div >= 5:     parts["dividend"] = 40
+    elif div >= 4.5: parts["dividend"] = 32
+    elif div >= 4:   parts["dividend"] = 25
+    elif div >= 3.5: parts["dividend"] = 18
+    elif div >= 3:   parts["dividend"] = 10
 
     # PBR（max 20）
     pbr = s.get("pbr") or 99
-    if pbr <= 0.7:   score += 20
-    elif pbr <= 0.9: score += 15
-    elif pbr <= 1.1: score += 8
-    elif pbr <= 1.5: score += 3
+    if pbr <= 0.7:   parts["pbr"] = 20
+    elif pbr <= 0.9: parts["pbr"] = 15
+    elif pbr <= 1.1: parts["pbr"] = 8
+    elif pbr <= 1.5: parts["pbr"] = 3
 
     # 25MA乖離（max 20）
-    if d25 <= -8:    score += 20
-    elif d25 <= -5:  score += 14
-    elif d25 <= -3:  score += 8
-    elif d25 <= -1:  score += 3
+    if d25 <= -8:    parts["ma_dev"] = 20
+    elif d25 <= -5:  parts["ma_dev"] = 14
+    elif d25 <= -3:  parts["ma_dev"] = 8
+    elif d25 <= -1:  parts["ma_dev"] = 3
 
     # RSI（max 15）
     rsi = s.get("rsi") or 50
-    if rsi <= 30:    score += 15
-    elif rsi <= 38:  score += 10
-    elif rsi <= 45:  score += 5
+    if rsi <= 30:    parts["rsi"] = 15
+    elif rsi <= 38:  parts["rsi"] = 10
+    elif rsi <= 45:  parts["rsi"] = 5
 
     # PER（max 10）
     per = s.get("per") or 99
-    if per <= 10:    score += 10
-    elif per <= 13:  score += 6
-    elif per <= 16:  score += 3
+    if per <= 10:    parts["per"] = 10
+    elif per <= 13:  parts["per"] = 6
+    elif per <= 16:  parts["per"] = 3
 
     # 国策テーマボーナス（max 5）
-    code = s.get("code", "")
-    if code in KOKUSAKU_THEMES:
-        score += 5
+    if s.get("code", "") in KOKUSAKU_THEMES:
+        parts["theme"] = 5
 
+    raw = sum(parts[k] for k in ("dividend", "pbr", "ma_dev", "rsi", "per", "theme"))
+    score = raw
     # ペナルティ: 出来高急増
     if (s.get("vol_r") or 1) >= 1.5:
         score -= 20
-
     # ペナルティ: 低配当
     if div < 0.5:
         score = min(score, 5)
-
     # ペナルティ: 小型株
     mc = s.get("market_cap_b") or 9999
     if 0 < mc < 300:
         score -= 20
     elif 0 < mc < 500:
         score -= 10
+    score = max(0, min(score, 100))
+    parts["penalty"] = score - raw
+    parts["total"] = score
+    return parts
 
-    return max(0, min(score, 100))
 
+def calc_score(s):
+    """かぶのすけスコア（100点満点）"""
+    return _score_parts(s)["total"]
+
+
+def calc_score_detail(s):
+    """スコアの内訳（買付理由を説明するために保存する）"""
+    return _score_parts(s)
 
 
 def calc_ai_score(s):
@@ -499,6 +512,14 @@ def fetch_stock_data(code, retries=2):
             market_cap = info.get("marketCap", 0)
             market_cap_b = round(market_cap / 1e8, 0) if market_cap else None  # 億円
 
+            # 業績まわり（買付理由の説明用。取れない銘柄は None のまま正直に出す）
+            def _pct(v):
+                return round(v * 100, 1) if isinstance(v, (int, float)) else None
+            rev_growth = _pct(info.get("revenueGrowth"))
+            earn_growth = _pct(info.get("earningsGrowth") if info.get("earningsGrowth") is not None else info.get("earningsQuarterlyGrowth"))
+            profit_margin = _pct(info.get("profitMargins"))
+            roe = _pct(info.get("returnOnEquity"))
+
             name = NAME_MAP.get(code)
             if not name:
                 # フォールバック: yfinanceから取得（英語名の場合あり）
@@ -526,6 +547,10 @@ def fetch_stock_data(code, retries=2):
                 "turnover_avg5": turnover_avg5,
                 "market_cap_b": market_cap_b,
                 "closes_60d": closes_60d,
+                "rev_growth": rev_growth,
+                "earn_growth": earn_growth,
+                "profit_margin": profit_margin,
+                "roe": roe,
             }
         except Exception as e:
             if attempt < retries:
@@ -689,6 +714,7 @@ def main():
         if data:
             # スコア計算
             data["score"] = calc_score(data)
+            data["score_detail"] = calc_score_detail(data)
             data["ai_score"] = calc_ai_score(data)
             data["kokusaku_score"] = calc_kokusaku_score(data)
             data["trend_score"] = calc_trend_score(data)
