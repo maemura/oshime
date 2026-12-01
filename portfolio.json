@@ -1,1 +1,17 @@
-{"cash":10000000,"daily_nav":[],"history":[],"initial_capital":10000000,"positions":[],"season":2,"start_date":"2026-12-01"}
+{
+  "cash": 10000000,
+  "daily_nav": [
+    {
+      "date": "2026-12-02",
+      "nav": 10000000,
+      "cash": 10000000,
+      "positions_value": 0,
+      "nikkei": 60356.0
+    }
+  ],
+  "history": [],
+  "initial_capital": 10000000,
+  "positions": [],
+  "season": 2,
+  "start_date": "2026-12-01"
+}
