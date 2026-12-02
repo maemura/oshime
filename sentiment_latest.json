@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "mode": "claude",
   "macro": [
     {
@@ -24,7 +24,14 @@
       "sources": 1
     },
     {
-      "word": "日銀",
+      "word": "日経",
+      "size": "md",
+      "mood": "calm",
+      "count": 2,
+      "sources": 1
+    },
+    {
+      "word": "円安",
       "size": "sm",
       "mood": "greed",
       "count": 1,
@@ -36,8 +43,8 @@
       "word": "高配当",
       "size": "xl",
       "mood": "greed",
-      "count": 6,
-      "sources": 4
+      "count": 5,
+      "sources": 3
     },
     {
       "word": "半導体",
@@ -68,13 +75,5 @@
       "sources": 1
     }
   ],
-  "retail": [
-    {
-      "word": "イビデン",
-      "size": "sm",
-      "mood": "greed",
-      "count": 1,
-      "sources": 1
-    }
-  ]
+  "retail": []
 }
