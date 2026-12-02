@@ -29,6 +29,7 @@ PER_STOCK_MAX = 1000000
 MIN_CASH_RATIO = 0.30  # 現金比率30%以上で新規買い（シーズン2: 少し攻め寄り）
 MIN_SCORE_BUY = 65     # スコア65以上で買い候補（シーズン2: 仕様書・公開ルールに統一）
 MAX_BUY_PER_DAY = 2    # 1日最大2銘柄新規
+MAX_REDFLAG_CHECKS = 5  # 地雷チェックは候補の上位5銘柄まで（実行時間の上限）
 
 # ══════════════════════════════════════
 # 株価取得（yfinance → stocks_data.jsonフォールバック）
@@ -205,24 +206,101 @@ def build_buy_reason(c, stocks_data):
     return "\n".join(lines)
 
 
+# ══════════════════════════════════════
+# 地雷チェック（シーズン2追加: 2026-12-02〜）
+# スコア条件を満たしても、致命的な悪材料がある銘柄は買わない。
+# 対象は「データで機械的に判定できる地雷」のみ:
+#   1. 債務超過（純資産マイナス）
+#   2. 大規模な希薄化（発行済株式数の前年比+20%超）
+#   3. 大幅な減配（直近12ヶ月の配当合計が前年から50%以上減少）
+#   4. ニュース見出しの地雷キーワード（粉飾・不正・債務超過・上場廃止・継続企業の前提）
+# データ取得に失敗した場合はチェックを通過扱いにし、警告だけ出す（フェイルオープン。
+# チェックの不調で売買全体を止めないため）。判定結果は history に skip_red_flag として記録する。
+# ══════════════════════════════════════
+REDFLAG_NEWS_KEYWORDS = ["粉飾", "不正会計", "虚偽記載", "債務超過", "上場廃止",
+                         "継続企業の前提", "疑義注記", "経営破綻", "民事再生", "会社更生"]
+
+def red_flag_check(code):
+    """地雷があれば理由のリストを返す。なければ空リスト。取得失敗時も空リスト（警告のみ）。"""
+    flags = []
+    try:
+        import yfinance as yf
+        t = yf.Ticker(f"{code}.T")
+
+        # 1. 債務超過
+        try:
+            bs = t.balance_sheet
+            if bs is not None and not bs.empty:
+                for key in ("Stockholders Equity", "Total Stockholder Equity",
+                            "Total Equity Gross Minority Interest"):
+                    if key in bs.index:
+                        equity = bs.loc[key].iloc[0]
+                        if equity is not None and float(equity) < 0:
+                            flags.append("債務超過（純資産マイナス）")
+                        break
+        except Exception as e:
+            print(f"  ⚠ 地雷チェック(貸借対照表)失敗 {code}: {e}")
+
+        # 2. 大規模な希薄化
+        try:
+            shares = t.get_shares_full(
+                start=(datetime.date.today() - datetime.timedelta(days=400)).isoformat(),
+                end=datetime.date.today().isoformat())
+            if shares is not None and len(shares) >= 2:
+                first, last = float(shares.iloc[0]), float(shares.iloc[-1])
+                if first > 0 and (last / first - 1) > 0.20:
+                    flags.append(f"大規模な希薄化（株式数 前年比+{(last / first - 1) * 100:.0f}%）")
+        except Exception:
+            pass  # 株式数履歴が取れない銘柄はこのチェックをスキップ
+
+        # 3. 大幅な減配
+        try:
+            divs = t.dividends
+            if divs is not None and len(divs) > 0:
+                now = divs.index[-1]
+                recent = divs[divs.index > now - datetime.timedelta(days=365)].sum()
+                prior = divs[(divs.index <= now - datetime.timedelta(days=365)) &
+                             (divs.index > now - datetime.timedelta(days=730))].sum()
+                if prior > 0 and recent < prior * 0.5:
+                    flags.append(f"大幅な減配（配当 前年 ¥{prior:.0f} → 直近 ¥{recent:.0f}）")
+        except Exception as e:
+            print(f"  ⚠ 地雷チェック(配当)失敗 {code}: {e}")
+
+        # 4. ニュース見出しの地雷キーワード
+        try:
+            for item in (t.news or [])[:10]:
+                title = ""
+                if isinstance(item, dict):
+                    title = item.get("title", "") or (item.get("content", {}) or {}).get("title", "")
+                if any(kw in title for kw in REDFLAG_NEWS_KEYWORDS):
+                    flags.append(f"ニュース地雷: {title[:60]}")
+                    break
+        except Exception:
+            pass
+    except Exception as e:
+        print(f"  ⚠ 地雷チェック全体に失敗 {code}: {e} → 通過扱い")
+    return flags
+
+
 def select_new_buys(pf, stocks_data):
-    """新規銘柄の自動選定"""
+    """新規銘柄の自動選定。(buys, skips) を返す。skipsは地雷チェックで除外した記録。"""
     buys = []
-    
+    skips = []
+
     # 現金比率チェック
     nav = calc_nav(pf)
     cash_ratio = pf["cash"] / nav if nav > 0 else 1
     if cash_ratio < MIN_CASH_RATIO:
         print(f"  💰 現金比率 {cash_ratio:.0%} < {MIN_CASH_RATIO:.0%} → 新規買いなし")
-        return buys
-    
+        return buys, skips
+
     # 保有銘柄コードリスト
     held_codes = {p["code"] for p in pf.get("positions", [])}
-    
+
     # ポジション数チェック
     if len(held_codes) >= MAX_POSITIONS:
         print(f"  📊 保有{len(held_codes)}銘柄 ≥ {MAX_POSITIONS} → 新規買いなし")
-        return buys
+        return buys, skips
     
     # stocks_data.jsonからスコア上位を取得
     candidates = []
@@ -273,9 +351,22 @@ def select_new_buys(pf, stocks_data):
     
     # 上位から買い判断
     buy_count = 0
+    checked = 0
     for c in candidates:
         if buy_count >= MAX_BUY_PER_DAY:
             break
+
+        # 地雷チェック（上位 MAX_REDFLAG_CHECKS 銘柄まで）
+        if checked < MAX_REDFLAG_CHECKS:
+            checked += 1
+            flags = red_flag_check(c["code"])
+            if flags:
+                print(f"  💣 地雷チェックで除外: {c['name']}({c['code']}) → {'; '.join(flags)}")
+                skips.append({
+                    "code": c["code"], "name": c["name"], "score": c["score"],
+                    "reason": "地雷チェックで除外: " + "; ".join(flags),
+                })
+                continue
         
         # 1銘柄あたりの投資額を計算（100万円上限）
         shares_unit = 100  # 基本100株単位
@@ -335,8 +426,8 @@ def select_new_buys(pf, stocks_data):
         buy_count += 1
         
         print(f"  🆕 新規購入: {c['name']}({c['code']}) {max_shares}株 @¥{c['price']:,.0f} [{buy_type}]")
-    
-    return buys
+
+    return buys, skips
 
 
 def calc_nav(pf):
@@ -670,6 +761,7 @@ def main():
     # ② 損切り・利確判定（株価が正常な時のみ）
     sells = []
     buys = []
+    skips = []
     if prices_ok and scan_fresh:
         print("\n📋 損切り・利確チェック...")
         sells = check_stop_loss_take_profit(pf)
@@ -678,7 +770,7 @@ def main():
         
         # ③ 新規銘柄選定
         print("\n🔍 新規銘柄スキャン...")
-        buys = select_new_buys(pf, stocks_data)
+        buys, skips = select_new_buys(pf, stocks_data)
         if not buys:
             print("  → 新規買いなし")
     else:
@@ -710,6 +802,17 @@ def main():
             "shares": b["shares"],
             "amount": round(b["amount"]),
             "reason": b["reason"]
+        })
+    for sk in skips:
+        history.append({
+            "date": TODAY,
+            "action": "skip_red_flag",
+            "code": sk["code"],
+            "name": sk["name"],
+            "price": 0,
+            "shares": 0,
+            "amount": 0,
+            "reason": sk["reason"]
         })
     pf["history"] = history
     
