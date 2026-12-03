@@ -17,10 +17,17 @@
       "sources": 1
     },
     {
-      "word": "日経平均",
-      "size": "lg",
+      "word": "日経",
+      "size": "md",
       "mood": "fear",
-      "count": 3,
+      "count": 2,
+      "sources": 1
+    },
+    {
+      "word": "日経平均",
+      "size": "md",
+      "mood": "fear",
+      "count": 2,
       "sources": 2
     },
     {
@@ -31,16 +38,16 @@
       "sources": 2
     },
     {
-      "word": "日経",
+      "word": "ダウ",
       "size": "sm",
       "mood": "fear",
       "count": 1,
       "sources": 1
     },
     {
-      "word": "ダウ",
+      "word": "円安",
       "size": "sm",
-      "mood": "fear",
+      "mood": "greed",
       "count": 1,
       "sources": 1
     }

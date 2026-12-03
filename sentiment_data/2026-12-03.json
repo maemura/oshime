@@ -1,11 +1,55 @@
 {
   "date": "2026-12-03",
-  "collected_at": "2026-12-03 11:48",
+  "collected_at": "2026-12-03 21:01",
   "mode": "claude",
   "channels_checked": 9,
   "videos_processed": 25,
-  "entry_count": 26,
+  "entry_count": 27,
   "entries": [
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/3【革ジャン公聴会で日本株動くぞ‼】半導体株爆上げで空売り勢崩壊。日経平先物急落やってんな‼海外勢売ってるで日本株。米国株、ナスダック、ハイテク株荒れか。",
+      "video_url": "https://www.youtube.com/watch?v=rM-dxQN6sws",
+      "topic": "日経",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/3【革ジャン公聴会で日本株動くぞ‼】半導体株爆上げで空売り勢崩壊。日経平先物急落やってんな‼海外勢売ってるで日本株。米国株、ナスダック、ハイテク株荒れか。",
+      "video_url": "https://www.youtube.com/watch?v=rM-dxQN6sws",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/3【革ジャン公聴会で日本株動くぞ‼】半導体株爆上げで空売り勢崩壊。日経平先物急落やってんな‼海外勢売ってるで日本株。米国株、ナスダック、ハイテク株荒れか。",
+      "video_url": "https://www.youtube.com/watch?v=rM-dxQN6sws",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/3【革ジャン公聴会で日本株動くぞ‼】半導体株爆上げで空売り勢崩壊。日経平先物急落やってんな‼海外勢売ってるで日本株。米国株、ナスダック、ハイテク株荒れか。",
+      "video_url": "https://www.youtube.com/watch?v=rM-dxQN6sws",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
@@ -96,50 +140,6 @@
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/2【日本株、半導体株大暴落ヤバイ‼️日経平均急落で年末不安再燃】キオクシア高値掴み助かる⁉ドル円160円。革ジャンショックで米国株、ナスダック、ハイテク株",
-      "video_url": "https://www.youtube.com/watch?v=S3hvEkaNsTA",
-      "topic": "日経平均",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: 日経平均"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/2【日本株、半導体株大暴落ヤバイ‼️日経平均急落で年末不安再燃】キオクシア高値掴み助かる⁉ドル円160円。革ジャンショックで米国株、ナスダック、ハイテク株",
-      "video_url": "https://www.youtube.com/watch?v=S3hvEkaNsTA",
-      "topic": "半導体",
-      "category": "sector",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: 半導体"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/2【日本株、半導体株大暴落ヤバイ‼️日経平均急落で年末不安再燃】キオクシア高値掴み助かる⁉ドル円160円。革ジャンショックで米国株、ナスダック、ハイテク株",
-      "video_url": "https://www.youtube.com/watch?v=S3hvEkaNsTA",
-      "topic": "ナスダック",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: ナスダック"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/2【日本株、半導体株大暴落ヤバイ‼️日経平均急落で年末不安再燃】キオクシア高値掴み助かる⁉ドル円160円。革ジャンショックで米国株、ナスダック、ハイテク株",
-      "video_url": "https://www.youtube.com/watch?v=S3hvEkaNsTA",
-      "topic": "ドル円",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: ドル円"
-    },
-    {
-      "source": "youtube",
       "channel": "株リアルライブ",
       "video_title": "防衛費増額責任。ファーストリテイリング急落。良品計画急落。スシロー急落。ＴＢＳ上方増配。内田洋増益～あす上がる株　2026年１２月４日（金）に上がる銘柄。最新の",
       "video_url": "https://www.youtube.com/watch?v=UFRpMqUYOc8",
@@ -218,13 +218,24 @@
     {
       "source": "youtube",
       "channel": "たばたの投資ch",
-      "video_title": "日経平均６連騰！この反発は本物なのか？木曜夜も株ライブwith PERAGARU塩谷さん",
+      "video_title": "日経平均６連騰から先物1000円安！この反発は本物なのか？木曜夜も株ライブwith PERAGARU塩谷さん",
       "video_url": "https://www.youtube.com/watch?v=JSSu0PvFRIQ",
       "topic": "日経平均",
       "category": "macro",
       "sentiment": "bullish",
       "confidence": 0.4,
       "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
+      "video_title": "日経平均６連騰から先物1000円安！この反発は本物なのか？木曜夜も株ライブwith PERAGARU塩谷さん",
+      "video_url": "https://www.youtube.com/watch?v=JSSu0PvFRIQ",
+      "topic": "円安",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 円安"
     },
     {
       "source": "youtube",
@@ -320,7 +331,7 @@
         "bear": 1
       },
       "たばたの投資ch": {
-        "bull": 1,
+        "bull": 2,
         "bear": 0
       },
       "つばめ投資顧問": {
@@ -334,7 +345,7 @@
     },
     "by_topic": {
       "日経": {
-        "count": 1,
+        "count": 2,
         "sentiment": "bearish",
         "sources": [
           "Sho's投資情報局"
@@ -359,12 +370,12 @@
         "count": 4,
         "sentiment": "bearish",
         "sources": [
-          "STOCKVOICE",
-          "Sho's投資情報局"
+          "Sho's投資情報局",
+          "STOCKVOICE"
         ]
       },
       "日経平均": {
-        "count": 3,
+        "count": 2,
         "sentiment": "bearish",
         "sources": [
           "たばたの投資ch",
@@ -398,8 +409,15 @@
         "count": 2,
         "sentiment": "neutral",
         "sources": [
-          "STOCKVOICE",
-          "優待ライダー"
+          "優待ライダー",
+          "STOCKVOICE"
+        ]
+      },
+      "円安": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "たばたの投資ch"
         ]
       },
       "決算": {
@@ -422,11 +440,12 @@
       "半導体",
       "ドル円",
       "ナスダック",
+      "日経",
       "日経平均",
       "金利",
-      "日経",
       "防衛",
       "ダウ",
+      "円安",
       "決算",
       "ソニー"
     ]
