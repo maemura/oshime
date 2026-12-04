@@ -25,9 +25,9 @@
     },
     {
       "word": "日経",
-      "size": "md",
-      "mood": "fear",
-      "count": 2,
+      "size": "lg",
+      "mood": "greed",
+      "count": 3,
       "sources": 2
     },
     {
@@ -54,6 +54,13 @@
   ],
   "institutional": [
     {
+      "word": "半導体",
+      "size": "xl",
+      "mood": "fear",
+      "count": 5,
+      "sources": 3
+    },
+    {
       "word": "高配当",
       "size": "xl",
       "mood": "greed",
@@ -61,14 +68,14 @@
       "sources": 2
     },
     {
-      "word": "半導体",
-      "size": "lg",
-      "mood": "fear",
-      "count": 4,
-      "sources": 2
+      "word": "防衛",
+      "size": "sm",
+      "mood": "greed",
+      "count": 1,
+      "sources": 1
     },
     {
-      "word": "防衛",
+      "word": "配当",
       "size": "sm",
       "mood": "greed",
       "count": 1,

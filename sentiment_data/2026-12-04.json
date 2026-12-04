@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
-  "collected_at": "2026-12-04 10:42",
+  "collected_at": "2026-12-04 18:10",
   "mode": "claude",
   "channels_checked": 9,
   "videos_processed": 26,
-  "entry_count": 25,
+  "entry_count": 28,
   "entries": [
     {
       "source": "youtube",
@@ -141,6 +141,28 @@
     {
       "source": "youtube",
       "channel": "株リアルライブ",
+      "video_title": "キオクシア大規模自社株買い、アメリカ上場計画。日経が場中で急落！その理由。～あす上がる株　2026年１２月７日（月）に上がる銘柄。最新の日本株情報。高配当株の株",
+      "video_url": "https://www.youtube.com/watch?v=ldtla8RZg7w",
+      "topic": "日経",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "キオクシア大規模自社株買い、アメリカ上場計画。日経が場中で急落！その理由。～あす上がる株　2026年１２月７日（月）に上がる銘柄。最新の日本株情報。高配当株の株",
+      "video_url": "https://www.youtube.com/watch?v=ldtla8RZg7w",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
       "video_title": "量子暗号関連が急騰。日経が１１頃からいきなり急落。SanSanが急落。2026年１２月４日（金）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
       "video_url": "https://www.youtube.com/watch?v=VG7KiRpKyDU",
       "topic": "日経",
@@ -184,14 +206,14 @@
     },
     {
       "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "ファーストリテイリングが急落。スシローが急落。Ｍ＆Ａロイヤルが上場。2026年１２月３日（木）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
-      "video_url": "https://www.youtube.com/watch?v=7bI4O0S3db8",
-      "topic": "高配当",
+      "channel": "トレードラボ",
+      "video_title": "2030年まで配当利回り5.7％が確定した高配当株＋特定口座の改悪まであと1年ほか【コメント返し】",
+      "video_url": "https://www.youtube.com/watch?v=cn89ATAUQH0",
+      "topic": "配当",
       "category": "sector",
       "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: 高配当"
+      "summary": "キーワード: 配当"
     },
     {
       "source": "youtube",
@@ -214,6 +236,17 @@
       "sentiment": "bullish",
       "confidence": 0.4,
       "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "売り込まれて年初来安値更新！半導体一転急落",
+      "video_url": "https://www.youtube.com/watch?v=qSzHUpuA52A",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
     },
     {
       "source": "youtube",
@@ -289,7 +322,7 @@
         "bear": 12
       },
       "株リアルライブ": {
-        "bull": 5,
+        "bull": 6,
         "bear": 0
       },
       "ひげづら株ちゃんねる": {
@@ -297,7 +330,7 @@
         "bear": 0
       },
       "トレードラボ": {
-        "bull": 2,
+        "bull": 3,
         "bear": 0
       },
       "ばっちゃまの投資チャンネル": {
@@ -306,7 +339,7 @@
       },
       "優待ライダー": {
         "bull": 0,
-        "bear": 1
+        "bear": 2
       },
       "たばたの投資ch": {
         "bull": 2,
@@ -331,9 +364,10 @@
         ]
       },
       "半導体": {
-        "count": 4,
+        "count": 5,
         "sentiment": "bearish",
         "sources": [
+          "優待ライダー",
           "つばめ投資顧問",
           "Sho's投資情報局"
         ]
@@ -353,8 +387,8 @@
         ]
       },
       "日経": {
-        "count": 2,
-        "sentiment": "bearish",
+        "count": 3,
+        "sentiment": "bullish",
         "sources": [
           "株リアルライブ",
           "Sho's投資情報局"
@@ -364,8 +398,8 @@
         "count": 5,
         "sentiment": "bullish",
         "sources": [
-          "株リアルライブ",
-          "トレードラボ"
+          "トレードラボ",
+          "株リアルライブ"
         ]
       },
       "防衛": {
@@ -373,6 +407,13 @@
         "sentiment": "bullish",
         "sources": [
           "株リアルライブ"
+        ]
+      },
+      "配当": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "トレードラボ"
         ]
       },
       "ダウ": {
@@ -405,13 +446,14 @@
       }
     },
     "hot_words": [
-      "高配当",
       "半導体",
+      "高配当",
       "日経平均",
       "ナスダック",
       "ドル円",
       "日経",
       "防衛",
+      "配当",
       "ダウ",
       "金利",
       "円安",
