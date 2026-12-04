@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "mode": "claude",
   "macro": [
     {
-      "word": "ドル円",
+      "word": "日経平均",
       "size": "lg",
       "mood": "fear",
-      "count": 4,
+      "count": 3,
       "sources": 2
     },
     {
@@ -17,23 +17,16 @@
       "sources": 1
     },
     {
-      "word": "日経",
-      "size": "md",
+      "word": "ドル円",
+      "size": "lg",
       "mood": "fear",
-      "count": 2,
+      "count": 3,
       "sources": 1
     },
     {
-      "word": "日経平均",
+      "word": "日経",
       "size": "md",
       "mood": "fear",
-      "count": 2,
-      "sources": 2
-    },
-    {
-      "word": "金利",
-      "size": "md",
-      "mood": "calm",
       "count": 2,
       "sources": 2
     },
@@ -41,6 +34,13 @@
       "word": "ダウ",
       "size": "sm",
       "mood": "fear",
+      "count": 1,
+      "sources": 1
+    },
+    {
+      "word": "金利",
+      "size": "sm",
+      "mood": "calm",
       "count": 1,
       "sources": 1
     },
@@ -58,7 +58,7 @@
       "size": "xl",
       "mood": "greed",
       "count": 5,
-      "sources": 3
+      "sources": 2
     },
     {
       "word": "半導体",
@@ -82,13 +82,5 @@
       "sources": 1
     }
   ],
-  "retail": [
-    {
-      "word": "ソニー",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
-    }
-  ]
+  "retail": []
 }
