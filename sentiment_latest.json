@@ -28,14 +28,7 @@
       "size": "md",
       "mood": "greed",
       "count": 2,
-      "sources": 1
-    },
-    {
-      "word": "ダウ",
-      "size": "sm",
-      "mood": "fear",
-      "count": 1,
-      "sources": 1
+      "sources": 2
     }
   ],
   "institutional": [
@@ -48,10 +41,17 @@
     },
     {
       "word": "半導体",
-      "size": "xl",
+      "size": "lg",
       "mood": "fear",
-      "count": 5,
-      "sources": 3
+      "count": 4,
+      "sources": 2
+    },
+    {
+      "word": "防衛",
+      "size": "sm",
+      "mood": "greed",
+      "count": 1,
+      "sources": 1
     },
     {
       "word": "配当",
