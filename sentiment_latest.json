@@ -28,7 +28,7 @@
       "size": "md",
       "mood": "greed",
       "count": 2,
-      "sources": 2
+      "sources": 1
     }
   ],
   "institutional": [
@@ -43,11 +43,32 @@
       "word": "半導体",
       "size": "lg",
       "mood": "fear",
-      "count": 4,
-      "sources": 2
+      "count": 3,
+      "sources": 1
+    },
+    {
+      "word": "AI関連",
+      "size": "md",
+      "mood": "fear",
+      "count": 2,
+      "sources": 1
+    },
+    {
+      "word": "決算",
+      "size": "sm",
+      "mood": "greed",
+      "count": 1,
+      "sources": 1
     },
     {
       "word": "不動産",
+      "size": "sm",
+      "mood": "calm",
+      "count": 1,
+      "sources": 1
+    },
+    {
+      "word": "銀行",
       "size": "sm",
       "mood": "calm",
       "count": 1,
