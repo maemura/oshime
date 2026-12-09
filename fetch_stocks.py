@@ -447,6 +447,10 @@ def fetch_stock_data(code, retries=2):
             info = tk.info or {}
             # Close と Volume を同時に dropna して行の対応を保つ
             cv = hist[["Close", "Volume"]].dropna()
+            if cv.empty:
+                return None
+            # 日足の最終有効行と価格の対象日を対にする（取得時刻の日付は使わない）。
+            price_date = cv.index[-1].date().isoformat()
             closes = cv["Close"].values.tolist()
             volumes = cv["Volume"].values.tolist()
 
@@ -537,6 +541,7 @@ def fetch_stock_data(code, retries=2):
                 "sector": sector,
                 "kokusaku": KOKUSAKU_THEMES.get(code, ""),
                 "price": price,
+                "price_date": price_date,
                 "ma25": ma25,
                 "ma75": ma75,
                 "rsi": rsi,
