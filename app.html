@@ -1119,14 +1119,14 @@ h2,h3{color:var(--neon-cyan)!important;text-shadow:0 0 10px rgba(0,245,255,0.4);
     <!-- HERO -->
     <div class="hero">
       <div class="hero-eyebrow" id="heroEyebrow">
-        <span class="hero-dot"></span>かぶのすけ｜AIに1000万円任せてみた
+        <span class="hero-dot"></span>かぶのすけ｜日本株スクリーニングと仮想運用
       </div>
       <div class="hero-top">
         <div class="hero-left" style="display:flex;align-items:center;gap:12px">
           <img id="kabunosukeImg" src="https://raw.githubusercontent.com/maemura/oshime/main/images/kn_cautious.png" alt="かぶのすけ" style="width:64px;height:64px;border-radius:50%;object-fit:cover;">
           <div>
             <div class="hero-title" id="kabunosukeComment">今日は慎重にいきます…</div>
-            <div style="font-size:11px;color:var(--text3);margin-top:4px" id="heroDay">Day 11 ・ 2026/3/10</div>
+            <div style="font-size:11px;color:var(--text3);margin-top:4px" id="heroDay">仮想運用の記録を読込中…</div>
           </div>
         </div>
         </div>
@@ -1277,7 +1277,7 @@ h2,h3{color:var(--neon-cyan)!important;text-shadow:0 0 10px rgba(0,245,255,0.4);
     <div class="sec-wrap" id="portfolioSection">
       <div class="sec-head">
         <div class="sec-head-title">📊 かぶのすけのポートフォリオ</div>
-        <div class="sec-head-sub">AI × 1000万円 ／ 4テーマ運用中</div>
+        <div class="sec-head-sub">仮想運用 ／ 元本1,000万円</div>
       </div>
       <div id="portfolioBody">
         <div style="padding:16px;text-align:center;font-size:11px;color:var(--text3)">読み込み中...</div>
@@ -2216,11 +2216,17 @@ async function loadPortfolio(){
 function renderPortfolio(){
   const body=document.getElementById('portfolioBody');
   if(!body)return;
-  if(!portfolioData||!portfolioData.daily_nav||portfolioData.daily_nav.length<=1){
+  const rows=portfolioData?.daily_nav;
+  const latest=Array.isArray(rows)?rows[rows.length-1]:null;
+  const heroDay=document.getElementById('heroDay');
+  if(heroDay)heroDay.textContent=latest?.date
+    ? '記録 '+rows.length+'日目 ・ 評価日 '+latest.date.replace(/-/g,'/')
+    : '仮想運用の評価日：未確認';
+  if(!latest||!Number.isFinite(latest.nav)||!Number.isFinite(portfolioData.initial_capital)||portfolioData.initial_capital<=0){
     body.innerHTML=`<div style="padding:20px;text-align:center">
       <div style="font-size:32px;margin-bottom:8px">🚀</div>
-      <div style="font-size:13px;font-weight:700;color:var(--text1);margin-bottom:4px">1000万円で運用開始</div>
-      <div style="font-size:11px;color:var(--text3);margin-bottom:12px">AIがスコアに基づいて自動売買。毎日更新します。</div>
+      <div style="font-size:13px;font-weight:700;color:var(--text1);margin-bottom:4px">仮想運用データを確認できません</div>
+      <div style="font-size:11px;color:var(--text3);margin-bottom:12px">実際の売買ではありません。</div>
       <a class="pf-note-link" href="https://note.com/kabunosuke_navi" target="_blank" rel="noopener">📝 投資日記をnoteで読む →</a>
     </div>`;
     return;
@@ -2232,7 +2238,7 @@ function renderPortfolio(){
   const pnlPct=(pnl/pf.initial_capital*100).toFixed(2);
   const dayCount=pf.daily_nav.length;
   const posCount=(pf.positions||[]).length;
-  const cashPct=Math.round(pf.cash/currentNav*100);
+  const cashPct=currentNav>0&&Number.isFinite(nav.cash)?Math.round(nav.cash/currentNav*100):0;
   const stockPct=100-cashPct;
   const pnlCls=pnl>=0?'up':'dn';
   const pnlSign=pnl>=0?'+':'';
@@ -2261,7 +2267,7 @@ function renderPortfolio(){
   }
 
   body.innerHTML=`
-    <div class="pf-hero"><div class="pf-nav">¥${currentNav.toLocaleString()}</div><div class="pf-pnl ${pnlCls}">${pnlSign}${pnlPct}%</div><div class="pf-day">Day ${dayCount}</div></div>
+    <div class="pf-hero"><div class="pf-nav">¥${currentNav.toLocaleString()}</div><div class="pf-pnl ${pnlCls}">${pnlSign}${pnlPct}%</div><div class="pf-day">記録 ${dayCount}日目 ・ 評価日 ${nav.date||"未確認"}</div></div>
     <div class="pf-bars"><div class="pf-bar cash" style="flex:${cashPct}">💴 現金 ${cashPct}%</div>${posCount?`<div class="pf-bar stock" style="flex:${stockPct}">📈 株式 ${stockPct}%</div>`:''}</div>
     ${chartHtml}
     <div style="font-size:11px;font-weight:700;color:var(--text2);margin:8px 0 4px">📋 保有 ${posCount}銘柄</div>
@@ -2412,6 +2418,16 @@ function closeLogicModal(e){if(!e||e.target===document.getElementById('logicModa
 // ═══════════════════════════════════════
 // DATA LOAD
 // ═══════════════════════════════════════
+let scanSnapshot=null;
+function quoteDateLabel(data){
+  if(!data)return 'サンプル';
+  const dates=(data.stocks||[]).map(s=>s.price_date).filter(d=>typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)).sort();
+  if(dates.length!==(data.stocks||[]).length||!dates.length)return '株価の参照日：未確認';
+  const fmt=d=>d.replace(/-/g,'/');
+  const first=dates[0], last=dates[dates.length-1];
+  return '日足の参照日：'+fmt(first)+(first===last?'':'〜'+fmt(last)+'（銘柄により異なる）');
+}
+
 async function loadRealData(){
   try{
     const r=await fetch('stocks_data.json?t='+Date.now());
@@ -2424,6 +2440,7 @@ async function loadRealData(){
         return s;
       });
       dataSource='real';
+      scanSnapshot={...j,stocks:STOCKS};
       // 市場データ
       const mFields=['nikkei_price','nikkei_ma25','nikkei_1d_chg','nasdaq_1d_chg',
                      'vix','usdjpy','us10y','geo_risk','rate_cut_flag','prev_buy_count'];
@@ -2433,17 +2450,20 @@ async function loadRealData(){
       if(j.trend_ranking&&j.trend_ranking.length)trendRankingData=j.trend_ranking;
       if(j.sector_scores)sectorScoresData=j.sector_scores;
       // 信頼バー
-      if(document.getElementById('trustText')) document.getElementById('trustText').innerHTML=`<span class="hi">${j.updated_at}</span> 更新 · ${j.total}銘柄スキャン済み`;
-      document.getElementById('lastUpdate').textContent='📡 '+j.updated_at+' 更新';
+      const scanTime=j.updated_at?'スキャン開始 '+j.updated_at+' JST':'スキャン時刻：未確認';
+      if(document.getElementById('trustText')) document.getElementById('trustText').textContent=scanTime+' ・ '+STOCKS.length+'銘柄 ・ '+quoteDateLabel(scanSnapshot);
+      document.getElementById('lastUpdate').textContent='📡 '+scanTime;
       if(document.getElementById('trustDot')) document.getElementById('trustDot').style.background='var(--green)';
       if(document.getElementById('trustBanner')) document.getElementById('trustBanner').style.borderLeftColor='var(--green)';
       (document.getElementById('totalCountBadge')||{}).textContent=j.total+'銘柄';
-      document.getElementById('heroEyebrow').innerHTML='<span class="hero-dot"></span>📡 実データ読込済み — 押し目 × 高配当 — 毎朝8:30自動更新';
+      document.getElementById('heroEyebrow').innerHTML='<span class="hero-dot"></span>📡 保存済みの株価データ ／ 仮想運用';
     }else throw new Error('no stocks');
   }catch{
     dataSource='sample';
+    scanSnapshot=null;
     STOCKS=[...SAMPLE_STOCKS];
-    if(document.getElementById('trustText')) if(document.getElementById('trustText')) document.getElementById('trustText').innerHTML='<span class="warn">サンプルデータ表示中</span> — 実データは毎朝8:30更新';
+    document.getElementById('lastUpdate').textContent='実データ未取得';
+    if(document.getElementById('trustText')) document.getElementById('trustText').textContent='実データ未取得：サンプル表示中';
     if(document.getElementById('trustDot')) document.getElementById('trustDot').style.background='var(--amber)';
     if(document.getElementById('trustBanner')) document.getElementById('trustBanner').style.borderLeftColor='var(--amber)';
   }
@@ -2469,10 +2489,9 @@ function run(){
 // ═══════════════════════════════════════
 async function loadQuestions(){
   try{
-    const res=await fetch('https://raw.githubusercontent.com/maemura/oshime/main/stocks_data.json?t='+Date.now());
-    if(!res.ok) return;
-    const data=await res.json();
-    const stocks=data.stocks||[];
+    const data=scanSnapshot;
+    if(!data)return;
+    const stocks=data.stocks;
 
     // 4スコアでTOP5を表示
     const themes=[
@@ -2536,60 +2555,6 @@ async function loadQuestions(){
       }
     }
   }catch(e){console.log('Questions:',e)}
-}
-
-async function loadPortfolioThemes(){
-  try{
-    const res=await fetch('https://raw.githubusercontent.com/maemura/oshime/main/portfolio.json?t='+Date.now());
-    if(!res.ok) return;
-    const pf=await res.json();
-    const el=document.getElementById('portfolioBody');
-    if(!el) return;
-    // HeroのDay表示を更新
-    const heroDay=document.getElementById('heroDay');
-    if(heroDay) heroDay.textContent='Day '+pf.day+' ・ '+pf.date.replace(/-/g,'/');
-
-    const themeNames={dividend:'💰 高配当大手株',ai:'🤖 AI・半導体',kokusaku:'🏛️ 国策・エネルギー',trend:'🔥 トレンド・話題株'};
-    const themeColors={dividend:'#ffd700',ai:'#4a90e2',kokusaku:'#4aeaaa',trend:'#ff6b7a'};
-    const themeRules=pf.themes||{};
-
-    let html='<div style="padding:12px 16px">';
-    // 総資産
-    html+='<div style="text-align:center;margin-bottom:16px">';
-    html+='<div style="font-size:22px;font-weight:700;color:var(--text1)">¥'+pf.total_asset.toLocaleString()+'</div>';
-    html+='<div style="font-size:12px;color:'+(pf.pnl_pct>=0?'var(--green)':'var(--red)')+'">開始来 '+(pf.pnl_pct>=0?'+':'')+pf.pnl_pct+'%</div>';
-    html+='<div style="display:flex;justify-content:center;gap:16px;margin-top:8px;font-size:11px;color:var(--text3)">';
-    html+='<span>Day '+pf.day+'</span>';
-    html+='<span>💴 現金 '+Math.round(pf.cash/pf.total_asset*100)+'%</span>';
-    html+='<span>📈 株式 '+Math.round((1-pf.cash/pf.total_asset)*100)+'%</span>';
-    html+='<span>📋 保有 '+pf.holdings.length+'銘柄</span>';
-    html+='</div></div>';
-
-    // テーマ別表示
-    ['dividend','ai','kokusaku','trend'].forEach(theme=>{
-      const holdings=pf.holdings.filter(h=>h.theme===theme);
-      if(holdings.length===0) return;
-      const rule=themeRules[theme]||{};
-      html+='<div style="border-left:3px solid '+themeColors[theme]+';padding:8px 12px;margin-bottom:12px;background:var(--bg1);border-radius:0 var(--r) var(--r) 0">';
-      html+='<div style="font-size:12px;font-weight:600;color:var(--text1);margin-bottom:6px">'+themeNames[theme]+'</div>';
-      holdings.forEach(h=>{
-        html+='<div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text2);padding:2px 0">';
-        html+='<span>'+h.name+(h.s_stock?' <span style=\'font-size:9px;color:var(--text3)\'>S株</span>':'')+'</span>';
-        html+='<span>'+h.shares+'株 @'+h.buy_price.toLocaleString()+'</span>';
-        html+='</div>';
-      });
-      if(rule.take_profit){
-        html+='<div style="font-size:10px;color:var(--text3);margin-top:4px">利確+'+rule.take_profit+'% / 損切'+rule.stop_loss+'%</div>';
-      }
-      html+='</div>';
-    });
-
-    // noteリンク
-    html+='<a href="https://note.com/kabunosuke_navi" target="_blank" style="display:block;text-align:center;padding:10px;margin-top:8px;color:var(--accent);font-size:12px;text-decoration:none;border:1px solid var(--border);border-radius:var(--r)">📝 投資日記をnoteで読む →</a>';
-    html+='<div style="font-size:10px;color:var(--text3);text-align:center;margin-top:8px">※仮想投資です。実際の売買ではありません。</div>';
-    html+='</div>';
-    el.innerHTML=html;
-  }catch(e){console.log('Portfolio:',e)}
 }
 
 // ═══════════════════════════════════════
@@ -2829,10 +2794,10 @@ function buildRanking(){
     '<div class="rank-col">'+right.map(function(s,i){return makeRow(s,i+half);}).join('')+'</div>';
 
   // Footer with date
-  var dt=commentaryData&&commentaryData.date?commentaryData.date:(marketData.updated_at||'');
-  document.getElementById('rankFooter').textContent=dt+' 終値 ・ かぶのすけNavi';
+  var dateLabel=quoteDateLabel(scanSnapshot);
+  document.getElementById('rankFooter').textContent=dateLabel+' ・ 日足は取引時間中に変わる場合があります';
   var rdEl=document.getElementById('rankDate');
-  if(rdEl&&marketData.updated_at)rdEl.textContent=marketData.updated_at.split(' ')[0]+' 終値 ・ ';
+  if(rdEl)rdEl.textContent=dateLabel+' ・ ';
 
   document.getElementById('rankSection').style.display='';
 }
@@ -3089,7 +3054,6 @@ async function init(){
   renderFocus();
   renderNews();
   loadQuestions();
-  loadPortfolioThemes();
   loadBrainScanner();
   await loadCommentary();
   buildRanking();
