@@ -108,67 +108,40 @@ YouTubeセンチメント:
 
 
 def build_fallback(stocks_data):
-    """Gemini API が不安定なときに返す固定テキストのフォールバック"""
-    stocks = sorted(
-        [s for s in stocks_data.get("stocks", []) if s.get("market_cap_b", 0) > 0],
-        key=lambda s: s.get("market_cap_b", 0),
-        reverse=True,
-    )[:5]
+    """有効な日足だけを集計。外部AI・予測・売買判断は使わない。"""
+    import math
+    from html import escape
 
-    # 簡易的な市場全体の方向感を計算
-    changes = [s.get("change_pct", 0) for s in stocks_data.get("stocks", []) if s.get("change_pct") is not None]
-    avg_change = sum(changes) / len(changes) if changes else 0
-    up_count = sum(1 for c in changes if c > 0)
-    down_count = sum(1 for c in changes if c < 0)
+    # コードごとに描画と同じ直近2本の日足を比較する。
+    changes = []
+    for stock in stocks_data.get("stocks", []):
+        closes = stock.get("closes_60d") or []
+        if len(closes) < 2:
+            continue
+        previous, latest = closes[-2:]
+        if not all(type(v) in (int, float) and math.isfinite(v) and v > 0 for v in (previous, latest)):
+            continue
+        changes.append((stock, (latest / previous - 1) * 100))
 
-    if avg_change > 1:
-        daily_feel = "sunny"
-        mood = "全体的にしっかりした展開です。無理せず、流れに乗っていきましょう。"
-    elif avg_change < -1:
-        daily_feel = "storm"
-        mood = "今日はちょっと荒れ模様です。こういう日は静かに見守るのも立派な戦略だと思います。"
-    else:
-        daily_feel = "sunset"
-        mood = "方向感に乏しい一日ですね。焦らず、次のチャンスをじっくり待ちましょう。"
-
+    up = sum(change > 0 for _, change in changes)
+    down = sum(change < 0 for _, change in changes)
+    flat = len(changes) - up - down
     comment = (
-        f"本日は値上がり{up_count}銘柄・値下がり{down_count}銘柄でした。"
-        f"{mood}"
-        f"（※ AI解説は一時的にお休み中です。データは最新のものを表示しています）"
+        f"取得済みの日足を銘柄ごとに前回値と比較：上昇{up}、下落{down}、横ばい{flat}（比較可能{len(changes)}銘柄）。"
+        if changes else "比較可能な日足がないため、騰落は集計していません。"
     )
-
-    stock_comments = {}
-    for s in stocks:
-        code = s.get("code", "")
-        name = s.get("name", "")
-        chg = s.get("change_pct", 0)
-        if chg > 0:
-            text = f"<strong>{name}</strong>は前日比+{chg:.1f}%。引き続き注目しています。"
-            signal = "watch"
-        elif chg < -3:
-            text = f"<strong>{name}</strong>は前日比{chg:.1f}%と大きめの下落。慎重に見極めたいところです。"
-            signal = "caution"
-        else:
-            text = f"<strong>{name}</strong>は前日比{chg:.1f}%。大きな動きはありませんが、引き続きウォッチしていきます。"
-            signal = "watch"
-        stock_comments[str(code)] = {"text": text, "signal": signal}
-
+    top = sorted(changes, key=lambda row: row[0].get("market_cap_b") or 0, reverse=True)[:5]
     return {
-        "market": {
-            "comment": comment,
-            "daily_feel": daily_feel,
-            "tags": ["📡データ更新済", "🤖AI一時休止", "📊自動集計", "🔍銘柄監視中", "☕ひと休み"],
+        "mode": "rules",
+        "market": {"text": comment, "daily_feel": "sunset", "tags": [{"label": "日足の自動集計", "type": "neutral"}]},
+        "stocks": {
+            str(stock["code"]): {
+                "text": f"<strong>{escape(str(stock.get('name') or stock['code']))}</strong>：取得済み日足の前回比 {change:+.1f}%。",
+                "signal": "watch",
+            }
+            for stock, change in top if stock.get("code")
         },
-        "stocks": stock_comments,
-        "interview": [
-            {"q": "ねえおにいちゃん、今日の相場ってどう見てるの？", "a": "すみません、今日はAIの調子が悪くて詳しい分析ができていません。データだけは最新ですので参考にしてください。"},
-            {"q": "今日SNSとかで何が話題になってたの？", "a": "ちょっと情報収集がうまくいかなかったです。また明日しっかりお届けしますね。"},
-            {"q": "気になってる銘柄とかニュースあった？", "a": "今日はお休みをいただいています。銘柄データは最新のものが反映されていますよ。"},
-            {"q": "今って無理して買わない方がいい感じ？", "a": "判断材料が揃っていない日は、無理しないのが一番です。"},
-            {"q": "来週どうなりそう？おにいちゃん的には？", "a": "AIの回復次第ですね。明日にはちゃんと分析をお届けできると思います。"},
-            {"q": "じゃあ今日は何の日って感じ？", "a": "かぶのすけ、充電中の日です。"},
-            {"q": "最後に一言！", "a": "ご心配おかけしてすみません。データは動いていますので安心してください。動かないことも、判断です。"},
-        ],
+        "interview": [],
     }
 
 
