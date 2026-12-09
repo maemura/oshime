@@ -21,7 +21,7 @@ jobs:
       - name: Generate AI commentary
         continue-on-error: true
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ""  # Run local stock-data commentary without the Gemini API.
         run: python generate_commentary.py
       - name: Generate diary draft (afternoon only)
         if: github.event.schedule == '0 7 * * 1-5' || github.event_name == 'workflow_dispatch'
