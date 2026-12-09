@@ -1152,7 +1152,7 @@ h2,h3{color:var(--neon-cyan)!important;text-shadow:0 0 10px rgba(0,245,255,0.4);
       <div class="mkt-header">
         <div class="mkt-avatar">🤖</div>
         <div>
-          <div class="mkt-who">かぶのすけ（AI）の今日の見立て</div>
+          <div class="mkt-who">かぶのすけの相場メモ</div>
           <div class="mkt-when" id="mktCommentDate"></div>
         </div>
       </div>
@@ -3018,16 +3018,29 @@ async function loadCommentary(){
     var res=await fetch('commentary.json?t='+Date.now());
     if(!res.ok)throw new Error('not found');
     commentaryData=await res.json();
+    const legacyFallback=commentaryData.market?.tags?.some(t=>t==='🤖AI一時休止');
+    if(legacyFallback){
+      commentaryData=null;
+      document.getElementById('mktCommentBody').textContent='旧形式の自動解説は非表示。次回のスキャン後、比較できる日足だけを集計します。';
+      document.getElementById('mktCommentSection').style.display='';
+      return;
+    }
     // Render market comment (A)
     if(commentaryData.market){
       var m=commentaryData.market;
       document.getElementById('mktCommentBody').innerHTML=m.text||'';
       document.getElementById('mktCommentDate').textContent=commentaryData.date||'';
       // Tags
-      var tagsHtml=(m.tags||[]).map(function(t){
-        return'<span class="mkt-tag '+(t.type||'neutral')+'">'+t.label+'</span>';
-      }).join('');
-      document.getElementById('mktCommentTags').innerHTML=tagsHtml;
+      const tags=document.getElementById('mktCommentTags');
+      tags.replaceChildren();
+      for(const t of m.tags||[]){
+        const label=typeof t==='string'?t:t?.label;
+        if(!label)continue;
+        const tag=document.createElement('span');
+        tag.className='mkt-tag '+(t?.type||'neutral');
+        tag.textContent=label;
+        tags.append(tag);
+      }
       // Sources
       var srcHtml=(m.sources||[]).map(function(s){
         return'<span class="mkt-src">'+s+'</span>';
