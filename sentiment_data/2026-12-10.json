@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-10",
+  "collected_at": "2026-12-10 00:13",
+  "mode": "keywords",
+  "channels_checked": 9,
+  "videos_processed": 25,
+  "entry_count": 30,
+  "entries": [
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテ",
+      "video_url": "https://www.youtube.com/watch?v=Rh1NhkJAKqc",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテ",
+      "video_url": "https://www.youtube.com/watch?v=Rh1NhkJAKqc",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテ",
+      "video_url": "https://www.youtube.com/watch?v=Rh1NhkJAKqc",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテ",
+      "video_url": "https://www.youtube.com/watch?v=Rh1NhkJAKqc",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテ",
+      "video_url": "https://www.youtube.com/watch?v=CD3kHR34Zwk",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテ",
+      "video_url": "https://www.youtube.com/watch?v=CD3kHR34Zwk",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテ",
+      "video_url": "https://www.youtube.com/watch?v=CD3kHR34Zwk",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/9【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。FOMCで米国株、ナスダック、ハイテ",
+      "video_url": "https://www.youtube.com/watch?v=CD3kHR34Zwk",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク",
+      "video_url": "https://www.youtube.com/watch?v=0MrxwL_phxE",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク",
+      "video_url": "https://www.youtube.com/watch?v=0MrxwL_phxE",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク",
+      "video_url": "https://www.youtube.com/watch?v=0MrxwL_phxE",
+      "topic": "AI関連",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: AI関連"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク",
+      "video_url": "https://www.youtube.com/watch?v=0MrxwL_phxE",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/8【日本株空売り爆増足りない‼半導体株急落助かった⁉】日経平均後場急伸、AI関連踏み上げ。キオクシア弱すぎる。ドル円160円。米国株、ナスダック、ハイテク",
+      "video_url": "https://www.youtube.com/watch?v=0MrxwL_phxE",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "ＡＮＹＣＯＬＯＲ上方修正増配。円安、１６１円突破！耐量子暗号（PQC）関連異変。アシックス増配。～あす上がる株　2026年１２月１０日（木）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=-0af2nGR3u8",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "ＡＮＹＣＯＬＯＲ上方修正増配。円安、１６１円突破！耐量子暗号（PQC）関連異変。アシックス増配。～あす上がる株　2026年１２月１０日（木）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=-0af2nGR3u8",
+      "topic": "円安",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 円安"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "半導体また急落。PQCは大型株へ。NECが本命視。UBS証券の思惑通りに。2026年１２月９日（水）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情",
+      "video_url": "https://www.youtube.com/watch?v=7NWo-y7TsrI",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "半導体また急落。PQCは大型株へ。NECが本命視。UBS証券の思惑通りに。2026年１２月９日（水）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情",
+      "video_url": "https://www.youtube.com/watch?v=7NWo-y7TsrI",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "日経、千円超安から大逆転！UBS証券本気か？サムコ大幅増益の好決算。～あす上がる株　2026年１２月９日（水）に上がる銘柄。最新の日本株情報。高配当株の株価やデ",
+      "video_url": "https://www.youtube.com/watch?v=TgXGYGBWeAo",
+      "topic": "日経",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "日経、千円超安から大逆転！UBS証券本気か？サムコ大幅増益の好決算。～あす上がる株　2026年１２月９日（水）に上がる銘柄。最新の日本株情報。高配当株の株価やデ",
+      "video_url": "https://www.youtube.com/watch?v=TgXGYGBWeAo",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "日経、千円超安から大逆転！UBS証券本気か？サムコ大幅増益の好決算。～あす上がる株　2026年１２月９日（水）に上がる銘柄。最新の日本株情報。高配当株の株価やデ",
+      "video_url": "https://www.youtube.com/watch?v=TgXGYGBWeAo",
+      "topic": "決算",
+      "category": "event",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 決算"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "【利回り15％も】AI株暴落しても強い！内需×累進配当株３選",
+      "video_url": "https://www.youtube.com/watch?v=-M2m0DSU1mI",
+      "topic": "配当",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "【上昇終了】日経平均の反発は本物か？息切れの可能性も",
+      "video_url": "https://www.youtube.com/watch?v=JjVfryz_8Ck",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "不況がチャンス！今、利回り上昇中の割安高配当株３選#shorts",
+      "video_url": "https://www.youtube.com/watch?v=5JbPYpRPbbI",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "長期金利低下で銀行株がヤバい！資産崩壊寸前",
+      "video_url": "https://www.youtube.com/watch?v=MLVPtUQZSBg",
+      "topic": "金利",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 金利"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "長期金利低下で銀行株がヤバい！資産崩壊寸前",
+      "video_url": "https://www.youtube.com/watch?v=MLVPtUQZSBg",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "ナンピン希望も怖くて足踏み・・１２月注目高配当",
+      "video_url": "https://www.youtube.com/watch?v=hdNBKD5eaUo",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "野村不動産優待爆誕か！？内容考えてみた",
+      "video_url": "https://www.youtube.com/watch?v=6t5kkBeSNwA",
+      "topic": "不動産",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 不動産"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
+      "video_title": "日経先物１２００円高！で6万円回復。FRB利上げ継続を示唆も",
+      "video_url": "https://www.youtube.com/watch?v=XHccbt2Qv90",
+      "topic": "日経",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
+      "video_title": "日経先物１２００円高！で6万円回復。FRB利上げ継続を示唆も",
+      "video_url": "https://www.youtube.com/watch?v=XHccbt2Qv90",
+      "topic": "円高",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 円高"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
+      "video_title": "日経先物１２００円高！で6万円回復。FRB利上げ継続を示唆も",
+      "video_url": "https://www.youtube.com/watch?v=XHccbt2Qv90",
+      "topic": "FRB",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: FRB"
+    }
+  ],
+  "summary": {
+    "by_channel": {
+      "Sho's投資情報局": {
+        "bull": 0,
+        "bear": 13
+      },
+      "株リアルライブ": {
+        "bull": 7,
+        "bear": 0
+      },
+      "ひげづら株ちゃんねる": {
+        "bull": 0,
+        "bear": 0
+      },
+      "トレードラボ": {
+        "bull": 2,
+        "bear": 1
+      },
+      "ばっちゃまの投資チャンネル": {
+        "bull": 0,
+        "bear": 0
+      },
+      "優待ライダー": {
+        "bull": 1,
+        "bear": 0
+      },
+      "たばたの投資ch": {
+        "bull": 0,
+        "bear": 0
+      },
+      "つばめ投資顧問": {
+        "bull": 0,
+        "bear": 0
+      },
+      "STOCKVOICE": {
+        "bull": 0,
+        "bear": 0
+      }
+    },
+    "by_topic": {
+      "日経平均": {
+        "count": 4,
+        "sentiment": "bearish",
+        "sources": [
+          "Sho's投資情報局",
+          "トレードラボ"
+        ]
+      },
+      "半導体": {
+        "count": 4,
+        "sentiment": "bearish",
+        "sources": [
+          "Sho's投資情報局",
+          "株リアルライブ"
+        ]
+      },
+      "ナスダック": {
+        "count": 3,
+        "sentiment": "bearish",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "ドル円": {
+        "count": 3,
+        "sentiment": "bearish",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "AI関連": {
+        "count": 1,
+        "sentiment": "bearish",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "高配当": {
+        "count": 5,
+        "sentiment": "bullish",
+        "sources": [
+          "優待ライダー",
+          "トレードラボ",
+          "株リアルライブ"
+        ]
+      },
+      "円安": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "日経": {
+        "count": 2,
+        "sentiment": "bullish",
+        "sources": [
+          "たばたの投資ch",
+          "株リアルライブ"
+        ]
+      },
+      "決算": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "配当": {
+        "count": 1,
+        "sentiment": "bearish",
+        "sources": [
+          "トレードラボ"
+        ]
+      },
+      "金利": {
+        "count": 1,
+        "sentiment": "neutral",
+        "sources": [
+          "優待ライダー"
+        ]
+      },
+      "銀行": {
+        "count": 1,
+        "sentiment": "neutral",
+        "sources": [
+          "優待ライダー"
+        ]
+      },
+      "不動産": {
+        "count": 1,
+        "sentiment": "neutral",
+        "sources": [
+          "優待ライダー"
+        ]
+      },
+      "円高": {
+        "count": 1,
+        "sentiment": "neutral",
+        "sources": [
+          "たばたの投資ch"
+        ]
+      },
+      "FRB": {
+        "count": 1,
+        "sentiment": "neutral",
+        "sources": [
+          "たばたの投資ch"
+        ]
+      }
+    },
+    "hot_words": [
+      "高配当",
+      "日経平均",
+      "半導体",
+      "ナスダック",
+      "ドル円",
+      "日経",
+      "AI関連",
+      "円安",
+      "決算",
+      "配当",
+      "金利",
+      "銀行",
+      "不動産",
+      "円高",
+      "FRB"
+    ]
+  }
+}
