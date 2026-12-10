@@ -24,13 +24,6 @@
       "sources": 1
     },
     {
-      "word": "日経",
-      "size": "md",
-      "mood": "greed",
-      "count": 2,
-      "sources": 2
-    },
-    {
       "word": "円安",
       "size": "sm",
       "mood": "greed",
@@ -39,6 +32,13 @@
     },
     {
       "word": "金利",
+      "size": "sm",
+      "mood": "calm",
+      "count": 1,
+      "sources": 1
+    },
+    {
+      "word": "日経",
       "size": "sm",
       "mood": "calm",
       "count": 1,
@@ -61,32 +61,18 @@
   ],
   "institutional": [
     {
+      "word": "半導体",
+      "size": "xl",
+      "mood": "fear",
+      "count": 5,
+      "sources": 2
+    },
+    {
       "word": "高配当",
       "size": "xl",
       "mood": "greed",
       "count": 5,
       "sources": 3
-    },
-    {
-      "word": "半導体",
-      "size": "lg",
-      "mood": "fear",
-      "count": 4,
-      "sources": 2
-    },
-    {
-      "word": "AI関連",
-      "size": "sm",
-      "mood": "fear",
-      "count": 1,
-      "sources": 1
-    },
-    {
-      "word": "決算",
-      "size": "sm",
-      "mood": "greed",
-      "count": 1,
-      "sources": 1
     },
     {
       "word": "配当",
@@ -101,9 +87,7 @@
       "mood": "calm",
       "count": 1,
       "sources": 1
-    }
-  ],
-  "retail": [
+    },
     {
       "word": "不動産",
       "size": "sm",
@@ -111,5 +95,6 @@
       "count": 1,
       "sources": 1
     }
-  ]
+  ],
+  "retail": []
 }
