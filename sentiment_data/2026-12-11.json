@@ -1,10 +1,10 @@
 {
   "date": "2026-12-11",
-  "collected_at": "2026-12-11 02:45",
+  "collected_at": "2026-12-11 10:57",
   "mode": "keywords",
   "channels_checked": 9,
-  "videos_processed": 25,
-  "entry_count": 28,
+  "videos_processed": 24,
+  "entry_count": 27,
   "entries": [
     {
       "source": "youtube",
@@ -141,6 +141,50 @@
     {
       "source": "youtube",
       "channel": "株リアルライブ",
+      "video_title": "日経2,000円安、その理由。AI・半導体株急落。楽天証券また流出。2026年１２月１１日（金）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=0krl8jXE-Cc",
+      "topic": "日経",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "日経2,000円安、その理由。AI・半導体株急落。楽天証券また流出。2026年１２月１１日（金）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=0krl8jXE-Cc",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "日経2,000円安、その理由。AI・半導体株急落。楽天証券また流出。2026年１２月１１日（金）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=0krl8jXE-Cc",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "日経2,000円安、その理由。AI・半導体株急落。楽天証券また流出。2026年１２月１１日（金）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=0krl8jXE-Cc",
+      "topic": "円安",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 円安"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
       "video_title": "ANYCOLORストップ高！ＨｉＪｏＪｏ好決算。アイン増益。三井ハイテック上方増配。オアシスが。～あす上がる株　2026年１２月１１日（金）に上がる銘柄。最新の",
       "video_url": "https://www.youtube.com/watch?v=0qHq7NgBllk",
       "topic": "高配当",
@@ -181,28 +225,6 @@
       "sentiment": "bullish",
       "confidence": 0.4,
       "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "ＡＮＹＣＯＬＯＲ上方修正増配。円安、１６１円突破！耐量子暗号（PQC）関連異変。アシックス増配。～あす上がる株　2026年１２月１０日（木）に上がる銘柄。最新の",
-      "video_url": "https://www.youtube.com/watch?v=-0af2nGR3u8",
-      "topic": "高配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "ＡＮＹＣＯＬＯＲ上方修正増配。円安、１６１円突破！耐量子暗号（PQC）関連異変。アシックス増配。～あす上がる株　2026年１２月１０日（木）に上がる銘柄。最新の",
-      "video_url": "https://www.youtube.com/watch?v=-0af2nGR3u8",
-      "topic": "円安",
-      "category": "macro",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 円安"
     },
     {
       "source": "youtube",
@@ -272,47 +294,14 @@
     },
     {
       "source": "youtube",
-      "channel": "たばたの投資ch",
-      "video_title": "日経先物2200円安で5万8000円割れ！NYダウ急落1586ドル安アメリカ株が３指数とも大幅下落。今日はメジャーSQ",
-      "video_url": "https://www.youtube.com/watch?v=r-wdi8-q7Cc",
-      "topic": "日経",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: 日経"
-    },
-    {
-      "source": "youtube",
-      "channel": "たばたの投資ch",
-      "video_title": "日経先物2200円安で5万8000円割れ！NYダウ急落1586ドル安アメリカ株が３指数とも大幅下落。今日はメジャーSQ",
-      "video_url": "https://www.youtube.com/watch?v=r-wdi8-q7Cc",
-      "topic": "ダウ",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: ダウ"
-    },
-    {
-      "source": "youtube",
-      "channel": "たばたの投資ch",
-      "video_title": "日経先物2200円安で5万8000円割れ！NYダウ急落1586ドル安アメリカ株が３指数とも大幅下落。今日はメジャーSQ",
-      "video_url": "https://www.youtube.com/watch?v=r-wdi8-q7Cc",
-      "topic": "円安",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: 円安"
-    },
-    {
-      "source": "youtube",
       "channel": "STOCKVOICE",
-      "video_title": "実質金利＞潜在成長率 リセッション警戒？ 債券に投資妙味【WORLD MARKETZ】塚本憲弘さん／マネックス証券 2026/12/10",
-      "video_url": "https://www.youtube.com/watch?v=l4yvDv7gsQE",
-      "topic": "金利",
+      "video_title": "ドル円4カ月半ぶり高値、口先介入が効きにくい3つの理由【FXフォーカス】12月11日 外為どっとコム総合研究所 神田卓也さん",
+      "video_url": "https://www.youtube.com/watch?v=X8LIQTuedEs",
+      "topic": "ドル円",
       "category": "macro",
       "sentiment": "neutral",
       "confidence": 0.4,
-      "summary": "キーワード: 金利"
+      "summary": "キーワード: ドル円"
     }
   ],
   "summary": {
@@ -322,11 +311,7 @@
         "bear": 12
       },
       "株リアルライブ": {
-        "bull": 6,
-        "bear": 0
-      },
-      "ひげづら株ちゃんねる": {
-        "bull": 0,
+        "bull": 8,
         "bear": 0
       },
       "トレードラボ": {
@@ -343,7 +328,7 @@
       },
       "たばたの投資ch": {
         "bull": 0,
-        "bear": 3
+        "bear": 0
       },
       "つばめ投資顧問": {
         "bull": 0,
@@ -364,7 +349,7 @@
         ]
       },
       "半導体": {
-        "count": 4,
+        "count": 5,
         "sentiment": "bearish",
         "sources": [
           "株リアルライブ",
@@ -379,10 +364,18 @@
         ]
       },
       "ドル円": {
-        "count": 3,
+        "count": 4,
         "sentiment": "bearish",
         "sources": [
-          "Sho's投資情報局"
+          "Sho's投資情報局",
+          "STOCKVOICE"
+        ]
+      },
+      "日経": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
         ]
       },
       "高配当": {
@@ -390,8 +383,15 @@
         "sentiment": "bullish",
         "sources": [
           "優待ライダー",
-          "株リアルライブ",
-          "トレードラボ"
+          "トレードラボ",
+          "株リアルライブ"
+        ]
+      },
+      "円安": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
         ]
       },
       "決算": {
@@ -399,14 +399,6 @@
         "sentiment": "bullish",
         "sources": [
           "株リアルライブ"
-        ]
-      },
-      "円安": {
-        "count": 2,
-        "sentiment": "bullish",
-        "sources": [
-          "株リアルライブ",
-          "たばたの投資ch"
         ]
       },
       "配当": {
@@ -417,11 +409,10 @@
         ]
       },
       "金利": {
-        "count": 2,
+        "count": 1,
         "sentiment": "neutral",
         "sources": [
-          "優待ライダー",
-          "STOCKVOICE"
+          "優待ライダー"
         ]
       },
       "銀行": {
@@ -430,35 +421,20 @@
         "sources": [
           "優待ライダー"
         ]
-      },
-      "日経": {
-        "count": 1,
-        "sentiment": "bearish",
-        "sources": [
-          "たばたの投資ch"
-        ]
-      },
-      "ダウ": {
-        "count": 1,
-        "sentiment": "bearish",
-        "sources": [
-          "たばたの投資ch"
-        ]
       }
     },
     "hot_words": [
+      "半導体",
       "高配当",
       "日経平均",
-      "半導体",
-      "ナスダック",
       "ドル円",
+      "ナスダック",
+      "日経",
       "円安",
-      "金利",
       "決算",
       "配当",
-      "銀行",
-      "日経",
-      "ダウ"
+      "金利",
+      "銀行"
     ]
   }
 }
