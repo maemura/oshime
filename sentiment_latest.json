@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "mode": "keywords",
   "macro": [
     {
@@ -48,17 +48,17 @@
   "institutional": [
     {
       "word": "半導体",
-      "size": "xl",
+      "size": "lg",
       "mood": "fear",
-      "count": 5,
+      "count": 4,
       "sources": 2
     },
     {
       "word": "高配当",
-      "size": "xl",
+      "size": "lg",
       "mood": "greed",
-      "count": 5,
-      "sources": 3
+      "count": 3,
+      "sources": 1
     },
     {
       "word": "決算",
