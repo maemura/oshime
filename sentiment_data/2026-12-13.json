@@ -1,10 +1,10 @@
 {
   "date": "2026-12-13",
-  "collected_at": "2026-12-13 01:21",
+  "collected_at": "2026-12-13 09:11",
   "mode": "keywords",
   "channels_checked": 9,
   "videos_processed": 25,
-  "entry_count": 23,
+  "entry_count": 22,
   "entries": [
     {
       "source": "youtube",
@@ -239,17 +239,6 @@
     },
     {
       "source": "youtube",
-      "channel": "たばたの投資ch",
-      "video_title": "日銀が追加利上げへ!?日本経済への影響は？？",
-      "video_url": "https://www.youtube.com/watch?v=1lIcDM00vT4",
-      "topic": "日銀",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: 日銀"
-    },
-    {
-      "source": "youtube",
       "channel": "STOCKVOICE",
       "video_title": "ドル円4カ月半ぶり高値、口先介入が効きにくい3つの理由【FXフォーカス】12月11日 外為どっとコム総合研究所 神田卓也さん",
       "video_url": "https://www.youtube.com/watch?v=X8LIQTuedEs",
@@ -311,8 +300,8 @@
         "count": 4,
         "sentiment": "bearish",
         "sources": [
-          "株リアルライブ",
-          "Sho's投資情報局"
+          "Sho's投資情報局",
+          "株リアルライブ"
         ]
       },
       "ナスダック": {
@@ -334,8 +323,8 @@
         "count": 5,
         "sentiment": "bullish",
         "sources": [
-          "トレードラボ",
           "優待ライダー",
+          "トレードラボ",
           "株リアルライブ"
         ]
       },
@@ -359,13 +348,6 @@
         "sources": [
           "トレードラボ"
         ]
-      },
-      "日銀": {
-        "count": 1,
-        "sentiment": "neutral",
-        "sources": [
-          "たばたの投資ch"
-        ]
       }
     },
     "hot_words": [
@@ -376,8 +358,7 @@
       "ナスダック",
       "日経",
       "円安",
-      "配当",
-      "日銀"
+      "配当"
     ]
   }
 }
