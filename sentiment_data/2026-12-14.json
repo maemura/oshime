@@ -1,14 +1,58 @@
 {
   "date": "2026-12-14",
-  "collected_at": "2026-12-14 01:09",
+  "collected_at": "2026-12-14 09:34",
   "mode": "keywords",
   "channels_checked": 9,
   "videos_processed": 26,
-  "entry_count": 24,
+  "entry_count": 23,
   "entries": [
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=nDSTIn-d6ys",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=nDSTIn-d6ys",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=nDSTIn-d6ys",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=nDSTIn-d6ys",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
       "video_title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急",
       "video_url": "https://www.youtube.com/watch?v=8Jnvfs31tiA",
       "topic": "日経平均",
@@ -88,50 +132,6 @@
       "channel": "Sho's投資情報局",
       "video_title": "12/12【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急",
       "video_url": "https://www.youtube.com/watch?v=0mXFhKSQ1VI",
-      "topic": "ドル円",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: ドル円"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どう",
-      "video_url": "https://www.youtube.com/watch?v=DPDedGE4oW8",
-      "topic": "日経平均",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: 日経平均"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どう",
-      "video_url": "https://www.youtube.com/watch?v=DPDedGE4oW8",
-      "topic": "半導体",
-      "category": "sector",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: 半導体"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どう",
-      "video_url": "https://www.youtube.com/watch?v=DPDedGE4oW8",
-      "topic": "ナスダック",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: ナスダック"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/11【半導体株ついに崩壊か‼】日本株危機的状況。NANDメモリー価格急落でキオクシア急落。日経平均弱い。ドル円161円。米国株、ナスダック、ハイテク株どう",
-      "video_url": "https://www.youtube.com/watch?v=DPDedGE4oW8",
       "topic": "ドル円",
       "category": "macro",
       "sentiment": "bearish",
@@ -258,24 +258,13 @@
       "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: 金利"
-    },
-    {
-      "source": "youtube",
-      "channel": "STOCKVOICE",
-      "video_title": "ドル円4カ月半ぶり高値、口先介入が効きにくい3つの理由【FXフォーカス】12月11日 外為どっとコム総合研究所 神田卓也さん",
-      "video_url": "https://www.youtube.com/watch?v=X8LIQTuedEs",
-      "topic": "ドル円",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: ドル円"
     }
   ],
   "summary": {
     "by_channel": {
       "Sho's投資情報局": {
         "bull": 0,
-        "bear": 12
+        "bear": 8
       },
       "株リアルライブ": {
         "bull": 4,
@@ -333,10 +322,9 @@
         ]
       },
       "ドル円": {
-        "count": 4,
+        "count": 3,
         "sentiment": "bearish",
         "sources": [
-          "STOCKVOICE",
           "Sho's投資情報局"
         ]
       },
@@ -344,9 +332,9 @@
         "count": 5,
         "sentiment": "bullish",
         "sources": [
-          "株リアルライブ",
           "トレードラボ",
-          "優待ライダー"
+          "優待ライダー",
+          "株リアルライブ"
         ]
       },
       "防衛": {
@@ -388,10 +376,10 @@
     },
     "hot_words": [
       "高配当",
-      "ドル円",
       "日経平均",
       "半導体",
       "ナスダック",
+      "ドル円",
       "配当",
       "防衛",
       "日経",

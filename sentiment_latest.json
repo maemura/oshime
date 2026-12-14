@@ -3,13 +3,6 @@
   "mode": "keywords",
   "macro": [
     {
-      "word": "ドル円",
-      "size": "lg",
-      "mood": "fear",
-      "count": 4,
-      "sources": 2
-    },
-    {
       "word": "日経平均",
       "size": "lg",
       "mood": "fear",
@@ -18,6 +11,13 @@
     },
     {
       "word": "ナスダック",
+      "size": "lg",
+      "mood": "fear",
+      "count": 3,
+      "sources": 1
+    },
+    {
+      "word": "ドル円",
       "size": "lg",
       "mood": "fear",
       "count": 3,
