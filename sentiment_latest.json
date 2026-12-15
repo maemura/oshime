@@ -5,29 +5,22 @@
     {
       "word": "日経平均",
       "size": "lg",
-      "mood": "calm",
+      "mood": "fear",
       "count": 3,
       "sources": 1
     },
     {
       "word": "ナスダック",
       "size": "lg",
-      "mood": "calm",
+      "mood": "fear",
       "count": 3,
       "sources": 1
     },
     {
       "word": "ドル円",
       "size": "lg",
-      "mood": "calm",
+      "mood": "fear",
       "count": 3,
-      "sources": 1
-    },
-    {
-      "word": "金利",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
       "sources": 1
     }
   ],
@@ -36,21 +29,14 @@
       "word": "高配当",
       "size": "xl",
       "mood": "greed",
-      "count": 6,
-      "sources": 3
+      "count": 5,
+      "sources": 2
     },
     {
       "word": "半導体",
       "size": "lg",
-      "mood": "calm",
+      "mood": "fear",
       "count": 3,
-      "sources": 1
-    },
-    {
-      "word": "防衛",
-      "size": "md",
-      "mood": "greed",
-      "count": 2,
       "sources": 1
     },
     {
@@ -61,9 +47,16 @@
       "sources": 2
     },
     {
-      "word": "不動産",
+      "word": "銀行",
+      "size": "md",
+      "mood": "fear",
+      "count": 2,
+      "sources": 2
+    },
+    {
+      "word": "防衛",
       "size": "sm",
-      "mood": "calm",
+      "mood": "greed",
       "count": 1,
       "sources": 1
     }
