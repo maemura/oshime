@@ -1,40 +1,26 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "mode": "keywords",
   "macro": [
     {
       "word": "日経平均",
       "size": "lg",
-      "mood": "fear",
+      "mood": "calm",
       "count": 3,
       "sources": 1
     },
     {
       "word": "ナスダック",
       "size": "lg",
-      "mood": "fear",
+      "mood": "calm",
       "count": 3,
       "sources": 1
     },
     {
       "word": "ドル円",
       "size": "lg",
-      "mood": "fear",
+      "mood": "calm",
       "count": 3,
-      "sources": 1
-    },
-    {
-      "word": "日経",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
-    },
-    {
-      "word": "円高",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
       "sources": 1
     },
     {
@@ -50,14 +36,21 @@
       "word": "高配当",
       "size": "xl",
       "mood": "greed",
-      "count": 5,
+      "count": 6,
       "sources": 3
     },
     {
       "word": "半導体",
       "size": "lg",
-      "mood": "fear",
+      "mood": "calm",
       "count": 3,
+      "sources": 1
+    },
+    {
+      "word": "防衛",
+      "size": "md",
+      "mood": "greed",
+      "count": 2,
       "sources": 1
     },
     {
@@ -68,9 +61,9 @@
       "sources": 2
     },
     {
-      "word": "防衛",
+      "word": "不動産",
       "size": "sm",
-      "mood": "greed",
+      "mood": "calm",
       "count": 1,
       "sources": 1
     }

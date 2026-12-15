@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-15",
+  "collected_at": "2026-12-15 06:51",
+  "mode": "keywords",
+  "channels_checked": 9,
+  "videos_processed": 26,
+  "entry_count": 24,
+  "entries": [
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=xl9vdiEfFfw",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=xl9vdiEfFfw",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=xl9vdiEfFfw",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=xl9vdiEfFfw",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=nDSTIn-d6ys",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=nDSTIn-d6ys",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=nDSTIn-d6ys",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=nDSTIn-d6ys",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急",
+      "video_url": "https://www.youtube.com/watch?v=8Jnvfs31tiA",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急",
+      "video_url": "https://www.youtube.com/watch?v=8Jnvfs31tiA",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急",
+      "video_url": "https://www.youtube.com/watch?v=8Jnvfs31tiA",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/13【日経平均2249円大暴落‼半導体株急落続くか⁉️】海外投資家が日本株大量売却。キオクシア急落助かる⁉ドル円161円。米国株、ナスダック、ハイテク株急",
+      "video_url": "https://www.youtube.com/watch?v=8Jnvfs31tiA",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "スマートニュース上場、しかし・・・。韓国SKハイニックスが、日本に工場を建設。耐量子暗号銘柄が、再び。2026年１２月１５日（火）～明日上がる株。最新の日本株情",
+      "video_url": "https://www.youtube.com/watch?v=hjbIOeqjGG4",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "東京電力、急騰。防衛費増額で下げ？神戸物産が増益・増配。鳥貴族は急落。～あす上がる株　2026年１２月１５日（火）に上がる銘柄。最新の日本株情報。高配当株の株価",
+      "video_url": "https://www.youtube.com/watch?v=Nv7-g4YbvvE",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "東京電力、急騰。防衛費増額で下げ？神戸物産が増益・増配。鳥貴族は急落。～あす上がる株　2026年１２月１５日（火）に上がる銘柄。最新の日本株情報。高配当株の株価",
+      "video_url": "https://www.youtube.com/watch?v=Nv7-g4YbvvE",
+      "topic": "防衛",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 防衛"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "防衛費、大幅増額へ。12/29に持っていたら、大損する銘柄。あす急落しそうな４銘柄。あす急騰しそうな３銘柄。12月13日:日曜版。～あす上がる株。最新の日本株情",
+      "video_url": "https://www.youtube.com/watch?v=e74zK6Mhooo",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "防衛費、大幅増額へ。12/29に持っていたら、大損する銘柄。あす急落しそうな４銘柄。あす急騰しそうな３銘柄。12月13日:日曜版。～あす上がる株。最新の日本株情",
+      "video_url": "https://www.youtube.com/watch?v=e74zK6Mhooo",
+      "topic": "防衛",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 防衛"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "【株価10分の1】あの高配当株が安く手に入る！12月分割の注目株４選",
+      "video_url": "https://www.youtube.com/watch?v=fue9Ewpxw8Q",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "2030年まで配当利回り5.7％が確定した高配当株＋特定口座の改悪まであと1年ほか【コメント返し】#shorts",
+      "video_url": "https://www.youtube.com/watch?v=BrQXgaeqDeg",
+      "topic": "配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "底打ちを狙える12月権利の高配当３銘柄【利回り4%】#shorts",
+      "video_url": "https://www.youtube.com/watch?v=dh4vYRIJY5k",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "DOE10%で累進配当が魅力！買い逃し高配当",
+      "video_url": "https://www.youtube.com/watch?v=maPnRzORlgE",
+      "topic": "配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "年末急落相場で１２月狙い撃ち！厳選高配当１０銘柄",
+      "video_url": "https://www.youtube.com/watch?v=3d3Oa6LOJ6I",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
+      "video_title": "【爆上げ】僕言いましたよね？長期金利低下で&quot;住友不動産&quot;が爆上げ!!",
+      "video_url": "https://www.youtube.com/watch?v=QAQJ_R8AKPE",
+      "topic": "金利",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 金利"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
+      "video_title": "【爆上げ】僕言いましたよね？長期金利低下で&quot;住友不動産&quot;が爆上げ!!",
+      "video_url": "https://www.youtube.com/watch?v=QAQJ_R8AKPE",
+      "topic": "不動産",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 不動産"
+    }
+  ],
+  "summary": {
+    "by_channel": {
+      "Sho's投資情報局": {
+        "bull": 0,
+        "bear": 4
+      },
+      "株リアルライブ": {
+        "bull": 5,
+        "bear": 0
+      },
+      "ひげづら株ちゃんねる": {
+        "bull": 0,
+        "bear": 0
+      },
+      "トレードラボ": {
+        "bull": 3,
+        "bear": 0
+      },
+      "ばっちゃまの投資チャンネル": {
+        "bull": 0,
+        "bear": 0
+      },
+      "優待ライダー": {
+        "bull": 1,
+        "bear": 0
+      },
+      "たばたの投資ch": {
+        "bull": 0,
+        "bear": 0
+      },
+      "つばめ投資顧問": {
+        "bull": 0,
+        "bear": 0
+      },
+      "STOCKVOICE": {
+        "bull": 0,
+        "bear": 0
+      }
+    },
+    "by_topic": {
+      "日経平均": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "半導体": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "ナスダック": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "ドル円": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "高配当": {
+        "count": 6,
+        "sentiment": "bullish",
+        "sources": [
+          "トレードラボ",
+          "株リアルライブ",
+          "優待ライダー"
+        ]
+      },
+      "防衛": {
+        "count": 2,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "配当": {
+        "count": 2,
+        "sentiment": "bullish",
+        "sources": [
+          "トレードラボ",
+          "優待ライダー"
+        ]
+      },
+      "金利": {
+        "count": 1,
+        "sentiment": "neutral",
+        "sources": [
+          "たばたの投資ch"
+        ]
+      },
+      "不動産": {
+        "count": 1,
+        "sentiment": "neutral",
+        "sources": [
+          "たばたの投資ch"
+        ]
+      }
+    },
+    "hot_words": [
+      "高配当",
+      "日経平均",
+      "半導体",
+      "ナスダック",
+      "ドル円",
+      "防衛",
+      "配当",
+      "金利",
+      "不動産"
+    ]
+  }
+}
