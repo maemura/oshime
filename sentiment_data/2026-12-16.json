@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "collected_at": "2026-12-16 04:27",
+  "collected_at": "2026-12-16 09:31",
   "mode": "keywords",
   "channels_checked": 9,
   "videos_processed": 26,
@@ -9,6 +9,50 @@
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
+      "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=D3MbuP-GLEU",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=D3MbuP-GLEU",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=D3MbuP-GLEU",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/16【日本株木っ端微塵‼️半導体株また騙し上げ⁉️】日経平均年末確定⁉️でバリュー株も安い。キオクシア往復ビンタ。ドル円161円。米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=D3MbuP-GLEU",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
       "video_title": "12/15【日本株空売り激減‼️半導体株投げ売り加速で日経平均再警戒。キオクシア暴落助からない⁉️ドル円161円。米国株、ナスダック、ハイテク株SQ荒れるか。仮",
       "video_url": "https://www.youtube.com/watch?v=fkGR-35Pcio",
       "topic": "日経平均",
@@ -91,50 +135,6 @@
       "topic": "ドル円",
       "category": "macro",
       "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: ドル円"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
-      "video_url": "https://www.youtube.com/watch?v=xl9vdiEfFfw",
-      "topic": "日経平均",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: 日経平均"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
-      "video_url": "https://www.youtube.com/watch?v=xl9vdiEfFfw",
-      "topic": "半導体",
-      "category": "sector",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: 半導体"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
-      "video_url": "https://www.youtube.com/watch?v=xl9vdiEfFfw",
-      "topic": "ナスダック",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: ナスダック"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/14【日本株投げ売り警戒‼️半導体株信用期日ついに来るぞ‼️】キオクシア上値重い。日経平均上昇でバリュー株も強い。ドル円161円。米国株、ナスダック、ハイ",
-      "video_url": "https://www.youtube.com/watch?v=xl9vdiEfFfw",
-      "topic": "ドル円",
-      "category": "macro",
-      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: ドル円"
     },
@@ -251,6 +251,17 @@
     {
       "source": "youtube",
       "channel": "たばたの投資ch",
+      "video_title": "不動産価格は株価を見れば先読みできる!?今後の不動産市況を語る!!",
+      "video_url": "https://www.youtube.com/watch?v=Sbx6e3ImHjw",
+      "topic": "不動産",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 不動産"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
       "video_title": "日経先物1100円下落で5万7000円割れ、NYダウ800ドル下落！アンソロ上場来の高値更新！NY連銀総裁、27年の追加引き締め示唆",
       "video_url": "https://www.youtube.com/watch?v=qPiV8URyC6M",
       "topic": "日経",
@@ -272,25 +283,14 @@
     },
     {
       "source": "youtube",
-      "channel": "たばたの投資ch",
-      "video_title": "住友不動産爆上げ！散々僕言いましたよね？",
-      "video_url": "https://www.youtube.com/watch?v=z_CnOXOyw4o",
-      "topic": "不動産",
-      "category": "sector",
+      "channel": "STOCKVOICE",
+      "video_title": "日銀会合の焦点、介入の可能性は？【FXフォーカス】12月16日 外為どっとコム総合研究所 宇栄原宗平さん",
+      "video_url": "https://www.youtube.com/watch?v=v9ZoHMFXrUQ",
+      "topic": "日銀",
+      "category": "macro",
       "sentiment": "neutral",
       "confidence": 0.4,
-      "summary": "キーワード: 不動産"
-    },
-    {
-      "source": "youtube",
-      "channel": "STOCKVOICE",
-      "video_title": "AI関連株に売り疲れ感【ゲスト】12月16日 岩井コスモ証券 堀内敏一さん",
-      "video_url": "https://www.youtube.com/watch?v=EXC0BHAyL3o",
-      "topic": "AI関連",
-      "category": "sector",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: AI関連"
+      "summary": "キーワード: 日銀"
     }
   ],
   "summary": {
@@ -329,7 +329,7 @@
       },
       "STOCKVOICE": {
         "bull": 0,
-        "bear": 1
+        "bear": 0
       }
     },
     "by_topic": {
@@ -365,8 +365,8 @@
         "count": 2,
         "sentiment": "bullish",
         "sources": [
-          "株リアルライブ",
-          "たばたの投資ch"
+          "たばたの投資ch",
+          "株リアルライブ"
         ]
       },
       "高配当": {
@@ -399,13 +399,6 @@
           "優待ライダー"
         ]
       },
-      "ダウ": {
-        "count": 1,
-        "sentiment": "bearish",
-        "sources": [
-          "たばたの投資ch"
-        ]
-      },
       "不動産": {
         "count": 1,
         "sentiment": "neutral",
@@ -413,9 +406,16 @@
           "たばたの投資ch"
         ]
       },
-      "AI関連": {
+      "ダウ": {
         "count": 1,
         "sentiment": "bearish",
+        "sources": [
+          "たばたの投資ch"
+        ]
+      },
+      "日銀": {
+        "count": 1,
+        "sentiment": "neutral",
         "sources": [
           "STOCKVOICE"
         ]
@@ -431,9 +431,9 @@
       "配当",
       "決算",
       "銀行",
-      "ダウ",
       "不動産",
-      "AI関連"
+      "ダウ",
+      "日銀"
     ]
   }
 }

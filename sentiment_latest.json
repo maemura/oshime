@@ -36,6 +36,13 @@
       "mood": "fear",
       "count": 1,
       "sources": 1
+    },
+    {
+      "word": "日銀",
+      "size": "sm",
+      "mood": "calm",
+      "count": 1,
+      "sources": 1
     }
   ],
   "institutional": [
@@ -82,13 +89,5 @@
       "sources": 1
     }
   ],
-  "retail": [
-    {
-      "word": "AI関連",
-      "size": "sm",
-      "mood": "fear",
-      "count": 1,
-      "sources": 1
-    }
-  ]
+  "retail": []
 }
