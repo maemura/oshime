@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "mode": "keywords",
   "macro": [
     {
@@ -21,6 +21,20 @@
       "size": "lg",
       "mood": "fear",
       "count": 3,
+      "sources": 1
+    },
+    {
+      "word": "日経",
+      "size": "md",
+      "mood": "greed",
+      "count": 2,
+      "sources": 2
+    },
+    {
+      "word": "ダウ",
+      "size": "sm",
+      "mood": "fear",
+      "count": 1,
       "sources": 1
     }
   ],
@@ -47,19 +61,34 @@
       "sources": 2
     },
     {
-      "word": "銀行",
-      "size": "md",
-      "mood": "fear",
-      "count": 2,
-      "sources": 2
-    },
-    {
-      "word": "防衛",
+      "word": "決算",
       "size": "sm",
       "mood": "greed",
       "count": 1,
       "sources": 1
+    },
+    {
+      "word": "銀行",
+      "size": "sm",
+      "mood": "fear",
+      "count": 1,
+      "sources": 1
+    },
+    {
+      "word": "不動産",
+      "size": "sm",
+      "mood": "calm",
+      "count": 1,
+      "sources": 1
     }
   ],
-  "retail": []
+  "retail": [
+    {
+      "word": "AI関連",
+      "size": "sm",
+      "mood": "fear",
+      "count": 1,
+      "sources": 1
+    }
+  ]
 }
