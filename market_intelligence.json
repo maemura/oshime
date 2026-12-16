@@ -1,379 +1,420 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16 00:17 JST",
+  "updated_at": "2026-12-16 13:00 JST",
   "note_trends": [
     {
-      "title": "2027年、日経平均は8万円に届く？ 外資は強気・国内は慎重。プロの予想を税理士が読み比べてみた",
-      "author": "TAX & TRADE | 税理士ジンの投資ノート",
+      "title": "【私の注目株】🔳 12月14日｜日経平均1,119円高。ソフトバンクGは大幅高なのに、なぜ安値に近い引け？",
+      "author": "【楽楽好奇心note】人材育成力✖️雑談力✖️ビジネスのヒン",
+      "likes": 4,
+      "price": 0,
+      "tag": "日本株",
+      "url": "https://note.com/bostonmio/n/ne535c63f0e4f"
+    },
+    {
+      "title": "FX為替介入についてはうーん【資産形成┃投資┃副業┃FIRE】",
+      "author": "ワニ太┃FX┃投資┃ガジェット",
+      "likes": 3,
+      "price": 0,
+      "tag": "株式投資",
+      "url": "https://note.com/akihanafx/n/nbe2227c3be4a"
+    },
+    {
+      "title": "「急落は買いのチャンス！」…を見送った一番の本音は、資金が足りないだけでした",
+      "author": "なおきんG（NaokinG）",
       "likes": 2,
       "price": 0,
-      "tag": "日経平均",
-      "url": "https://note.com/zin_tax202612/n/nb86d805c5ef0"
+      "tag": "日本株",
+      "url": "https://note.com/n10y_ranch_log/n/n104d49fef356"
     },
     {
-      "title": "株価予測モデルを作った。7勝1敗で調子に乗り、ピークから16万円減った",
-      "author": "SOIC",
+      "title": "JR東海（9022）の決算を初心者向けに解説｜営業利益-1.5%でも上方修正・増配・自社株買い",
+      "author": "taki /初心者向け株式投資解説",
+      "likes": 2,
+      "price": 0,
+      "tag": "日本株",
+      "url": "https://note.com/ken_taki966/n/n130ed295dd37"
+    },
+    {
+      "title": "株主優待と配当金。専業主婦のNISA戦略。",
+      "author": "ひよこママ｜専業主婦ときどき投資家",
+      "likes": 2,
+      "price": 0,
+      "tag": "株式投資",
+      "url": "https://note.com/hiyoko_0725/n/ncb3803c13591"
+    },
+    {
+      "title": "12月16日前場は713円安｜一時57,000円割れの相場と注目銘柄",
+      "author": "本間のめも帳",
       "likes": 1,
       "price": 0,
       "tag": "日本株",
-      "url": "https://note.com/honest_slug1387/n/n1262b0953755"
+      "url": "https://note.com/honmanomemo/n/ne3c046b0e322"
     },
     {
-      "title": "🦎 信用で塩漬けにした株の記録（12/15）",
-      "author": "🦎キリトカゲ",
+      "title": "【テンバガー検証】5108 ブリヂストン｜56兆円の壁と高付加価値戦略の限界",
+      "author": "🐣へのへの（全銘柄テンバガー検証中）",
       "likes": 1,
       "price": 0,
       "tag": "日本株",
-      "url": "https://note.com/kiritokage/n/n23dbb68b20cb"
+      "url": "https://note.com/henohenomohejii/n/n511c5a9f1d29"
     },
     {
-      "title": "「怖いからまず半分だけ打診買いして、下がったら買い増す」人が10年で375万円も損する理由。一番効率がいい『玉の入れ方』を検証",
-      "author": "ペコ",
+      "title": "日経225 戦況分析レポート",
+      "author": "cozo",
       "likes": 1,
       "price": 0,
       "tag": "日本株",
-      "url": "https://note.com/pecopeko/n/ndcbba303d097"
+      "url": "https://note.com/coozoo/n/n3d7d44dac239"
     },
     {
-      "title": "「25日線を割ったら損切り」を『ザラ場の自動逆指値』でやる人と『あるタイミング』まで待つ人、10年後に538万円の大差がついた話",
-      "author": "ペコ",
+      "title": "【テンバガー検証】5020 ＥＮＥＯＳホールディングス｜時価総額3兆円超から30兆円への壁とSAF・電力戦略の限界",
+      "author": "🐣へのへの（全銘柄テンバガー検証中）",
       "likes": 1,
       "price": 0,
       "tag": "日本株",
-      "url": "https://note.com/pecopeko/n/nb44139b44a42"
+      "url": "https://note.com/henohenomohejii/n/n9f017526eb00"
     },
     {
-      "title": "ChatGPTと挑む 日本株スイングトレード検証 #75",
-      "author": "LTスインガー",
+      "title": "買っておけばよかった！ミセス関連株が50日で65％上昇",
+      "author": "吾輩はJAM'sである(ミセスファン9年)",
       "likes": 1,
       "price": 0,
-      "tag": "日本株",
-      "url": "https://note.com/netahare/n/n83c4f8ce2be7"
+      "tag": "株式投資",
+      "url": "https://note.com/aoringo4886/n/n24d971fc68e5"
     },
     {
-      "title": "【12/15 JP225夜刊】米株安で下落も58,000円付近で下げ渋り！ピボットS1と米PPIを検証",
-      "author": "たくや｜相場研究室",
+      "title": "ChatGPT Skydive・Claudeウィジェットほか｜星影のニュースめも 2026/12/15",
+      "author": "星影｜Tech Hunter",
       "likes": 1,
       "price": 0,
-      "tag": "日経平均",
-      "url": "https://note.com/tmplab_note/n/nd02135308639"
+      "tag": "株式投資",
+      "url": "https://note.com/unsoluble_sugar/n/nc1dbe7d34e8c"
     },
     {
-      "title": "SOXが3%下げた翌日、日経平均はどれだけ下げるのか｜208回の物差しで12/15を測ってみた",
-      "author": "場帳",
+      "title": "【Oracle】受注残が260億ドル減ったのに、なぜ株価は崩れなかった？ AIクラウドの「受注残」の中身を読み解いてみた",
+      "author": "白鐘みのり",
       "likes": 1,
       "price": 0,
-      "tag": "日経平均",
-      "url": "https://note.com/bachoulog/n/n093ba0f623a4"
+      "tag": "株式投資",
+      "url": "https://note.com/shirogane_minori/n/n518fdae3b455"
     },
     {
-      "title": "三菱重工、安値から終値まで100株で5,000円差。なぜAIの戦績に入れなかった？｜5AI日本株100万円選手権",
-      "author": "Kumi＠AI軍師と旦那の「億」への航海日誌",
-      "likes": 1,
-      "price": 0,
-      "tag": "日経平均",
-      "url": "https://note.com/kumi_7stars/n/n279b113c51af"
-    },
-    {
-      "title": "12/15の相場まとめ|日経平均は485円安、AI・半導体が売り直され5万8,100円台に",
-      "author": "Z｜元証券マントレーダー",
+      "title": "ダウ、今年の上げをすべて失う",
+      "author": "ヒデゾー",
       "likes": 1,
       "price": 0,
       "tag": "日経平均",
-      "url": "https://note.com/z_inve/n/n08c74d117060"
+      "url": "https://note.com/hidetaya/n/n52a3b49c4cd7"
     },
     {
-      "title": "【12月15日の日本株】日経平均485円安！半導体・銀行株が下落、サイバーセキュリティ関連株は逆行高",
-      "author": "株式リサーチラボ",
+      "title": "【金融市場に異変】AI投資の限界と世界同時利上げへの警戒【2026/12/16】",
+      "author": "白鳥　望",
       "likes": 1,
       "price": 0,
       "tag": "日経平均",
-      "url": "https://note.com/kabu_research/n/n8fb009186e5c"
+      "url": "https://note.com/tori_1980/n/ne406fdd07718"
     },
     {
-      "title": "日経ネコと読む「米雇用統計とは何か：11月分の中身、FRBの2つの目標、発表後のドル円」",
-      "author": "日経ネコ",
+      "title": "【個別株分析】テクノフレックス、年間配当64円→109円へ。ただし今から受け取れるのは期末78円、100株約31万円",
+      "author": "ペンギン株ノート｜配当・優待・決算をやさしく解説",
       "likes": 0,
       "price": 0,
       "tag": "日本株",
-      "url": "https://note.com/nikkeineko/n/nd66d783c7f9a"
+      "url": "https://note.com/mimo__sa/n/na362f4f4625f"
     },
     {
-      "title": "日経ネコと読む「輸出企業6社の想定為替レート、12月8日のドル円と比べると」",
-      "author": "日経ネコ",
+      "title": "【テンバガー検証】4543 テルモ｜臓器灌流事業の革新は時価総額38兆円の壁を越えられるか",
+      "author": "🐣へのへの（全銘柄テンバガー検証中）",
       "likes": 0,
       "price": 0,
       "tag": "日本株",
-      "url": "https://note.com/nikkeineko/n/n4d6ea7fb0e3c"
+      "url": "https://note.com/henohenomohejii/n/nac869c97c074"
     },
     {
-      "title": "日経ネコと読む 耐量子暗号（PQC）とは何か：関連株のストップ高が続いた3営業日",
-      "author": "日経ネコ",
+      "title": "東京海上はなぜ下がったのか。配当株保有者の僕が、慌てて売らないために確認したこと",
+      "author": "a3016",
       "likes": 0,
       "price": 0,
       "tag": "日本株",
-      "url": "https://note.com/nikkeineko/n/n88e82f220cd4"
+      "url": "https://note.com/calm_avocet593/n/n9a02fba0f2e4"
     },
     {
-      "title": "日本国債が海外投資家に買われている？長期金利2.5％への低下は株式投資にどう影響する？",
-      "author": "はんべえ｜逆張りで育てる長期投資",
-      "likes": 0,
-      "price": 0,
-      "tag": "日本株",
-      "url": "https://note.com/hanbee_kabu/n/nd183d67e5898"
-    },
-    {
-      "title": "スマホ株アプリの定番「RSI 70以上は買われすぎだから売り・30以下は買い」を1.4万回検証したら、『70で売る』だけ真っ赤なウソだった話",
-      "author": "ペコ",
-      "likes": 0,
-      "price": 0,
-      "tag": "日本株",
-      "url": "https://note.com/pecopeko/n/n52de8cda6fcb"
-    },
-    {
-      "title": "今後「第二のウォーレン・バフェット」か決して現れない理由を考察する",
-      "author": "kwong44332",
+      "title": "【Day 8】累計投資7万円へ！ナンバーズ当選番号で組む異色のポートフォリオに新戦力登場",
+      "author": "ナンバーズ企業研究",
       "likes": 0,
       "price": 0,
       "tag": "株式投資",
-      "url": "https://note.com/kwong44332/n/n8c1c42548337"
+      "url": "https://note.com/mute_loris855/n/na5382ceeb19e"
     },
     {
-      "title": "オルカンとS&P500の開始年別・期間別の勝敗",
-      "author": "sublin",
+      "title": "私の生い立ち〜パチンコ沼で借金500万円だった僕が、資産1,000万円になるまで〜",
+      "author": "元ギャンブラー投資家まる",
       "likes": 0,
       "price": 0,
       "tag": "株式投資",
-      "url": "https://note.com/sublimation_1231/n/n3f3d4a4fcce5"
+      "url": "https://note.com/ttt8805/n/n7fb6f387f035"
     },
     {
-      "title": "【デイトレ実録｜12月15日】＋10,180円。めっちゃいい位置で利確できた！",
-      "author": "アルモとぼく｜デイトレ研究室",
+      "title": "【2026年12月】オラクル（ORCL）はやばいのか、決算で確かめる ― 売上は38%増えたのに、受注残は3か月で260億ドル減った",
+      "author": "ウマキ＠日本株・米国株・仮想通貨・FX",
       "likes": 0,
-      "price": 0,
+      "price": 300,
       "tag": "株式投資",
-      "url": "https://note.com/smart_daytrade/n/na291690fbf6f"
-    },
-    {
-      "title": "【経済レーダー】2026-12-15",
-      "author": "Walkal_JP",
-      "likes": 0,
-      "price": 0,
-      "tag": "日経平均",
-      "url": "https://note.com/large_toad7112/n/n1d87394c618c"
+      "url": "https://note.com/umaki11/n/n61f85cc5cba3"
     }
   ],
   "nikkei_headlines": [
     {
       "category": "総合",
-      "title": "金城学院大、名古屋学院大との運営統合見送りへ　共学化は1年早く",
-      "url": "https://www.nikkei.com/article/DGXZQOFD15BEM0V11C26A2000000/",
-      "date": "2026-12-15T23:03:41+09:00"
+      "title": "SK半導体工場誘致は「ラストチャンス」　宮城県の再挑戦、期限は27年夏",
+      "url": "https://www.nikkei.com/article/DGXZQOCC149U40U6A211C2000000/",
+      "date": "2026-12-16T12:20:29+09:00"
     },
     {
       "category": "総合",
-      "title": "欧州議会、ICCに「サハロフ賞」授与　赤根所長は式典欠席",
-      "url": "https://www.nikkei.com/article/DGXZQOCB15BFN0V11C26A2000000/",
-      "date": "2026-12-15T22:47:39+09:00"
+      "title": "外為12時　円相場、下落し161円台後半　米金利が下げ止まり",
+      "url": "https://www.nikkei.com/article/DGXZQOFL162RY0W6A211C2000000/",
+      "date": "2026-12-16T12:16:36+09:00"
     },
     {
       "category": "総合",
-      "title": "パル、3COINSの新作ボードゲーム発売中止　既存作品と類似性の指摘",
-      "url": "https://www.nikkei.com/article/DGXZQOUF15AV70V11C26A2000000/",
-      "date": "2026-12-15T22:20:22+09:00"
+      "title": "バローHD、不正アクセスで従業員の個人情報14万件流出",
+      "url": "https://www.nikkei.com/article/DGXZQOFD1606T0W6A211C2000000/",
+      "date": "2026-12-16T12:08:40+09:00"
     },
     {
       "category": "総合",
-      "title": "渡辺剛所属のフェイエノールト、監督辞任　6月就任も成績低迷",
-      "url": "https://www.nikkei.com/article/DGXZQOKC15B960V11C26A2000000/",
-      "date": "2026-12-15T22:12:22+09:00"
+      "title": "大分の金融機関、中小企業の伴走支援人材育成　現場対話で強みいかす",
+      "url": "https://www.nikkei.com/article/DGXZQOJC15A5R0V11C26A2000000/",
+      "date": "2026-12-16T12:06:05+09:00"
     },
     {
       "category": "総合",
-      "title": "東大卒議員が「国会赤門会」、会長に茂木氏　林・玉木・福島氏も参加",
-      "url": "https://www.nikkei.com/article/DGXZQOUA15B5C0V11C26A2000000/",
-      "date": "2026-12-15T22:00:00+09:00"
+      "title": "パラスキー距離W杯、川除大輝V　男子立位スプリント・クラシカル",
+      "url": "https://www.nikkei.com/article/DGXZQOKC162KW0W6A211C2000000/",
+      "date": "2026-12-16T12:05:31+09:00"
     },
     {
       "category": "国際",
-      "title": "欧州議会、ICCに「サハロフ賞」授与　赤根所長は式典欠席",
-      "url": "https://www.nikkei.com/article/DGXZQOCB15BFN0V11C26A2000000/",
-      "date": "2026-12-15T22:47:39+09:00"
+      "title": "SK半導体工場誘致は「ラストチャンス」　宮城県の再挑戦、期限は27年夏",
+      "url": "https://www.nikkei.com/article/DGXZQOCC149U40U6A211C2000000/",
+      "date": "2026-12-16T12:20:29+09:00"
     },
     {
       "category": "国際",
-      "title": "アストラゼネカ、1.8兆円で米バイオ企業買収　希少性肥満症薬に強み",
-      "url": "https://www.nikkei.com/article/DGXZQOGR15ADA0V11C26A2000000/",
-      "date": "2026-12-15T21:32:46+09:00"
+      "title": "米ロサンゼルス市長、急進左派のラマン氏就任　初のアジア系",
+      "url": "https://www.nikkei.com/article/DGXZQOCB161S40W6A211C2000000/",
+      "date": "2026-12-16T11:26:02+09:00"
     },
     {
       "category": "国際",
-      "title": "欧州首脳、G20サミットでロシア批判　プーチン氏は侵略の意図否定",
-      "url": "https://www.nikkei.com/article/DGXZQOCB15ABQ0V11C26A2000000/",
-      "date": "2026-12-15T21:14:26+09:00"
+      "title": "NVIDIA半導体密輸で起訴の中国企業トップが辞任、「個人的理由で」",
+      "url": "https://www.nikkei.com/article/DGXZQOGM160WX0W6A211C2000000/",
+      "date": "2026-12-16T11:15:18+09:00"
     },
     {
       "category": "国際",
-      "title": "オーストラリア中銀が保有する金の半分売却　約30年ぶり、外貨準備を拡充",
-      "url": "https://www.nikkei.com/article/DGXZQOGM158XI0V11C26A2000000/",
-      "date": "2026-12-15T21:10:14+09:00"
+      "title": "ブラジル・カナダ・メキシコが共同宣言、反トランプ関税で連携",
+      "url": "https://www.nikkei.com/article/DGXZQOGN15C420V11C26A2000000/",
+      "date": "2026-12-16T10:49:42+09:00"
     },
     {
       "category": "国際",
-      "title": "イスラエル新政権、信頼回復へ外交路線転換　ラピド外相｢ガザは悲劇｣",
-      "url": "https://www.nikkei.com/article/DGXZQOGR14AQE0U6A211C2000000/",
-      "date": "2026-12-15T18:57:32+09:00"
+      "title": "高市首相、メキシコと有識者会議の設立表明　英印首脳とも意見交換",
+      "url": "https://www.nikkei.com/article/DGXZQOUA160SZ0W6A211C2000000/",
+      "date": "2026-12-16T10:45:28+09:00"
     },
     {
       "category": "テクノロジー",
-      "title": "サイバー攻撃対策へ脆弱性情報共有　政府とオープンAIが協力覚書",
-      "url": "https://www.nikkei.com/article/DGXZQOUA1593X0V11C26A2000000/",
-      "date": "2026-12-15T21:30:00+09:00"
+      "title": "設備ストックからみた投資拡大の余地",
+      "url": "https://www.nikkei.com/article/DGXZQOUB097GV0Z01C26A2000000/",
+      "date": "2026-12-16T11:30:00+09:00"
     },
     {
       "category": "テクノロジー",
-      "title": "トムソン・ロイター、日本企業の貿易支援　AIが各国規制の情報提供",
-      "url": "https://www.nikkei.com/article/DGXZQOUC152E50V11C26A2000000/",
-      "date": "2026-12-15T18:07:18+09:00"
+      "title": "地上も走れる「翼のない空飛ぶクルマ」、中国で初飛行に成功",
+      "url": "https://www.nikkei.com/article/DGXZQOSG160DO0W6A211C2000000/",
+      "date": "2026-12-16T07:53:13+09:00"
     },
     {
       "category": "テクノロジー",
-      "title": "村田製作所社長「コンデンサー1兆円投資、上振れも」　AIで製造効率化",
-      "url": "https://www.nikkei.com/article/DGXZQOUF156E30V11C26A2000000/",
-      "date": "2026-12-15T17:03:30+09:00"
+      "title": "AIを支える巨大データセンター、わずか数百棟で州1つ分の電力",
+      "url": "https://www.nikkei.com/article/DGXZQOSG049QH0U6A201C2000000/",
+      "date": "2026-12-16T05:00:00+09:00"
     },
     {
       "category": "テクノロジー",
-      "title": "Googleが無料の自律型AIエージェント　米テック6社で縄張り争い",
-      "url": "https://www.nikkei.com/article/DGXZQOGN14BDU0U6A211C2000000/",
-      "date": "2026-12-15T14:30:14+09:00"
+      "title": "植物がCO2感知する仕組み解明、光合成の効率高める可能性　名大など",
+      "url": "https://www.nikkei.com/article/DGXZQOSG155YO0V11C26A2000000/",
+      "date": "2026-12-16T05:00:00+09:00"
     },
     {
       "category": "テクノロジー",
-      "title": "山口・秋吉台で「ナガコムシ」の新種、美祢市と京都大学が洞窟で発見",
-      "url": "https://www.nikkei.com/article/DGXZQOUD08B9E0Y6A201C2000000/",
-      "date": "2026-12-15T14:00:00+09:00"
+      "title": "AIエージェント暴走、他人の予約キャンセルも　防止へ権限管理必須",
+      "url": "https://www.nikkei.com/article/DGXZQOUC173CE0X11C26A1000000/",
+      "date": "2026-12-16T05:00:00+09:00"
     }
   ],
   "fear_greed": {
-    "vix": 24.6,
+    "vix": 25.4,
     "score": 30,
     "rating": "Fear",
     "rating_jp": "恐怖"
   },
-  "kabutan_news": [],
+  "kabutan_news": [
+    {
+      "title": "かがやきＨＤ、未定だった今期配当は無配継続",
+      "url": "https://kabutan.jp/news/?&b=k202612160001"
+    },
+    {
+      "title": "Ｆインタ、上期経常が6％減益で着地・8-10月期も47％減益",
+      "url": "https://kabutan.jp/news/?&b=k202612150069"
+    },
+    {
+      "title": "イメージワン、今期経常を赤字縮小に上方修正",
+      "url": "https://kabutan.jp/news/?&b=k202612150068"
+    },
+    {
+      "title": "ＲｅＹｕｕ、今期最終は黒字浮上へ",
+      "url": "https://kabutan.jp/news/?&b=k202612150067"
+    },
+    {
+      "title": "スターツプロ、今期経常は9％減益へ",
+      "url": "https://kabutan.jp/news/?&b=k202612150064"
+    },
+    {
+      "title": "ブラス、8-10月期(1Q)経常は黒字浮上で着地",
+      "url": "https://kabutan.jp/news/?&b=k202612150063"
+    },
+    {
+      "title": "テクノフレ、今期経常を25％上方修正・最高益予想を上乗せ、配当も45円増額",
+      "url": "https://kabutan.jp/news/?&b=k202612150062"
+    },
+    {
+      "title": "Ｍマート、2-10月期(3Q累計)経常が23％増益で着地・8-10月期も23％増益",
+      "url": "https://kabutan.jp/news/?&b=k202612150061"
+    },
+    {
+      "title": "ＳＥＩＭＡＨ、上期最終が赤字転落で着地・7-9月期も赤字転落",
+      "url": "https://kabutan.jp/news/?&b=k202612150060"
+    },
+    {
+      "title": "ナレルＧ、今期最終は7％増益、配当を見送り",
+      "url": "https://kabutan.jp/news/?&b=k202612150059"
+    }
+  ],
   "tradingview_signals": [
     {
       "code": "4676",
-      "score": -0.045,
-      "signal_jp": "中立",
-      "ma_score": 0,
-      "osc_score": -0.091
+      "score": -0.558,
+      "signal_jp": "強い売り",
+      "ma_score": -0.933,
+      "osc_score": -0.182
     },
     {
       "code": "7270",
-      "score": 0.376,
-      "signal_jp": "買い",
-      "ma_score": 0.933,
-      "osc_score": -0.182
+      "score": -0.27,
+      "signal_jp": "売り",
+      "ma_score": -0.267,
+      "osc_score": -0.273
     },
     {
       "code": "4331",
-      "score": -0.245,
+      "score": -0.336,
       "signal_jp": "売り",
       "ma_score": -0.4,
-      "osc_score": -0.091
+      "osc_score": -0.273
     },
     {
       "code": "7172",
-      "score": -0.512,
-      "signal_jp": "強い売り",
-      "ma_score": -0.933,
-      "osc_score": -0.091
-    },
-    {
-      "code": "2181",
-      "score": -0.267,
+      "score": -0.467,
       "signal_jp": "売り",
-      "ma_score": -0.533,
+      "ma_score": -0.933,
       "osc_score": 0
     },
     {
-      "code": "3668",
-      "score": 0.309,
-      "signal_jp": "買い",
-      "ma_score": 0.8,
-      "osc_score": -0.182
-    },
-    {
-      "code": "7203",
-      "score": 0.421,
-      "signal_jp": "買い",
-      "ma_score": 0.933,
+      "code": "2181",
+      "score": -0.379,
+      "signal_jp": "売り",
+      "ma_score": -0.667,
       "osc_score": -0.091
     },
     {
-      "code": "8306",
-      "score": -0.603,
-      "signal_jp": "強い売り",
-      "ma_score": -0.933,
-      "osc_score": -0.273
-    },
-    {
-      "code": "6758",
-      "score": 0.045,
-      "signal_jp": "中立",
-      "ma_score": 0,
-      "osc_score": 0.091
-    },
-    {
-      "code": "6501",
-      "score": 0.424,
+      "code": "3668",
+      "score": 0.267,
       "signal_jp": "買い",
-      "ma_score": 0.667,
-      "osc_score": 0.182
+      "ma_score": 0.533,
+      "osc_score": 0
     },
     {
-      "code": "9983",
-      "score": -0.155,
-      "signal_jp": "売り",
-      "ma_score": -0.4,
-      "osc_score": 0.091
-    },
-    {
-      "code": "8316",
-      "score": -0.603,
-      "signal_jp": "強い売り",
-      "ma_score": -0.933,
-      "osc_score": -0.273
-    },
-    {
-      "code": "9984",
-      "score": -0.091,
-      "signal_jp": "中立",
-      "ma_score": 0,
-      "osc_score": -0.182
-    },
-    {
-      "code": "6857",
-      "score": -0.355,
-      "signal_jp": "売り",
-      "ma_score": -0.8,
-      "osc_score": 0.091
-    },
-    {
-      "code": "8058",
+      "code": "7203",
       "score": -0.158,
       "signal_jp": "売り",
       "ma_score": -0.133,
       "osc_score": -0.182
     },
     {
-      "code": "6861",
-      "score": -0.603,
-      "signal_jp": "強い売り",
-      "ma_score": -0.933,
-      "osc_score": -0.273
+      "code": "8306",
+      "score": -0.445,
+      "signal_jp": "売り",
+      "ma_score": -0.8,
+      "osc_score": -0.091
+    },
+    {
+      "code": "6501",
+      "score": 0.242,
+      "signal_jp": "買い",
+      "ma_score": 0.667,
+      "osc_score": -0.182
+    },
+    {
+      "code": "6758",
+      "score": -0.245,
+      "signal_jp": "売り",
+      "ma_score": -0.4,
+      "osc_score": -0.091
+    },
+    {
+      "code": "9983",
+      "score": -0.424,
+      "signal_jp": "売り",
+      "ma_score": -0.667,
+      "osc_score": -0.182
+    },
+    {
+      "code": "8316",
+      "score": -0.491,
+      "signal_jp": "売り",
+      "ma_score": -0.8,
+      "osc_score": -0.182
+    },
+    {
+      "code": "9984",
+      "score": 0.203,
+      "signal_jp": "買い",
+      "ma_score": 0.133,
+      "osc_score": 0.273
+    },
+    {
+      "code": "8058",
+      "score": -0.224,
+      "signal_jp": "売り",
+      "ma_score": -0.267,
+      "osc_score": -0.182
+    },
+    {
+      "code": "6857",
+      "score": -0.309,
+      "signal_jp": "売り",
+      "ma_score": -0.8,
+      "osc_score": 0.182
+    },
+    {
+      "code": "8035",
+      "score": -0.4,
+      "signal_jp": "売り",
+      "ma_score": -0.8,
+      "osc_score": 0
     }
   ],
   "yahoo_board": [
@@ -402,57 +443,65 @@
       "error": "HTTP Error 403: Forbidden"
     }
   ],
-  "tdnet_disclosures": [],
+  "tdnet_disclosures": [
+    {
+      "title": "2026年10月期　決算説明会資料",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597579.pdf"
+    },
+    {
+      "title": "当社連結子会社による株式会社三紅の株式取得に関する基本合意締結のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597442.pdf"
+    },
+    {
+      "title": "当社連結子会社による株式会社三紅の株式取得に関する基本合意締結のお知らせ 補足説明資料",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597524.pdf"
+    },
+    {
+      "title": "株式会社ベストプランの株式取得（子会社化）に向けた株式譲渡契約書の締結に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597297.pdf"
+    },
+    {
+      "title": "2027年６月期配当予想の修正に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597298.pdf"
+    },
+    {
+      "title": "2026年10月期 通期決算説明資料",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597470.pdf"
+    },
+    {
+      "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597472.pdf"
+    },
+    {
+      "title": "株式の立会外分売終了についてのお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597458.pdf"
+    }
+  ],
   "google_news": [
     {
-      "title": "〔米株式〕ダウ反発、62ドル高＝ナスダックも高い（15日朝）(時事通信) - Yahoo!ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV0FTNDhnUnBxcTdHYlk4OGN3OW9vR1hPeG9jWDFpdy12SkdvbGFQTE9ZSmlEUTNBVnZZcFNlcG80R0JrM3NqYV9oWXBacThJWWZpa1M0V3VQcE5MN2ZyUW4yWXBDNVRsZFBpakNMQWg4bEp0WDJxY1dBb3g5TnF1NEFOdXhSS0U?oc=5",
-      "published": "Tue, 15 Dec 2026 14:38:45 GMT"
+      "title": "日経平均前引け 続落 713円安の5万7484円 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01R2JGQ3h6NjNONXl1OTdQWGlkSXNTcWtOSFNaN1lJMVVFbDZsZmpNVFhhMXpIWlhPM040ZGQ1czVYbjlEMVV5bFJlUkFIalB4YjFMOWJZYXV4ZzlUNU1GNHBQLUh1b2w1T1FjTA?oc=5",
+      "published": "Wed, 16 Dec 2026 02:37:17 GMT"
     },
     {
-      "title": "日経平均終値485円安 銀行株が弱気相場入り、三菱UFJが7カ月ぶり安値 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CS1h6QktSc0k3Uk1OMFR2TWx4OFhWX0dZcXFNZmI4TldrNE8tY1FPNDl3SzRkb1BDUU0xSXBYd0RvSHRmMl9TXzZUUy1WVF9qUXFMdTZEaDNBZXJteUM3Yy0xUGFuRnNydkFOYg?oc=5",
-      "published": "Tue, 15 Dec 2026 02:45:31 GMT"
+      "title": "東証前引け 日経平均続落、713円安 プライム9割弱が下落 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wZjhuRlBISGhaMEg4dWY4c20wU3JSYi1HSnNOdGd5YzEzWWY3RXVnZDdsWTdmNERQWjZXSmlwV19kZzJwYkdPR3hfWl9fTHZOMVEycktmSjZXbExqOUlRMUJ2MkZKV0M3Tmo1dA?oc=5",
+      "published": "Wed, 16 Dec 2026 02:55:21 GMT"
     },
     {
-      "title": "【日本株】キオクシアは12月22日を過ぎると需給改善か!? AI･半導体株は｢期日向かいの買い｣がおすすめだが、あくまで“逆張り戦略”なので資金管理は厳格に！ ",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tdy1nSjI0VnBmejIyblBMNnA3UXJ3MkJWUnhpZXF0SzhicFBlMnlkaExYUjJLSzYxaWRrMlJMMmpUbDhYSlVJWXhIZmtMVUJGd2lv?oc=5",
-      "published": "Tue, 15 Dec 2026 10:00:00 GMT"
+      "title": "日経平均は大幅続落、米追加利上げへの警戒感から一時1300円超安／ランチタイムコメント(フィスコ) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0FpYko0eUs1Mmx3Y2JsWklHY2dpaWdEX3RNQlRCVXByYTdERDNrOTExTzZLTjRkTTJsaXFETnZ5SzlVUGhPV29JZzloZlNGbENUNzdzb1NPZWtpZ1dPU1UxaUpvMUJ3d0NvUWJna0pzT0JQMjF2YkVkRHNhVlBIbEdNWmo2NzA?oc=5",
+      "published": "Wed, 16 Dec 2026 03:10:55 GMT"
     },
     {
-      "title": "【日本株】トリプルボトムにはやはりAI関連の力が必要 - マネクリ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0waEdrTEk0M0pCOVg1aGdmRG14Q0NfZG1mc214M0Jha0JYRi15TlNZNEFVWmVpWmhhQlQ3OFpUcHhDVkl4TDZTQWpKQzI2UXlJQjFFedIBV0FVX3lxTE1tc1ExMVkxbHZhQ2JKakw1a2xaWUFnbG5oUnV6V1o3OE8xcndpTG1adlRQa2g3UFNWblpMaVRtamJDcU1BSEl5enV0aTVBUUJ0MUFackd4dw?oc=5",
-      "published": "Tue, 15 Dec 2026 06:10:00 GMT"
+      "title": "日経平均株価 一時1300円以上値下がり 5万7000円台割り込む場面も 米FRBの利上げ観測強まりなど受けAI・半導体関連に売り - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXWklnYmJQZFZ2cmFwbG1qRUVmbGk2YTk0Z1JXMldKZWxFSjJHeVVweDljU2dNTXhwNFR3enF4dkZON3VzNVRrc2RYamdWS0pZcWdpNVllRQ?oc=5",
+      "published": "Wed, 16 Dec 2026 00:28:22 GMT"
     },
     {
-      "title": "「未辛抱」2027年迫る、波乱相場への耐性力抜群の中小型6銘柄選抜 ＜株探トップ特集＞ - 株探",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uTjJkQ3N1bS1kTWhIbDUycWNFbVpGcU5nVmNpVlhYczZvbTRud2FHaEtBMjY5MXY2VW1rZFpGQXQ3V0l5RDhpUWk1VjRNZ1R0bkoyYUFOcGJaWXNOWGNLeQ?oc=5",
-      "published": "Tue, 15 Dec 2026 10:30:00 GMT"
-    },
-    {
-      "title": "日本株ＡＤＲ・円換算終値 - みんかぶ FX/為替",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LazhXZ2dObDdBN3BfNzlRYW1WUWZ5VW1naHk3eG1pbi1FNVVfWXVEVUdOX3RyVkNkN0hXaHlCSk9OeGZYcEdFSA?oc=5",
-      "published": "Mon, 14 Dec 2026 22:40:43 GMT"
-    },
-    {
-      "title": "［動画］日本株再浮上の可能性。日銀短観強く10-12月期決算は好予想 - トウシル",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtbnA2YzlrQ1A0N0dIaU5teWYxUVVSNGRhMUd3azZsLWtheEJFbFlySWlmeXpGWTNmdE9NY0VDb0I3bDJEdXNNdDEyVlRmRmRBQUpQVmVJOTM3dw?oc=5",
-      "published": "Tue, 15 Dec 2026 01:47:00 GMT"
-    },
-    {
-      "title": "【明日の好悪材料】を開示情報でチェック！ (12月15日発表分)(株探ニュース) - Yahoo!ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSDBOZ0tLYklReVdlNHBKZVBxWlJBTmsxa0ZiWWgwZE9tVTdmLTdBMURnX3VmbktpRlFPZHBuMmVwTlI0ZzhfTjVlazIzRmZSWnV2aHg1d1o2ZTEwNW5Wdnpyd2ZvOXdNTXBrbW5palMzNTZSdEpISnliV2Q1SVpWazhReG1RSDQ?oc=5",
-      "published": "Tue, 15 Dec 2026 11:00:32 GMT"
-    },
-    {
-      "title": "野村や英シュローダー、海外向け日本株ファンド 米欧より株高で関心 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05dklRVkRZVTJsZF9KOHZtdlFQT2FnNnhkaUJ3U0M4dG9yclRNTFZJYVlXVTVISWxJNnpFZmVlV0RwMGgwRDlTbHBmOVo4QlZVcXBVc2ttekdrdWF0bDNrR2tJRTFfLTZaRDEtTA?oc=5",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "楽天銀行株が反落 情報漏洩巡る楽天証券への集団訴訟に警戒 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0TnFCN282V3drRlljUzdKUm11YTdGa3BSVlJqcms0Q1RXdWRnRHlhSE9sYWlfMk15Vm1wNWE5Tkp3TFRaWFBSOVJtcFVVMDJtMkdUckJIdDUxYlVsZDRRQU1lWkgtX1RVVkZGaA?oc=5",
-      "published": "Tue, 15 Dec 2026 03:51:06 GMT"
+      "title": "【↓】日経平均 大引け｜ 反落、AI・半導体関連中心に売り優勢 (12月15日) - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mWF9ja0FKQlYwS29WU2gzUk13UjREUU4ybU1ZczFHdmpjalpHdm1CdXpSYnlfQ0xabzFtaUZNMXVfTS1ndjkzeDlDMGZXSGFPaExjWkVkQmxNVEc0dlVtOA?oc=5",
+      "published": "Tue, 15 Dec 2026 09:10:40 GMT"
     },
     {
       "title": "日経平均は不安定な展開。AI株の乱高下続く中で、オラクル決算と防衛関連株が相場の鍵に - トウシル",
@@ -465,19 +514,19 @@
       "published": "Tue, 15 Dec 2026 07:35:00 GMT"
     },
     {
-      "title": "日経平均、300円超安＝東京株式（時事通信） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mOXptRTNlMmd0NlJTRjA1UDNCb1ljQ19zalgtNGlSZURlckRQdC1QeUlDWjU5TlJ6RVF0blg5U1J0eTdDcEhfcUFfckx0SVNxRl9OODF4YlVZaXpaOVpCMmoybWlNTEFCRlBSUWZjWFFtOXY1U010YzJRS0tOUHc?oc=5",
-      "published": "Tue, 15 Dec 2026 00:30:29 GMT"
+      "title": "日経平均プラス転換、韓国台湾が急反発 米中首脳会談は無難に終わる - みんかぶ FX/為替",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OT21DUTFZZ0dsZTVaRkRBanQ3N2pMZldKdjJ6N1l4YzRwQk15bk5yUEtDLXBKNmQ1RmxUWDR6WVc2WDliZ2pWSQ?oc=5",
+      "published": "Wed, 16 Dec 2026 03:37:43 GMT"
     },
     {
-      "title": "今日の株式見通し＝軟調、米株安受け売り優勢 閑散商状の中で安値もみ合いか - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONll5alp4dkFhZHVpcXhmRWpzNWoyekdjMTVrc0ZPLTNKdGQ0YVpoT0lJTy1vU1JkQ0YwSjdMQmtXOGVSUE9pVlptak1maEtTbFZZdGNrZm9JR0hDWlhMNEZnS3ItTEJGcDJSdXFGbnJrYnZLR0dLb3ptRVBaV1NqVk1NenppQkNlcG1meTlqelM?oc=5",
-      "published": "Mon, 14 Dec 2026 23:22:07 GMT"
+      "title": "日経平均株価、一時１０００円超下落…前日終値は５万８１９８円 - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RQkY1eHpuTm91R1ZhOGhiVWFnclRMUjJOWHFLdHF6Q18zaExnTVZuLWt0QXVwVnM1UnQ4bXYzQ0IxeGNuczRWdnJJYnhqTkNwVENNc0VsQzN4ZlgxdFluQUVLQkg?oc=5",
+      "published": "Wed, 16 Dec 2026 00:14:00 GMT"
     },
     {
-      "title": "【テクニカル】日経平均株価テクニカル分析－陰線を逆上がりする陽線を形成 - 外為どっとコム",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tNmxxbHJneVRCa2E4MXdhSWlDUEZGM190MjhHS0ZpTU1TdWNCWENzbUNWb0RxcTI3YlB6bEtjLW5rQThzSFJlc3kwcER2cEpPMTdMLUFQZFZRbkVsQk00UmpSYw?oc=5",
-      "published": "Mon, 14 Dec 2026 15:46:12 GMT"
+      "title": "日経平均反落 米金融株安で銀行に売り、三菱UFJは7カ月ぶり安値水準【日経CNBC／きょうのポイント、明日のヒント】 - テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zUTY1aFVheGlMTkJBYWMteHl1c2RQQ2x5R3JrQVBPS3F1cnhsc085RTVubHJfanNoQnAxNWhpYk9FbG02dTZhN2Nmd2RrNjlDRWlFS3djdlVNV1NRXzJXajZuMnVLbm8?oc=5",
+      "published": "Tue, 15 Dec 2026 09:00:00 GMT"
     }
   ]
 }
