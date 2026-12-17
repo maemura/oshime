@@ -1,7 +1,14 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "mode": "keywords",
   "macro": [
+    {
+      "word": "ドル円",
+      "size": "lg",
+      "mood": "calm",
+      "count": 4,
+      "sources": 2
+    },
     {
       "word": "日経平均",
       "size": "lg",
@@ -17,25 +24,18 @@
       "sources": 1
     },
     {
-      "word": "ドル円",
-      "size": "lg",
-      "mood": "calm",
-      "count": 3,
-      "sources": 1
-    },
-    {
       "word": "日経",
-      "size": "md",
+      "size": "lg",
       "mood": "greed",
-      "count": 2,
-      "sources": 1
+      "count": 3,
+      "sources": 2
     },
     {
       "word": "日銀",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
+      "size": "md",
+      "mood": "greed",
+      "count": 2,
+      "sources": 2
     }
   ],
   "institutional": [
@@ -71,13 +71,6 @@
       "word": "銀行",
       "size": "sm",
       "mood": "fear",
-      "count": 1,
-      "sources": 1
-    },
-    {
-      "word": "不動産",
-      "size": "sm",
-      "mood": "calm",
       "count": 1,
       "sources": 1
     }
