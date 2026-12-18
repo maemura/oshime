@@ -1,7 +1,14 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "mode": "keywords",
   "macro": [
+    {
+      "word": "ドル円",
+      "size": "lg",
+      "mood": "calm",
+      "count": 4,
+      "sources": 2
+    },
     {
       "word": "日経平均",
       "size": "lg",
@@ -17,18 +24,11 @@
       "sources": 1
     },
     {
-      "word": "ドル円",
-      "size": "lg",
-      "mood": "calm",
-      "count": 3,
-      "sources": 1
-    },
-    {
       "word": "日経",
-      "size": "md",
+      "size": "lg",
       "mood": "greed",
-      "count": 2,
-      "sources": 1
+      "count": 3,
+      "sources": 2
     },
     {
       "word": "円安",
@@ -75,5 +75,13 @@
       "sources": 1
     }
   ],
-  "retail": []
+  "retail": [
+    {
+      "word": "NVIDIA",
+      "size": "sm",
+      "mood": "calm",
+      "count": 1,
+      "sources": 1
+    }
+  ]
 }
