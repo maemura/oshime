@@ -3,7 +3,7 @@
   "mode": "keywords",
   "macro": [
     {
-      "word": "ドル円",
+      "word": "ナスダック",
       "size": "lg",
       "mood": "calm",
       "count": 4,
@@ -17,18 +17,18 @@
       "sources": 1
     },
     {
-      "word": "ナスダック",
+      "word": "ドル円",
       "size": "lg",
       "mood": "calm",
       "count": 3,
       "sources": 1
     },
     {
-      "word": "日経",
-      "size": "lg",
+      "word": "日銀",
+      "size": "sm",
       "mood": "greed",
-      "count": 3,
-      "sources": 2
+      "count": 1,
+      "sources": 1
     },
     {
       "word": "円安",
@@ -36,21 +36,35 @@
       "mood": "fear",
       "count": 1,
       "sources": 1
+    },
+    {
+      "word": "日経",
+      "size": "sm",
+      "mood": "calm",
+      "count": 1,
+      "sources": 1
     }
   ],
   "institutional": [
-    {
-      "word": "高配当",
-      "size": "xl",
-      "mood": "greed",
-      "count": 5,
-      "sources": 2
-    },
     {
       "word": "半導体",
       "size": "lg",
       "mood": "calm",
       "count": 4,
+      "sources": 2
+    },
+    {
+      "word": "高配当",
+      "size": "lg",
+      "mood": "greed",
+      "count": 3,
+      "sources": 2
+    },
+    {
+      "word": "配当",
+      "size": "md",
+      "mood": "greed",
+      "count": 2,
       "sources": 2
     },
     {
@@ -61,16 +75,9 @@
       "sources": 1
     },
     {
-      "word": "配当",
-      "size": "sm",
-      "mood": "greed",
-      "count": 1,
-      "sources": 1
-    },
-    {
       "word": "銀行",
       "size": "sm",
-      "mood": "fear",
+      "mood": "calm",
       "count": 1,
       "sources": 1
     }
