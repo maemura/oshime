@@ -1,9 +1,9 @@
 {
   "date": "2026-12-19",
-  "collected_at": "2026-12-19 00:43",
+  "collected_at": "2026-12-19 15:04",
   "mode": "keywords",
   "channels_checked": 9,
-  "videos_processed": 27,
+  "videos_processed": 26,
   "entry_count": 22,
   "entries": [
     {
@@ -141,6 +141,17 @@
     {
       "source": "youtube",
       "channel": "株リアルライブ",
+      "video_title": "いま下げてる大型人気銘柄。NISAランキング。12月19日:土曜版～あす上がる株。最新の日本株情報。高配当株の株価やデイトレ情報",
+      "video_url": "https://www.youtube.com/watch?v=FG7xe5e3sHI",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
       "video_title": "配当利回り9.4%！キオクシアが逆行安、その理由。ルネサス、3,645億円買収。植田総裁会見。～あす上がる株　2026年１２月２１日（月）に上がる銘柄。最新の日",
       "video_url": "https://www.youtube.com/watch?v=fd-bjKk8fzw",
       "topic": "配当",
@@ -184,28 +195,6 @@
     },
     {
       "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "JTがインペリアル買収に5.9兆円。アスクルが黒字浮上。半導体株が一斉反発。～あす上がる株　2026年１２月１８日（金）に上がる銘柄。最新の日本株情報。高配当株",
-      "video_url": "https://www.youtube.com/watch?v=7V2z4JhYYn4",
-      "topic": "半導体",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 半導体"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "JTがインペリアル買収に5.9兆円。アスクルが黒字浮上。半導体株が一斉反発。～あす上がる株　2026年１２月１８日（金）に上がる銘柄。最新の日本株情報。高配当株",
-      "video_url": "https://www.youtube.com/watch?v=7V2z4JhYYn4",
-      "topic": "高配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
       "channel": "トレードラボ",
       "video_title": "「利上げ＝銀行株高」の神話が崩壊、もう銀行株は終りなのか？",
       "video_url": "https://www.youtube.com/watch?v=N25Q6yyg5gE",
@@ -228,14 +217,14 @@
     },
     {
       "source": "youtube",
-      "channel": "トレードラボ",
-      "video_title": "2030年まで配当利回り5.7％が確定した高配当株＋特定口座の改悪まであと1年ほか【コメント返し】#shorts",
-      "video_url": "https://www.youtube.com/watch?v=BrQXgaeqDeg",
-      "topic": "配当",
+      "channel": "優待ライダー",
+      "video_title": "野村不動産優待爆誕でヒューリックとどちらが買いか！？",
+      "video_url": "https://www.youtube.com/watch?v=NRxM803tjzo",
+      "topic": "不動産",
       "category": "sector",
       "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: 配当"
+      "summary": "キーワード: 不動産"
     },
     {
       "source": "youtube",
@@ -247,6 +236,17 @@
       "sentiment": "bearish",
       "confidence": 0.4,
       "summary": "キーワード: 円安"
+    },
+    {
+      "source": "youtube",
+      "channel": "つばめ投資顧問",
+      "video_title": "個人情報漏洩で揺らぐ楽天経済圏｜株は売り？買い？【楽天G楽天銀行】",
+      "video_url": "https://www.youtube.com/watch?v=tLyhUNrdI04",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
     }
   ],
   "summary": {
@@ -256,7 +256,7 @@
         "bear": 4
       },
       "株リアルライブ": {
-        "bull": 6,
+        "bull": 5,
         "bear": 0
       },
       "ひげづら株ちゃんねる": {
@@ -264,7 +264,7 @@
         "bear": 0
       },
       "トレードラボ": {
-        "bull": 2,
+        "bull": 1,
         "bear": 0
       },
       "ばっちゃまの投資チャンネル": {
@@ -272,7 +272,7 @@
         "bear": 0
       },
       "優待ライダー": {
-        "bull": 0,
+        "bull": 1,
         "bear": 1
       },
       "たばたの投資ch": {
@@ -297,10 +297,9 @@
         ]
       },
       "半導体": {
-        "count": 4,
+        "count": 3,
         "sentiment": "neutral",
         "sources": [
-          "株リアルライブ",
           "Sho's投資情報局"
         ]
       },
@@ -318,20 +317,19 @@
           "Sho's投資情報局"
         ]
       },
-      "配当": {
-        "count": 2,
-        "sentiment": "bullish",
-        "sources": [
-          "株リアルライブ",
-          "トレードラボ"
-        ]
-      },
       "高配当": {
         "count": 3,
         "sentiment": "bullish",
         "sources": [
           "株リアルライブ",
           "トレードラボ"
+        ]
+      },
+      "配当": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
         ]
       },
       "日銀": {
@@ -349,10 +347,18 @@
         ]
       },
       "銀行": {
-        "count": 1,
+        "count": 2,
         "sentiment": "neutral",
         "sources": [
+          "つばめ投資顧問",
           "トレードラボ"
+        ]
+      },
+      "不動産": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "優待ライダー"
         ]
       },
       "円安": {
@@ -364,15 +370,16 @@
       }
     },
     "hot_words": [
-      "半導体",
       "日経平均",
+      "半導体",
       "ナスダック",
       "ドル円",
       "高配当",
+      "銀行",
       "配当",
       "日銀",
       "決算",
-      "銀行",
+      "不動産",
       "円安"
     ]
   }
