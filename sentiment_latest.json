@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "mode": "keywords",
   "macro": [
     {
-      "word": "ナスダック",
+      "word": "日経平均",
       "size": "lg",
       "mood": "calm",
-      "count": 4,
-      "sources": 2
+      "count": 3,
+      "sources": 1
     },
     {
-      "word": "日経平均",
+      "word": "ナスダック",
       "size": "lg",
       "mood": "calm",
       "count": 3,
@@ -34,13 +34,6 @@
       "word": "円安",
       "size": "sm",
       "mood": "fear",
-      "count": 1,
-      "sources": 1
-    },
-    {
-      "word": "日経",
-      "size": "sm",
-      "mood": "calm",
       "count": 1,
       "sources": 1
     }
@@ -82,13 +75,5 @@
       "sources": 1
     }
   ],
-  "retail": [
-    {
-      "word": "NVIDIA",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
-    }
-  ]
+  "retail": []
 }
