@@ -1,14 +1,80 @@
 {
   "date": "2026-12-21",
-  "collected_at": "2026-12-21 00:31",
+  "collected_at": "2026-12-21 19:15",
   "mode": "keywords",
   "channels_checked": 9,
   "videos_processed": 25,
-  "entry_count": 21,
+  "entry_count": 22,
   "entries": [
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=62WPVbPcJwU",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=62WPVbPcJwU",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=62WPVbPcJwU",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
       "video_title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
       "video_url": "https://www.youtube.com/watch?v=vjAfpyMpl2k",
       "topic": "日経平均",
@@ -52,91 +118,58 @@
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/18【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
-      "video_url": "https://www.youtube.com/watch?v=8-iGBOYFgfM",
-      "topic": "日経平均",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: 日経平均"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/18【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
-      "video_url": "https://www.youtube.com/watch?v=8-iGBOYFgfM",
-      "topic": "半導体",
+      "channel": "株リアルライブ",
+      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
+      "topic": "高配当",
       "category": "sector",
-      "sentiment": "bearish",
+      "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: 半導体"
+      "summary": "キーワード: 高配当"
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/18【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
-      "video_url": "https://www.youtube.com/watch?v=8-iGBOYFgfM",
-      "topic": "ナスダック",
-      "category": "macro",
-      "sentiment": "bearish",
+      "channel": "株リアルライブ",
+      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
+      "topic": "決算",
+      "category": "event",
+      "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: ナスダック"
+      "summary": "キーワード: 決算"
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/18【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
-      "video_url": "https://www.youtube.com/watch?v=8-iGBOYFgfM",
-      "topic": "ドル円",
-      "category": "macro",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: ドル円"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸",
-      "video_url": "https://www.youtube.com/watch?v=bGUX_ofzGd8",
-      "topic": "日経平均",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: 日経平均"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸",
-      "video_url": "https://www.youtube.com/watch?v=bGUX_ofzGd8",
-      "topic": "半導体",
+      "channel": "株リアルライブ",
+      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
+      "topic": "防衛",
       "category": "sector",
-      "sentiment": "neutral",
+      "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: 半導体"
+      "summary": "キーワード: 防衛"
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸",
-      "video_url": "https://www.youtube.com/watch?v=bGUX_ofzGd8",
-      "topic": "ナスダック",
-      "category": "macro",
-      "sentiment": "neutral",
+      "channel": "株リアルライブ",
+      "video_title": "三井住友銀行で不正出金が発生！PQC関連が急騰。キオクシアまた下げ。2026年１２月２１日（月）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=cwIYHv59Br8",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: ナスダック"
+      "summary": "キーワード: 高配当"
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/17【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア急騰。ドル円162円。米国株、ナスダック、ハイテク株急伸",
-      "video_url": "https://www.youtube.com/watch?v=bGUX_ofzGd8",
-      "topic": "ドル円",
-      "category": "macro",
-      "sentiment": "neutral",
+      "channel": "株リアルライブ",
+      "video_title": "三井住友銀行で不正出金が発生！PQC関連が急騰。キオクシアまた下げ。2026年１２月２１日（月）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=cwIYHv59Br8",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: ドル円"
+      "summary": "キーワード: 銀行"
     },
     {
       "source": "youtube",
@@ -151,28 +184,6 @@
     },
     {
       "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "いま下げてる大型人気銘柄。NISAランキング。12月19日:土曜版～あす上がる株。最新の日本株情報。高配当株の株価やデイトレ情報",
-      "video_url": "https://www.youtube.com/watch?v=FG7xe5e3sHI",
-      "topic": "高配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "配当利回り9.4%！キオクシアが逆行安、その理由。ルネサス、3,645億円買収。植田総裁会見。～あす上がる株　2026年１２月２１日（月）に上がる銘柄。最新の日",
-      "video_url": "https://www.youtube.com/watch?v=fd-bjKk8fzw",
-      "topic": "配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 配当"
-    },
-    {
-      "source": "youtube",
       "channel": "トレードラボ",
       "video_title": "「利上げ＝銀行株高」の神話が崩壊、もう銀行株は終りなのか？#shorts",
       "video_url": "https://www.youtube.com/watch?v=wC4tER0NK-A",
@@ -184,14 +195,25 @@
     },
     {
       "source": "youtube",
-      "channel": "トレードラボ",
-      "video_title": "「利上げ＝銀行株高」の神話が崩壊、もう銀行株は終りなのか？",
-      "video_url": "https://www.youtube.com/watch?v=N25Q6yyg5gE",
+      "channel": "優待ライダー",
+      "video_title": "野村不動産優待が超絶不人気！銀行株は続伸",
+      "video_url": "https://www.youtube.com/watch?v=Ft_qfURFNIE",
       "topic": "銀行",
       "category": "sector",
       "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: 銀行"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "野村不動産優待が超絶不人気！銀行株は続伸",
+      "video_url": "https://www.youtube.com/watch?v=Ft_qfURFNIE",
+      "topic": "不動産",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 不動産"
     },
     {
       "source": "youtube",
@@ -206,25 +228,14 @@
     },
     {
       "source": "youtube",
-      "channel": "たばたの投資ch",
-      "video_title": "日経先物1000円上げで6万1500円を伺う展開！スペースX発射延期",
-      "video_url": "https://www.youtube.com/watch?v=kq6i1LrhEbk",
-      "topic": "日経",
-      "category": "macro",
+      "channel": "つばめ投資顧問",
+      "video_title": "楽天銀行 34％下落 買い時？",
+      "video_url": "https://www.youtube.com/watch?v=IPUY2iz1YMM",
+      "topic": "銀行",
+      "category": "sector",
       "sentiment": "neutral",
       "confidence": 0.4,
-      "summary": "キーワード: 日経"
-    },
-    {
-      "source": "youtube",
-      "channel": "たばたの投資ch",
-      "video_title": "カテキンさんが次に狙うのはNVIDIA!?目指すは株価1.5倍!?",
-      "video_url": "https://www.youtube.com/watch?v=8nO_Yty4fJw",
-      "topic": "NVIDIA",
-      "category": "stock",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: NVIDIA"
+      "summary": "キーワード: 銀行"
     },
     {
       "source": "youtube",
@@ -241,11 +252,11 @@
   "summary": {
     "by_channel": {
       "Sho's投資情報局": {
-        "bull": 0,
-        "bear": 8
+        "bull": 6,
+        "bear": 4
       },
       "株リアルライブ": {
-        "bull": 3,
+        "bull": 6,
         "bear": 0
       },
       "ひげづら株ちゃんねる": {
@@ -280,40 +291,47 @@
     "by_topic": {
       "日経平均": {
         "count": 3,
-        "sentiment": "bearish",
-        "sources": [
-          "Sho's投資情報局"
-        ]
-      },
-      "半導体": {
-        "count": 3,
-        "sentiment": "bearish",
+        "sentiment": "bullish",
         "sources": [
           "Sho's投資情報局"
         ]
       },
       "ナスダック": {
         "count": 3,
-        "sentiment": "bearish",
+        "sentiment": "bullish",
         "sources": [
           "Sho's投資情報局"
         ]
       },
       "ドル円": {
         "count": 3,
+        "sentiment": "bullish",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "半導体": {
+        "count": 1,
         "sentiment": "bearish",
         "sources": [
           "Sho's投資情報局"
         ]
       },
       "高配当": {
-        "count": 2,
+        "count": 3,
         "sentiment": "bullish",
         "sources": [
           "株リアルライブ"
         ]
       },
-      "配当": {
+      "決算": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "防衛": {
         "count": 1,
         "sentiment": "bullish",
         "sources": [
@@ -321,46 +339,33 @@
         ]
       },
       "銀行": {
-        "count": 3,
+        "count": 5,
         "sentiment": "neutral",
         "sources": [
-          "つばめ投資顧問",
-          "トレードラボ"
+          "トレードラボ",
+          "株リアルライブ",
+          "優待ライダー",
+          "つばめ投資顧問"
         ]
       },
       "不動産": {
-        "count": 1,
-        "sentiment": "bullish",
+        "count": 2,
+        "sentiment": "neutral",
         "sources": [
           "優待ライダー"
-        ]
-      },
-      "日経": {
-        "count": 1,
-        "sentiment": "neutral",
-        "sources": [
-          "たばたの投資ch"
-        ]
-      },
-      "NVIDIA": {
-        "count": 1,
-        "sentiment": "neutral",
-        "sources": [
-          "たばたの投資ch"
         ]
       }
     },
     "hot_words": [
+      "銀行",
       "日経平均",
-      "半導体",
       "ナスダック",
       "ドル円",
-      "銀行",
       "高配当",
-      "配当",
       "不動産",
-      "日経",
-      "NVIDIA"
+      "半導体",
+      "決算",
+      "防衛"
     ]
   }
 }

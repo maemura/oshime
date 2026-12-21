@@ -5,76 +5,68 @@
     {
       "word": "日経平均",
       "size": "lg",
-      "mood": "fear",
+      "mood": "greed",
       "count": 3,
       "sources": 1
     },
     {
       "word": "ナスダック",
       "size": "lg",
-      "mood": "fear",
+      "mood": "greed",
       "count": 3,
       "sources": 1
     },
     {
       "word": "ドル円",
       "size": "lg",
-      "mood": "fear",
+      "mood": "greed",
       "count": 3,
-      "sources": 1
-    },
-    {
-      "word": "日経",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
       "sources": 1
     }
   ],
   "institutional": [
     {
-      "word": "半導体",
+      "word": "銀行",
+      "size": "xl",
+      "mood": "calm",
+      "count": 5,
+      "sources": 4
+    },
+    {
+      "word": "高配当",
       "size": "lg",
-      "mood": "fear",
+      "mood": "greed",
       "count": 3,
       "sources": 1
     },
     {
-      "word": "銀行",
-      "size": "lg",
-      "mood": "calm",
-      "count": 3,
-      "sources": 2
-    },
-    {
-      "word": "高配当",
+      "word": "不動産",
       "size": "md",
-      "mood": "greed",
+      "mood": "calm",
       "count": 2,
       "sources": 1
     },
     {
-      "word": "配当",
+      "word": "半導体",
+      "size": "sm",
+      "mood": "fear",
+      "count": 1,
+      "sources": 1
+    },
+    {
+      "word": "決算",
       "size": "sm",
       "mood": "greed",
       "count": 1,
       "sources": 1
     },
     {
-      "word": "不動産",
+      "word": "防衛",
       "size": "sm",
       "mood": "greed",
       "count": 1,
       "sources": 1
     }
   ],
-  "retail": [
-    {
-      "word": "NVIDIA",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
-    }
-  ]
+  "retail": []
 }
