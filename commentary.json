@@ -1,7 +1,7 @@
 {
   "mode": "rules",
   "market": {
-    "text": "取得済みの日足を銘柄ごとに前回値と比較：上昇128、下落51、横ばい5（比較可能184銘柄）。",
+    "text": "取得済みの日足を銘柄ごとに前回値と比較：上昇142、下落40、横ばい2（比較可能184銘柄）。",
     "daily_feel": "sunset",
     "tags": [
       {
@@ -12,26 +12,26 @@
   },
   "stocks": {
     "7203": {
-      "text": "<strong>トヨタ自動車</strong>：取得済み日足の前回比 +3.0%。",
+      "text": "<strong>トヨタ自動車</strong>：取得済み日足の前回比 +1.3%。",
       "signal": "watch"
     },
     "8306": {
-      "text": "<strong>三菱UFJフィナンシャル</strong>：取得済み日足の前回比 +0.7%。",
-      "signal": "watch"
-    },
-    "9984": {
-      "text": "<strong>ソフトバンクG</strong>：取得済み日足の前回比 +8.7%。",
+      "text": "<strong>三菱UFJフィナンシャル</strong>：取得済み日足の前回比 +0.2%。",
       "signal": "watch"
     },
     "6501": {
-      "text": "<strong>日立製作所</strong>：取得済み日足の前回比 +3.3%。",
+      "text": "<strong>日立製作所</strong>：取得済み日足の前回比 +1.6%。",
+      "signal": "watch"
+    },
+    "9984": {
+      "text": "<strong>ソフトバンクG</strong>：取得済み日足の前回比 +1.0%。",
       "signal": "watch"
     },
     "6758": {
-      "text": "<strong>ソニーG</strong>：取得済み日足の前回比 +2.1%。",
+      "text": "<strong>ソニーG</strong>：取得済み日足の前回比 +0.7%。",
       "signal": "watch"
     }
   },
   "interview": [],
-  "date": "2026/12/21 10:29 自動生成"
+  "date": "2026/12/22 01:22 自動生成"
 }
