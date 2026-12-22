@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-22",
+  "collected_at": "2026-12-22 02:45",
+  "mode": "keywords",
+  "channels_checked": 9,
+  "videos_processed": 25,
+  "entry_count": 23,
+  "entries": [
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=62WPVbPcJwU",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=62WPVbPcJwU",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
+      "video_url": "https://www.youtube.com/watch?v=62WPVbPcJwU",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
+      "video_url": "https://www.youtube.com/watch?v=vjAfpyMpl2k",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
+      "video_url": "https://www.youtube.com/watch?v=vjAfpyMpl2k",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
+      "video_url": "https://www.youtube.com/watch?v=vjAfpyMpl2k",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/20【日本株ついに急騰開始か⁉半導体株急騰で日経平均大幅高‼️】海外勢は日本株大量売却。キオクシア下落。ドル円162円。米国株、ナスダック、ハイテク株急伸",
+      "video_url": "https://www.youtube.com/watch?v=vjAfpyMpl2k",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
+      "topic": "決算",
+      "category": "event",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 決算"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
+      "topic": "防衛",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 防衛"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "三井住友銀行で不正出金が発生！PQC関連が急騰。キオクシアまた下げ。2026年１２月２１日（月）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=cwIYHv59Br8",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "三井住友銀行で不正出金が発生！PQC関連が急騰。キオクシアまた下げ。2026年１２月２１日（月）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=cwIYHv59Br8",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "「利上げ＝銀行株高」の神話が崩壊、もう銀行株は終りなのか？#shorts",
+      "video_url": "https://www.youtube.com/watch?v=wC4tER0NK-A",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "野村不動産優待が超絶不人気！銀行株は続伸",
+      "video_url": "https://www.youtube.com/watch?v=Ft_qfURFNIE",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "野村不動産優待が超絶不人気！銀行株は続伸",
+      "video_url": "https://www.youtube.com/watch?v=Ft_qfURFNIE",
+      "topic": "不動産",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 不動産"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "野村不動産優待爆誕でヒューリックとどちらが買いか！？",
+      "video_url": "https://www.youtube.com/watch?v=NRxM803tjzo",
+      "topic": "不動産",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 不動産"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
+      "video_title": "住友不動産3700円突破！を見守る朝の株ライブ",
+      "video_url": "https://www.youtube.com/watch?v=YyCP96Hnx_k",
+      "topic": "不動産",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 不動産"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
+      "video_title": "米国がAI半導体の輸出規制を強化!?日本株への影響は？？",
+      "video_url": "https://www.youtube.com/watch?v=6FU2tG7OorY",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "つばめ投資顧問",
+      "video_title": "楽天銀行 34％下落 買い時？",
+      "video_url": "https://www.youtube.com/watch?v=IPUY2iz1YMM",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    },
+    {
+      "source": "youtube",
+      "channel": "つばめ投資顧問",
+      "video_title": "個人情報漏洩で揺らぐ楽天経済圏｜株は売り？買い？【楽天G楽天銀行】",
+      "video_url": "https://www.youtube.com/watch?v=tLyhUNrdI04",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    }
+  ],
+  "summary": {
+    "by_channel": {
+      "Sho's投資情報局": {
+        "bull": 6,
+        "bear": 4
+      },
+      "株リアルライブ": {
+        "bull": 5,
+        "bear": 0
+      },
+      "ひげづら株ちゃんねる": {
+        "bull": 0,
+        "bear": 0
+      },
+      "トレードラボ": {
+        "bull": 0,
+        "bear": 0
+      },
+      "ばっちゃまの投資チャンネル": {
+        "bull": 0,
+        "bear": 0
+      },
+      "優待ライダー": {
+        "bull": 1,
+        "bear": 0
+      },
+      "たばたの投資ch": {
+        "bull": 0,
+        "bear": 0
+      },
+      "つばめ投資顧問": {
+        "bull": 0,
+        "bear": 0
+      },
+      "STOCKVOICE": {
+        "bull": 0,
+        "bear": 0
+      }
+    },
+    "by_topic": {
+      "日経平均": {
+        "count": 3,
+        "sentiment": "bullish",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "ナスダック": {
+        "count": 3,
+        "sentiment": "bullish",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "ドル円": {
+        "count": 3,
+        "sentiment": "bullish",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "半導体": {
+        "count": 2,
+        "sentiment": "bearish",
+        "sources": [
+          "たばたの投資ch",
+          "Sho's投資情報局"
+        ]
+      },
+      "高配当": {
+        "count": 2,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "決算": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "防衛": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "銀行": {
+        "count": 5,
+        "sentiment": "neutral",
+        "sources": [
+          "株リアルライブ",
+          "優待ライダー",
+          "トレードラボ",
+          "つばめ投資顧問"
+        ]
+      },
+      "不動産": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "たばたの投資ch",
+          "優待ライダー"
+        ]
+      }
+    },
+    "hot_words": [
+      "銀行",
+      "日経平均",
+      "ナスダック",
+      "ドル円",
+      "不動産",
+      "半導体",
+      "高配当",
+      "決算",
+      "防衛"
+    ]
+  }
+}
