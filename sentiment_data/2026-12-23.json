@@ -1,14 +1,58 @@
 {
   "date": "2026-12-23",
-  "collected_at": "2026-12-23 01:29",
+  "collected_at": "2026-12-23 16:45",
   "mode": "keywords",
   "channels_checked": 9,
   "videos_processed": 25,
-  "entry_count": 24,
+  "entry_count": 25,
   "entries": [
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
+      "video_title": "12/23【日本株異常事態‼AI半導体株が輸出規制で急落再開。キオクシア軟調。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=x-mwgUBlQo0",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/23【日本株異常事態‼AI半導体株が輸出規制で急落再開。キオクシア軟調。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=x-mwgUBlQo0",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/23【日本株異常事態‼AI半導体株が輸出規制で急落再開。キオクシア軟調。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=x-mwgUBlQo0",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/23【日本株異常事態‼AI半導体株が輸出規制で急落再開。キオクシア軟調。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=x-mwgUBlQo0",
+      "topic": "円安",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 円安"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
       "video_title": "12/22【日本株空売り爆増足りない‼半導体株が輸出規制で急落再開‼】日経平均425円安。キオクシアまた急落か⁉ドル円１６１円、米国株、ナスダック、ハイテク株荒",
       "video_url": "https://www.youtube.com/watch?v=MAfR-hP0sBk",
       "topic": "日経平均",
@@ -96,36 +140,47 @@
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
-      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
-      "topic": "日経平均",
-      "category": "macro",
+      "channel": "株リアルライブ",
+      "video_title": "信越化学罰金125億円。キオクシア逆行高の理由。エスコン上方修正。ＪＣＲファーマ３３億円提携。～あす上がる株　2026年１２月２４日（木）に上がる銘柄。最新の日",
+      "video_url": "https://www.youtube.com/watch?v=fYcnmkD8Wc8",
+      "topic": "信越化学",
+      "category": "stock",
       "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: 日経平均"
+      "summary": "キーワード: 信越化学"
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
-      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
-      "topic": "ナスダック",
-      "category": "macro",
+      "channel": "株リアルライブ",
+      "video_title": "信越化学罰金125億円。キオクシア逆行高の理由。エスコン上方修正。ＪＣＲファーマ３３億円提携。～あす上がる株　2026年１２月２４日（木）に上がる銘柄。最新の日",
+      "video_url": "https://www.youtube.com/watch?v=fYcnmkD8Wc8",
+      "topic": "高配当",
+      "category": "sector",
       "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: ナスダック"
+      "summary": "キーワード: 高配当"
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/21【日本株稼ぎ時や‼あの銘柄にチャンス‼】日経平均956円急騰。キオクシア自社株買いどこ行った⁉バリュー株も大幅高！ドル円161円。米国株、ナスダック、",
-      "video_url": "https://www.youtube.com/watch?v=mQSTuQ73KIE",
-      "topic": "ドル円",
-      "category": "macro",
+      "channel": "株リアルライブ",
+      "video_title": "キオクシアが逆行高、その理由。三菱重工が、７日続伸。半導体、下げ止るか？　2026年１２月２３日（水）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ",
+      "video_url": "https://www.youtube.com/watch?v=LxmWuJEzY10",
+      "topic": "半導体",
+      "category": "sector",
       "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: ドル円"
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "キオクシアが逆行高、その理由。三菱重工が、７日続伸。半導体、下げ止るか？　2026年１２月２３日（水）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ",
+      "video_url": "https://www.youtube.com/watch?v=LxmWuJEzY10",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
     },
     {
       "source": "youtube",
@@ -151,58 +206,14 @@
     },
     {
       "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "【重要】OpenAIが社内実験停止。三井住友信託銀行が暗証番号を漏洩！。2026年１２月２２日（火）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情",
-      "video_url": "https://www.youtube.com/watch?v=Zj9uoy10iO4",
-      "topic": "高配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "【重要】OpenAIが社内実験停止。三井住友信託銀行が暗証番号を漏洩！。2026年１２月２２日（火）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情",
-      "video_url": "https://www.youtube.com/watch?v=Zj9uoy10iO4",
+      "channel": "トレードラボ",
+      "video_title": "高利回り＆好業績がほぼ確実なのに売られ過ぎている地方銀行株３選",
+      "video_url": "https://www.youtube.com/watch?v=eXIotW6nUpY",
       "topic": "銀行",
       "category": "sector",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: 銀行"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
-      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
-      "topic": "高配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
-      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
-      "topic": "決算",
-      "category": "event",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 決算"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "政府が防衛産業基盤戦略。防衛関連急騰。衛星関連急騰。エムスリー急落。ＧＭＯインターネット悪決算。～あす上がる株　2026年１２月２２日（火）に上がる銘柄。最新の",
-      "video_url": "https://www.youtube.com/watch?v=suQ8RHqk36A",
-      "topic": "防衛",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 防衛"
     },
     {
       "source": "youtube",
@@ -240,7 +251,7 @@
     {
       "source": "youtube",
       "channel": "たばたの投資ch",
-      "video_title": "NVIDIAをS＆Pが格下げ　スペースXがロケット「完全回収」",
+      "video_title": "NVIDIAをS&amp;Pが格下げ　スペースXがロケット「完全回収」",
       "video_url": "https://www.youtube.com/watch?v=Ods0Ak4Xk6A",
       "topic": "NVIDIA",
       "category": "stock",
@@ -262,23 +273,23 @@
     {
       "source": "youtube",
       "channel": "STOCKVOICE",
-      "video_title": "タカ派順は FRB＞日銀＞ECB ドル独り勝ちが続く【WORLD MARKETZ】山中康司さん／アセンダント  2026/12/22",
-      "video_url": "https://www.youtube.com/watch?v=mZZN-ybcJq8",
-      "topic": "FRB",
-      "category": "macro",
+      "video_title": "配当落ち・株式分割で かぶオプ はどうなる？【本日のデリバティブ】 12月23日 光世証券 樋爪功次さん",
+      "video_url": "https://www.youtube.com/watch?v=rSAH6ZxdzOE",
+      "topic": "配当",
+      "category": "sector",
       "sentiment": "neutral",
       "confidence": 0.4,
-      "summary": "キーワード: FRB"
+      "summary": "キーワード: 配当"
     }
   ],
   "summary": {
     "by_channel": {
       "Sho's投資情報局": {
-        "bull": 3,
-        "bear": 8
+        "bull": 0,
+        "bear": 12
       },
       "株リアルライブ": {
-        "bull": 7,
+        "bull": 6,
         "bear": 0
       },
       "ひげづら株ちゃんねる": {
@@ -319,11 +330,11 @@
         ]
       },
       "半導体": {
-        "count": 3,
+        "count": 5,
         "sentiment": "bearish",
         "sources": [
-          "Sho's投資情報局",
-          "株リアルライブ"
+          "株リアルライブ",
+          "Sho's投資情報局"
         ]
       },
       "ナスダック": {
@@ -334,17 +345,17 @@
         ]
       },
       "円安": {
-        "count": 2,
+        "count": 3,
         "sentiment": "bearish",
         "sources": [
           "Sho's投資情報局"
         ]
       },
-      "ドル円": {
+      "信越化学": {
         "count": 1,
         "sentiment": "bullish",
         "sources": [
-          "Sho's投資情報局"
+          "株リアルライブ"
         ]
       },
       "高配当": {
@@ -359,23 +370,8 @@
         "sentiment": "neutral",
         "sources": [
           "つばめ投資顧問",
-          "優待ライダー",
-          "株リアルライブ",
-          "トレードラボ"
-        ]
-      },
-      "決算": {
-        "count": 1,
-        "sentiment": "bullish",
-        "sources": [
-          "株リアルライブ"
-        ]
-      },
-      "防衛": {
-        "count": 1,
-        "sentiment": "bullish",
-        "sources": [
-          "株リアルライブ"
+          "トレードラボ",
+          "優待ライダー"
         ]
       },
       "不動産": {
@@ -392,7 +388,7 @@
           "たばたの投資ch"
         ]
       },
-      "FRB": {
+      "配当": {
         "count": 1,
         "sentiment": "neutral",
         "sources": [
@@ -401,18 +397,16 @@
       }
     },
     "hot_words": [
+      "半導体",
       "銀行",
       "日経平均",
-      "半導体",
       "ナスダック",
-      "高配当",
       "円安",
-      "ドル円",
-      "決算",
-      "防衛",
+      "高配当",
+      "信越化学",
       "不動産",
       "NVIDIA",
-      "FRB"
+      "配当"
     ]
   }
 }
