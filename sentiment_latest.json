@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "mode": "keywords",
   "macro": [
     {
@@ -21,6 +21,13 @@
       "size": "lg",
       "mood": "fear",
       "count": 3,
+      "sources": 1
+    },
+    {
+      "word": "日経",
+      "size": "sm",
+      "mood": "greed",
+      "count": 1,
       "sources": 1
     }
   ],
@@ -52,13 +59,6 @@
       "mood": "calm",
       "count": 1,
       "sources": 1
-    },
-    {
-      "word": "配当",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
     }
   ],
   "retail": [
@@ -70,7 +70,7 @@
       "sources": 1
     },
     {
-      "word": "NVIDIA",
+      "word": "トヨタ",
       "size": "sm",
       "mood": "calm",
       "count": 1,
