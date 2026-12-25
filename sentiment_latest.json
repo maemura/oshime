@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "mode": "keywords",
   "macro": [
     {
@@ -78,13 +78,6 @@
     },
     {
       "word": "トヨタ",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
-    },
-    {
-      "word": "NVIDIA",
       "size": "sm",
       "mood": "calm",
       "count": 1,

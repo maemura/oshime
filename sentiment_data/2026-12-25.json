@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-25",
+  "collected_at": "2026-12-25 01:28",
+  "mode": "keywords",
+  "channels_checked": 9,
+  "videos_processed": 25,
+  "entry_count": 22,
+  "entries": [
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
+      "video_url": "https://www.youtube.com/watch?v=s9YS0AtCucY",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
+      "video_url": "https://www.youtube.com/watch?v=s9YS0AtCucY",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
+      "video_url": "https://www.youtube.com/watch?v=s9YS0AtCucY",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
+      "video_url": "https://www.youtube.com/watch?v=s9YS0AtCucY",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
+      "video_url": "https://www.youtube.com/watch?v=kpIWYRVkOKM",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
+      "video_url": "https://www.youtube.com/watch?v=kpIWYRVkOKM",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
+      "video_url": "https://www.youtube.com/watch?v=kpIWYRVkOKM",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
+      "video_url": "https://www.youtube.com/watch?v=kpIWYRVkOKM",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/23【日本株異常事態‼AI半導体株が輸出規制で急落再開。キオクシア軟調。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=x-mwgUBlQo0",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/23【日本株異常事態‼AI半導体株が輸出規制で急落再開。キオクシア軟調。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=x-mwgUBlQo0",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/23【日本株異常事態‼AI半導体株が輸出規制で急落再開。キオクシア軟調。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=x-mwgUBlQo0",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/23【日本株異常事態‼AI半導体株が輸出規制で急落再開。キオクシア軟調。日経平均816円安でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイ",
+      "video_url": "https://www.youtube.com/watch?v=x-mwgUBlQo0",
+      "topic": "円安",
+      "category": "macro",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 円安"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "日産-ホンダ統合協議。小林製薬、買収NSSK11%。出た！配当利回り8.1%！１日で株価1/3。～あす上がる株　2026年１２月２５日（金）に上がる銘柄。最新の",
+      "video_url": "https://www.youtube.com/watch?v=xYLdND-dk_s",
+      "topic": "配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "日産自動車が急騰！、ホンダとの協議再開。前場で株価1/3に急落中！　2026年１２月２４日（木）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
+      "video_url": "https://www.youtube.com/watch?v=xaaCCc5_eV8",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "信越化学罰金125億円。キオクシア逆行高の理由。エスコン上方修正。ＪＣＲファーマ３３億円提携。～あす上がる株　2026年１２月２４日（木）に上がる銘柄。最新の日",
+      "video_url": "https://www.youtube.com/watch?v=fYcnmkD8Wc8",
+      "topic": "信越化学",
+      "category": "stock",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 信越化学"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
+      "video_title": "信越化学罰金125億円。キオクシア逆行高の理由。エスコン上方修正。ＪＣＲファーマ３３億円提携。～あす上がる株　2026年１２月２４日（木）に上がる銘柄。最新の日",
+      "video_url": "https://www.youtube.com/watch?v=fYcnmkD8Wc8",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "高利回り＆好業績がほぼ確実なのに売られ過ぎている地方銀行株３選",
+      "video_url": "https://www.youtube.com/watch?v=eXIotW6nUpY",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    },
+    {
+      "source": "youtube",
+      "channel": "トレードラボ",
+      "video_title": "「利上げ＝銀行株高」の神話が崩壊、もう銀行株は終りなのか？#shorts",
+      "video_url": "https://www.youtube.com/watch?v=wC4tER0NK-A",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "日産自動車爆上げ！トヨタと提携か！？優待クリスマスも",
+      "video_url": "https://www.youtube.com/watch?v=-007voWzNvs",
+      "topic": "トヨタ",
+      "category": "stock",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: トヨタ"
+    },
+    {
+      "source": "youtube",
+      "channel": "つばめ投資顧問",
+      "video_title": "積水ハウスは今が買い場か？ 決算後に売られた理由と高配当の持続力",
+      "video_url": "https://www.youtube.com/watch?v=bogFcf8jghc",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "つばめ投資顧問",
+      "video_title": "積水ハウスは今が買い場か？ 決算後に売られた理由と高配当の持続力",
+      "video_url": "https://www.youtube.com/watch?v=bogFcf8jghc",
+      "topic": "決算",
+      "category": "event",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 決算"
+    },
+    {
+      "source": "youtube",
+      "channel": "つばめ投資顧問",
+      "video_title": "楽天銀行 34％下落 買い時？",
+      "video_url": "https://www.youtube.com/watch?v=IPUY2iz1YMM",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
+    }
+  ],
+  "summary": {
+    "by_channel": {
+      "Sho's投資情報局": {
+        "bull": 0,
+        "bear": 4
+      },
+      "株リアルライブ": {
+        "bull": 4,
+        "bear": 0
+      },
+      "ひげづら株ちゃんねる": {
+        "bull": 0,
+        "bear": 0
+      },
+      "トレードラボ": {
+        "bull": 0,
+        "bear": 0
+      },
+      "ばっちゃまの投資チャンネル": {
+        "bull": 0,
+        "bear": 0
+      },
+      "優待ライダー": {
+        "bull": 0,
+        "bear": 0
+      },
+      "たばたの投資ch": {
+        "bull": 0,
+        "bear": 0
+      },
+      "つばめ投資顧問": {
+        "bull": 2,
+        "bear": 0
+      },
+      "STOCKVOICE": {
+        "bull": 0,
+        "bear": 0
+      }
+    },
+    "by_topic": {
+      "日経平均": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "半導体": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "ナスダック": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "ドル円": {
+        "count": 2,
+        "sentiment": "neutral",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "円安": {
+        "count": 1,
+        "sentiment": "bearish",
+        "sources": [
+          "Sho's投資情報局"
+        ]
+      },
+      "配当": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "高配当": {
+        "count": 3,
+        "sentiment": "bullish",
+        "sources": [
+          "つばめ投資顧問",
+          "株リアルライブ"
+        ]
+      },
+      "信越化学": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "株リアルライブ"
+        ]
+      },
+      "銀行": {
+        "count": 3,
+        "sentiment": "neutral",
+        "sources": [
+          "つばめ投資顧問",
+          "トレードラボ"
+        ]
+      },
+      "トヨタ": {
+        "count": 1,
+        "sentiment": "neutral",
+        "sources": [
+          "優待ライダー"
+        ]
+      },
+      "決算": {
+        "count": 1,
+        "sentiment": "bullish",
+        "sources": [
+          "つばめ投資顧問"
+        ]
+      }
+    },
+    "hot_words": [
+      "日経平均",
+      "半導体",
+      "ナスダック",
+      "高配当",
+      "銀行",
+      "ドル円",
+      "円安",
+      "配当",
+      "信越化学",
+      "トヨタ",
+      "決算"
+    ]
+  }
+}
