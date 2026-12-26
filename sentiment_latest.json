@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "mode": "keywords",
   "macro": [
     {
@@ -56,7 +56,7 @@
     {
       "word": "不動産",
       "size": "sm",
-      "mood": "calm",
+      "mood": "fear",
       "count": 1,
       "sources": 1
     },
