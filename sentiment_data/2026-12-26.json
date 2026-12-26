@@ -1,14 +1,102 @@
 {
   "date": "2026-12-26",
-  "collected_at": "2026-12-26 01:25",
+  "collected_at": "2026-12-26 15:47",
   "mode": "keywords",
   "channels_checked": 9,
-  "videos_processed": 24,
-  "entry_count": 22,
+  "videos_processed": 25,
+  "entry_count": 27,
   "entries": [
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
+      "video_title": "12/27【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
+      "video_url": "https://www.youtube.com/watch?v=7Vf5HySpF5E",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/27【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
+      "video_url": "https://www.youtube.com/watch?v=7Vf5HySpF5E",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/27【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
+      "video_url": "https://www.youtube.com/watch?v=7Vf5HySpF5E",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/27【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
+      "video_url": "https://www.youtube.com/watch?v=7Vf5HySpF5E",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
+      "video_url": "https://www.youtube.com/watch?v=iRXGP3u8RaE",
+      "topic": "日経平均",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 日経平均"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
+      "video_url": "https://www.youtube.com/watch?v=iRXGP3u8RaE",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
+      "video_url": "https://www.youtube.com/watch?v=iRXGP3u8RaE",
+      "topic": "ナスダック",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ナスダック"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "12/26【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
+      "video_url": "https://www.youtube.com/watch?v=iRXGP3u8RaE",
+      "topic": "ドル円",
+      "category": "macro",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: ドル円"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
       "video_title": "12/25【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
       "video_url": "https://www.youtube.com/watch?v=m_K3oJEsJ-k",
       "topic": "日経平均",
@@ -52,91 +140,14 @@
     },
     {
       "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
-      "video_url": "https://www.youtube.com/watch?v=s9YS0AtCucY",
-      "topic": "日経平均",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: 日経平均"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
-      "video_url": "https://www.youtube.com/watch?v=s9YS0AtCucY",
-      "topic": "半導体",
+      "channel": "株リアルライブ",
+      "video_title": "1月高配当株。損する銘柄、儲かる銘柄。12月26日:土曜版～あす上がる株。最新の日本株情報。高配当株の株価やデイトレ情報",
+      "video_url": "https://www.youtube.com/watch?v=V4eut7z3QIM",
+      "topic": "高配当",
       "category": "sector",
-      "sentiment": "neutral",
+      "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: 半導体"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
-      "video_url": "https://www.youtube.com/watch?v=s9YS0AtCucY",
-      "topic": "ナスダック",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: ナスダック"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
-      "video_url": "https://www.youtube.com/watch?v=s9YS0AtCucY",
-      "topic": "ドル円",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: ドル円"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
-      "video_url": "https://www.youtube.com/watch?v=kpIWYRVkOKM",
-      "topic": "日経平均",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: 日経平均"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
-      "video_url": "https://www.youtube.com/watch?v=kpIWYRVkOKM",
-      "topic": "半導体",
-      "category": "sector",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: 半導体"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
-      "video_url": "https://www.youtube.com/watch?v=kpIWYRVkOKM",
-      "topic": "ナスダック",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: ナスダック"
-    },
-    {
-      "source": "youtube",
-      "channel": "Sho's投資情報局",
-      "video_title": "12/24【日本株稼ぎ時や‼︎】半導体株投げ売りでキオクシア助からない⁉︎日経平均上昇でバリュー株に資金流入。ドル円１６１円、米国株、ナスダック、ハイテク株上昇",
-      "video_url": "https://www.youtube.com/watch?v=kpIWYRVkOKM",
-      "topic": "ドル円",
-      "category": "macro",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: ドル円"
+      "summary": "キーワード: 高配当"
     },
     {
       "source": "youtube",
@@ -162,14 +173,14 @@
     },
     {
       "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "日産-ホンダ統合協議。小林製薬、買収NSSK11%。出た！配当利回り8.1%！１日で株価1/3。～あす上がる株　2026年１２月２５日（金）に上がる銘柄。最新の",
-      "video_url": "https://www.youtube.com/watch?v=xYLdND-dk_s",
-      "topic": "配当",
+      "channel": "トレードラボ",
+      "video_title": "高利回り＆好業績がほぼ確実なのに売られ過ぎている地方銀行株３選#shorts",
+      "video_url": "https://www.youtube.com/watch?v=cyagZHUiv2w",
+      "topic": "銀行",
       "category": "sector",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
-      "summary": "キーワード: 配当"
+      "summary": "キーワード: 銀行"
     },
     {
       "source": "youtube",
@@ -196,6 +207,28 @@
     {
       "source": "youtube",
       "channel": "優待ライダー",
+      "video_title": "不動産が復活！安値圏を狙う厳選高配当１０銘柄",
+      "video_url": "https://www.youtube.com/watch?v=p5OwkYapF3w",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
+      "video_title": "不動産が復活！安値圏を狙う厳選高配当１０銘柄",
+      "video_url": "https://www.youtube.com/watch?v=p5OwkYapF3w",
+      "topic": "不動産",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 不動産"
+    },
+    {
+      "source": "youtube",
+      "channel": "優待ライダー",
       "video_title": "日産自動車爆上げ！トヨタと提携か！？優待クリスマスも",
       "video_url": "https://www.youtube.com/watch?v=-007voWzNvs",
       "topic": "トヨタ",
@@ -207,6 +240,17 @@
     {
       "source": "youtube",
       "channel": "たばたの投資ch",
+      "video_title": "株初心者が半導体ETFで大損...損切りすべきなのか？？",
+      "video_url": "https://www.youtube.com/watch?v=N_QDevjtkbE",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "bearish",
+      "confidence": 0.4,
+      "summary": "キーワード: 半導体"
+    },
+    {
+      "source": "youtube",
+      "channel": "たばたの投資ch",
       "video_title": "住友不動産はまだ伸びる！？お前が買ったところが天井だよ",
       "video_url": "https://www.youtube.com/watch?v=amUrrq-9o8M",
       "topic": "不動産",
@@ -214,6 +258,17 @@
       "sentiment": "bearish",
       "confidence": 0.4,
       "summary": "キーワード: 不動産"
+    },
+    {
+      "source": "youtube",
+      "channel": "つばめ投資顧問",
+      "video_title": "三菱UFJは今が買い時か？ 利上げでも銀行株が下落する理由と狙いたい株価水準",
+      "video_url": "https://www.youtube.com/watch?v=yBQIj8DRLEo",
+      "topic": "銀行",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: 銀行"
     },
     {
       "source": "youtube",
@@ -252,11 +307,15 @@
   "summary": {
     "by_channel": {
       "Sho's投資情報局": {
-        "bull": 0,
+        "bull": 8,
         "bear": 0
       },
       "株リアルライブ": {
         "bull": 3,
+        "bear": 0
+      },
+      "ひげづら株ちゃんねる": {
+        "bull": 0,
         "bear": 0
       },
       "トレードラボ": {
@@ -268,12 +327,12 @@
         "bear": 0
       },
       "優待ライダー": {
-        "bull": 0,
+        "bull": 2,
         "bear": 0
       },
       "たばたの投資ch": {
         "bull": 0,
-        "bear": 1
+        "bear": 2
       },
       "つばめ投資顧問": {
         "bull": 2,
@@ -287,54 +346,58 @@
     "by_topic": {
       "日経平均": {
         "count": 4,
-        "sentiment": "neutral",
+        "sentiment": "bullish",
         "sources": [
           "STOCKVOICE",
           "Sho's投資情報局"
         ]
       },
       "半導体": {
-        "count": 3,
-        "sentiment": "neutral",
+        "count": 4,
+        "sentiment": "bullish",
         "sources": [
-          "Sho's投資情報局"
+          "Sho's投資情報局",
+          "たばたの投資ch"
         ]
       },
       "ナスダック": {
         "count": 3,
-        "sentiment": "neutral",
+        "sentiment": "bullish",
         "sources": [
           "Sho's投資情報局"
         ]
       },
       "ドル円": {
         "count": 3,
-        "sentiment": "neutral",
+        "sentiment": "bullish",
         "sources": [
           "Sho's投資情報局"
         ]
       },
       "高配当": {
-        "count": 4,
+        "count": 6,
         "sentiment": "bullish",
         "sources": [
           "株リアルライブ",
           "トレードラボ",
-          "つばめ投資顧問"
-        ]
-      },
-      "配当": {
-        "count": 1,
-        "sentiment": "bullish",
-        "sources": [
-          "株リアルライブ"
+          "つばめ投資顧問",
+          "優待ライダー"
         ]
       },
       "銀行": {
-        "count": 1,
+        "count": 3,
         "sentiment": "neutral",
         "sources": [
-          "トレードラボ"
+          "トレードラボ",
+          "つばめ投資顧問"
+        ]
+      },
+      "不動産": {
+        "count": 2,
+        "sentiment": "bullish",
+        "sources": [
+          "たばたの投資ch",
+          "優待ライダー"
         ]
       },
       "トヨタ": {
@@ -342,13 +405,6 @@
         "sentiment": "neutral",
         "sources": [
           "優待ライダー"
-        ]
-      },
-      "不動産": {
-        "count": 1,
-        "sentiment": "bearish",
-        "sources": [
-          "たばたの投資ch"
         ]
       },
       "決算": {
@@ -360,15 +416,14 @@
       }
     },
     "hot_words": [
-      "日経平均",
       "高配当",
+      "日経平均",
       "半導体",
       "ナスダック",
       "ドル円",
-      "配当",
       "銀行",
-      "トヨタ",
       "不動産",
+      "トヨタ",
       "決算"
     ]
   }
