@@ -1,10 +1,10 @@
 {
   "date": "2026-12-27",
-  "collected_at": "2026-12-27 00:57",
+  "collected_at": "2026-12-27 16:24",
   "mode": "keywords",
   "channels_checked": 9,
   "videos_processed": 25,
-  "entry_count": 26,
+  "entry_count": 22,
   "entries": [
     {
       "source": "youtube",
@@ -141,6 +141,17 @@
     {
       "source": "youtube",
       "channel": "株リアルライブ",
+      "video_title": "年末デイトレ用８銘柄。ニチレイを買収。あす権利最終日！あす急落しそうな銘柄。あす急騰しそうな銘柄。12月27日:日曜版。～あす上がる株。最新の日本株情報。高配当",
+      "video_url": "https://www.youtube.com/watch?v=XCquLitlQoM",
+      "topic": "高配当",
+      "category": "sector",
+      "sentiment": "bullish",
+      "confidence": 0.4,
+      "summary": "キーワード: 高配当"
+    },
+    {
+      "source": "youtube",
+      "channel": "株リアルライブ",
       "video_title": "1月高配当株。損する銘柄、儲かる銘柄。12月26日:土曜版～あす上がる株。最新の日本株情報。高配当株の株価やデイトレ情報",
       "video_url": "https://www.youtube.com/watch?v=V4eut7z3QIM",
       "topic": "高配当",
@@ -154,17 +165,6 @@
       "channel": "株リアルライブ",
       "video_title": "不動テトラがTOB。初配で利回り：6.1%！三協立山上方。ヤーマン上方。レアアースで関連が上下。～あす上がる株　2026年１２月２８日（月）に上がる銘柄。最新の",
       "video_url": "https://www.youtube.com/watch?v=bkAMxmHMdr8",
-      "topic": "高配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "PQC急騰。小林製薬S高。レアアース急騰。　2026年１２月２５日（金）～明日上がる株。最新の日本株情報。高配当株の株価やデイトレ情報～",
-      "video_url": "https://www.youtube.com/watch?v=fduyfZBU3T4",
       "topic": "高配当",
       "category": "sector",
       "sentiment": "bullish",
@@ -195,14 +195,14 @@
     },
     {
       "source": "youtube",
-      "channel": "トレードラボ",
-      "video_title": "高利回り＆好業績がほぼ確実なのに売られ過ぎている地方銀行株３選",
-      "video_url": "https://www.youtube.com/watch?v=eXIotW6nUpY",
-      "topic": "銀行",
+      "channel": "優待ライダー",
+      "video_title": "期末一括安値！最後に狙う、12月注目高配当",
+      "video_url": "https://www.youtube.com/watch?v=p-XZy7NjSf8",
+      "topic": "高配当",
       "category": "sector",
-      "sentiment": "neutral",
+      "sentiment": "bullish",
       "confidence": 0.4,
-      "summary": "キーワード: 銀行"
+      "summary": "キーワード: 高配当"
     },
     {
       "source": "youtube",
@@ -228,28 +228,6 @@
     },
     {
       "source": "youtube",
-      "channel": "優待ライダー",
-      "video_title": "日産自動車爆上げ！トヨタと提携か！？優待クリスマスも",
-      "video_url": "https://www.youtube.com/watch?v=-007voWzNvs",
-      "topic": "トヨタ",
-      "category": "stock",
-      "sentiment": "neutral",
-      "confidence": 0.4,
-      "summary": "キーワード: トヨタ"
-    },
-    {
-      "source": "youtube",
-      "channel": "たばたの投資ch",
-      "video_title": "株初心者が半導体ETFで大損...損切りすべきなのか？？",
-      "video_url": "https://www.youtube.com/watch?v=N_QDevjtkbE",
-      "topic": "半導体",
-      "category": "sector",
-      "sentiment": "bearish",
-      "confidence": 0.4,
-      "summary": "キーワード: 半導体"
-    },
-    {
-      "source": "youtube",
       "channel": "つばめ投資顧問",
       "video_title": "三菱UFJは今が買い時か？ 利上げでも銀行株が下落する理由と狙いたい株価水準",
       "video_url": "https://www.youtube.com/watch?v=yBQIj8DRLEo",
@@ -258,28 +236,6 @@
       "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: 銀行"
-    },
-    {
-      "source": "youtube",
-      "channel": "つばめ投資顧問",
-      "video_title": "積水ハウスは今が買い場か？ 決算後に売られた理由と高配当の持続力",
-      "video_url": "https://www.youtube.com/watch?v=bogFcf8jghc",
-      "topic": "高配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
-      "channel": "つばめ投資顧問",
-      "video_title": "積水ハウスは今が買い場か？ 決算後に売られた理由と高配当の持続力",
-      "video_url": "https://www.youtube.com/watch?v=bogFcf8jghc",
-      "topic": "決算",
-      "category": "event",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 決算"
     },
     {
       "source": "youtube",
@@ -316,15 +272,15 @@
         "bear": 0
       },
       "優待ライダー": {
-        "bull": 2,
+        "bull": 3,
         "bear": 0
       },
       "たばたの投資ch": {
         "bull": 0,
-        "bear": 1
+        "bear": 0
       },
       "つばめ投資顧問": {
-        "bull": 2,
+        "bull": 0,
         "bear": 0
       },
       "STOCKVOICE": {
@@ -342,10 +298,9 @@
         ]
       },
       "半導体": {
-        "count": 4,
+        "count": 3,
         "sentiment": "bullish",
         "sources": [
-          "たばたの投資ch",
           "Sho's投資情報局"
         ]
       },
@@ -369,16 +324,15 @@
         "sources": [
           "トレードラボ",
           "優待ライダー",
-          "つばめ投資顧問",
           "株リアルライブ"
         ]
       },
       "銀行": {
-        "count": 3,
+        "count": 2,
         "sentiment": "neutral",
         "sources": [
-          "つばめ投資顧問",
-          "トレードラボ"
+          "トレードラボ",
+          "つばめ投資顧問"
         ]
       },
       "不動産": {
@@ -386,20 +340,6 @@
         "sentiment": "bullish",
         "sources": [
           "優待ライダー"
-        ]
-      },
-      "トヨタ": {
-        "count": 1,
-        "sentiment": "neutral",
-        "sources": [
-          "優待ライダー"
-        ]
-      },
-      "決算": {
-        "count": 1,
-        "sentiment": "bullish",
-        "sources": [
-          "つばめ投資顧問"
         ]
       }
     },
@@ -410,9 +350,7 @@
       "ナスダック",
       "ドル円",
       "銀行",
-      "不動産",
-      "トヨタ",
-      "決算"
+      "不動産"
     ]
   }
 }

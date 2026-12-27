@@ -30,20 +30,20 @@
       "size": "xl",
       "mood": "greed",
       "count": 6,
-      "sources": 4
+      "sources": 3
     },
     {
       "word": "半導体",
       "size": "lg",
       "mood": "greed",
-      "count": 4,
-      "sources": 2
+      "count": 3,
+      "sources": 1
     },
     {
       "word": "銀行",
-      "size": "lg",
+      "size": "md",
       "mood": "calm",
-      "count": 3,
+      "count": 2,
       "sources": 2
     },
     {
@@ -52,22 +52,7 @@
       "mood": "greed",
       "count": 1,
       "sources": 1
-    },
-    {
-      "word": "決算",
-      "size": "sm",
-      "mood": "greed",
-      "count": 1,
-      "sources": 1
     }
   ],
-  "retail": [
-    {
-      "word": "トヨタ",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
-    }
-  ]
+  "retail": []
 }
