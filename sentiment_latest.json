@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "mode": "keywords",
   "macro": [
     {
       "word": "日経平均",
       "size": "lg",
       "mood": "greed",
-      "count": 4,
-      "sources": 2
+      "count": 3,
+      "sources": 1
     },
     {
       "word": "ナスダック",
@@ -22,6 +22,13 @@
       "mood": "greed",
       "count": 3,
       "sources": 1
+    },
+    {
+      "word": "トランプ",
+      "size": "sm",
+      "mood": "calm",
+      "count": 1,
+      "sources": 1
     }
   ],
   "institutional": [
@@ -34,10 +41,10 @@
     },
     {
       "word": "半導体",
-      "size": "lg",
+      "size": "xl",
       "mood": "greed",
-      "count": 3,
-      "sources": 1
+      "count": 5,
+      "sources": 3
     },
     {
       "word": "銀行",
