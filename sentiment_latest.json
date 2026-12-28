@@ -3,6 +3,13 @@
   "mode": "keywords",
   "macro": [
     {
+      "word": "ドル円",
+      "size": "lg",
+      "mood": "greed",
+      "count": 4,
+      "sources": 2
+    },
+    {
       "word": "日経平均",
       "size": "lg",
       "mood": "greed",
@@ -11,16 +18,9 @@
     },
     {
       "word": "ナスダック",
-      "size": "lg",
+      "size": "md",
       "mood": "greed",
-      "count": 3,
-      "sources": 1
-    },
-    {
-      "word": "ドル円",
-      "size": "lg",
-      "mood": "greed",
-      "count": 3,
+      "count": 2,
       "sources": 1
     },
     {
@@ -33,25 +33,32 @@
   ],
   "institutional": [
     {
-      "word": "高配当",
-      "size": "xl",
-      "mood": "greed",
-      "count": 6,
-      "sources": 3
-    },
-    {
       "word": "半導体",
       "size": "xl",
       "mood": "greed",
       "count": 5,
-      "sources": 3
+      "sources": 2
+    },
+    {
+      "word": "高配当",
+      "size": "xl",
+      "mood": "greed",
+      "count": 5,
+      "sources": 2
     },
     {
       "word": "銀行",
-      "size": "md",
+      "size": "lg",
       "mood": "calm",
-      "count": 2,
-      "sources": 2
+      "count": 3,
+      "sources": 3
+    },
+    {
+      "word": "決算",
+      "size": "sm",
+      "mood": "fear",
+      "count": 1,
+      "sources": 1
     },
     {
       "word": "不動産",
