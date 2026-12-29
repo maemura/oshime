@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "mode": "keywords",
   "macro": [
     {
-      "word": "ドル円",
+      "word": "日経平均",
       "size": "lg",
       "mood": "greed",
-      "count": 4,
-      "sources": 2
+      "count": 3,
+      "sources": 1
     },
     {
-      "word": "日経平均",
+      "word": "ドル円",
       "size": "lg",
       "mood": "greed",
       "count": 3,
@@ -22,23 +22,9 @@
       "mood": "greed",
       "count": 2,
       "sources": 1
-    },
-    {
-      "word": "トランプ",
-      "size": "sm",
-      "mood": "calm",
-      "count": 1,
-      "sources": 1
     }
   ],
   "institutional": [
-    {
-      "word": "半導体",
-      "size": "xl",
-      "mood": "greed",
-      "count": 5,
-      "sources": 2
-    },
     {
       "word": "高配当",
       "size": "xl",
@@ -47,11 +33,18 @@
       "sources": 2
     },
     {
-      "word": "銀行",
+      "word": "半導体",
       "size": "lg",
+      "mood": "greed",
+      "count": 4,
+      "sources": 2
+    },
+    {
+      "word": "銀行",
+      "size": "md",
       "mood": "calm",
-      "count": 3,
-      "sources": 3
+      "count": 2,
+      "sources": 2
     },
     {
       "word": "決算",
@@ -68,5 +61,13 @@
       "sources": 1
     }
   ],
-  "retail": []
+  "retail": [
+    {
+      "word": "NVIDIA",
+      "size": "sm",
+      "mood": "calm",
+      "count": 1,
+      "sources": 1
+    }
+  ]
 }
