@@ -3,6 +3,13 @@
   "mode": "keywords",
   "macro": [
     {
+      "word": "ドル円",
+      "size": "lg",
+      "mood": "greed",
+      "count": 4,
+      "sources": 2
+    },
+    {
       "word": "日経平均",
       "size": "lg",
       "mood": "greed",
@@ -10,17 +17,10 @@
       "sources": 1
     },
     {
-      "word": "ドル円",
+      "word": "ナスダック",
       "size": "lg",
       "mood": "greed",
       "count": 3,
-      "sources": 1
-    },
-    {
-      "word": "ナスダック",
-      "size": "md",
-      "mood": "greed",
-      "count": 2,
       "sources": 1
     }
   ],
@@ -40,13 +40,6 @@
       "sources": 1
     },
     {
-      "word": "決算",
-      "size": "md",
-      "mood": "fear",
-      "count": 2,
-      "sources": 2
-    },
-    {
       "word": "防衛",
       "size": "sm",
       "mood": "greed",
@@ -54,9 +47,9 @@
       "sources": 1
     },
     {
-      "word": "銀行",
+      "word": "決算",
       "size": "sm",
-      "mood": "calm",
+      "mood": "fear",
       "count": 1,
       "sources": 1
     }
