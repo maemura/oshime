@@ -1,104 +1,126 @@
 {
   "date": "2026-12-31",
-  "collected_at": "2026-12-31 01:46",
+  "collected_at": "2026-12-31 17:23",
   "mode": "keywords",
   "channels_checked": 9,
   "videos_processed": 25,
-  "entry_count": 19,
+  "entry_count": 20,
   "entries": [
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通",
-      "video_url": "https://www.youtube.com/watch?v=R4WDwVOVmkk",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=XqigQ24DiF8",
       "topic": "日経平均",
       "category": "macro",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: 日経平均"
     },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通",
-      "video_url": "https://www.youtube.com/watch?v=R4WDwVOVmkk",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=XqigQ24DiF8",
       "topic": "半導体",
       "category": "sector",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: 半導体"
     },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通",
-      "video_url": "https://www.youtube.com/watch?v=R4WDwVOVmkk",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=XqigQ24DiF8",
+      "topic": "AI関連",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: AI関連"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=XqigQ24DiF8",
       "topic": "ナスダック",
       "category": "macro",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: ナスダック"
     },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通",
-      "video_url": "https://www.youtube.com/watch?v=R4WDwVOVmkk",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=XqigQ24DiF8",
       "topic": "ドル円",
       "category": "macro",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: ドル円"
     },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/29【日本株稼ぎ時や‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
-      "video_url": "https://www.youtube.com/watch?v=QWQF2OEuG0Y",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=GcGpTA1kbuo",
       "topic": "日経平均",
       "category": "macro",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: 日経平均"
     },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/29【日本株稼ぎ時や‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
-      "video_url": "https://www.youtube.com/watch?v=QWQF2OEuG0Y",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=GcGpTA1kbuo",
       "topic": "半導体",
       "category": "sector",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: 半導体"
     },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/29【日本株稼ぎ時や‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
-      "video_url": "https://www.youtube.com/watch?v=QWQF2OEuG0Y",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=GcGpTA1kbuo",
+      "topic": "AI関連",
+      "category": "sector",
+      "sentiment": "neutral",
+      "confidence": 0.4,
+      "summary": "キーワード: AI関連"
+    },
+    {
+      "source": "youtube",
+      "channel": "Sho's投資情報局",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=GcGpTA1kbuo",
       "topic": "ナスダック",
       "category": "macro",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: ナスダック"
     },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/29【日本株稼ぎ時や‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
-      "video_url": "https://www.youtube.com/watch?v=QWQF2OEuG0Y",
+      "video_title": "1/1【日本株、半導体株年明けどうなる⁉2026年相場まとめ】キオクシア急騰。日経平均続伸で非AI関連銘柄強い‼ドル円162円、米国株、ナスダック、ハイテク株下",
+      "video_url": "https://www.youtube.com/watch?v=GcGpTA1kbuo",
       "topic": "ドル円",
       "category": "macro",
-      "sentiment": "bullish",
+      "sentiment": "neutral",
       "confidence": 0.4,
       "summary": "キーワード: ドル円"
     },
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/28【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
-      "video_url": "https://www.youtube.com/watch?v=hcUBYbVVIcw",
+      "video_title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通",
+      "video_url": "https://www.youtube.com/watch?v=R4WDwVOVmkk",
       "topic": "日経平均",
       "category": "macro",
       "sentiment": "bullish",
@@ -108,8 +130,8 @@
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/28【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
-      "video_url": "https://www.youtube.com/watch?v=hcUBYbVVIcw",
+      "video_title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通",
+      "video_url": "https://www.youtube.com/watch?v=R4WDwVOVmkk",
       "topic": "半導体",
       "category": "sector",
       "sentiment": "bullish",
@@ -119,8 +141,8 @@
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/28【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
-      "video_url": "https://www.youtube.com/watch?v=hcUBYbVVIcw",
+      "video_title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通",
+      "video_url": "https://www.youtube.com/watch?v=R4WDwVOVmkk",
       "topic": "ナスダック",
       "category": "macro",
       "sentiment": "bullish",
@@ -130,8 +152,8 @@
     {
       "source": "youtube",
       "channel": "Sho's投資情報局",
-      "video_title": "12/28【日本株稼ぎ時や‼︎半導体株ついに買いか⁉】キオクシア急落で日経平均続落。バリュー株強いぞ‼ドル円１６１円、米国株、ナスダック、ハイテク株どうなる。仮",
-      "video_url": "https://www.youtube.com/watch?v=hcUBYbVVIcw",
+      "video_title": "12/30【日本株爆益‼︎半導体株ついに買いか‼】キオクシア上昇、日経平均続伸。バリュー株強いぞ‼ドル円162円、米国株、ナスダック、ハイテク株どうなる。仮想通",
+      "video_url": "https://www.youtube.com/watch?v=R4WDwVOVmkk",
       "topic": "ドル円",
       "category": "macro",
       "sentiment": "bullish",
@@ -173,17 +195,6 @@
     },
     {
       "source": "youtube",
-      "channel": "株リアルライブ",
-      "video_title": "オアシスがDCMに。アップルインタ不正会計疑義。オンコ４連S安。アップルインタ不正会計疑義。～あす上がる株　2026年１２月２９日（火）に上がる銘柄。最新の日本",
-      "video_url": "https://www.youtube.com/watch?v=GZVC1hQ1Ms4",
-      "topic": "高配当",
-      "category": "sector",
-      "sentiment": "bullish",
-      "confidence": 0.4,
-      "summary": "キーワード: 高配当"
-    },
-    {
-      "source": "youtube",
       "channel": "トレードラボ",
       "video_title": "利回り6％＋増配も狙える、2027年にNISAで買いたい高配当ETF2銘柄",
       "video_url": "https://www.youtube.com/watch?v=xUQg0rYAJ-k",
@@ -195,14 +206,14 @@
     },
     {
       "source": "youtube",
-      "channel": "優待ライダー",
-      "video_title": "良決算も急落！安値圏で旨味。三陽商会暴落も",
-      "video_url": "https://www.youtube.com/watch?v=2O9kFu8v40M",
-      "topic": "決算",
-      "category": "event",
-      "sentiment": "bearish",
+      "channel": "たばたの投資ch",
+      "video_title": "2027年の半導体株はどうなる？正直な見解を語ります!!",
+      "video_url": "https://www.youtube.com/watch?v=jIdTmoHmZQs",
+      "topic": "半導体",
+      "category": "sector",
+      "sentiment": "neutral",
       "confidence": 0.4,
-      "summary": "キーワード: 決算"
+      "summary": "キーワード: 半導体"
     },
     {
       "source": "youtube",
@@ -219,11 +230,11 @@
   "summary": {
     "by_channel": {
       "Sho's投資情報局": {
-        "bull": 12,
+        "bull": 4,
         "bear": 0
       },
       "株リアルライブ": {
-        "bull": 4,
+        "bull": 3,
         "bear": 0
       },
       "ひげづら株ちゃんねる": {
@@ -240,7 +251,7 @@
       },
       "優待ライダー": {
         "bull": 0,
-        "bear": 1
+        "bear": 0
       },
       "たばたの投資ch": {
         "bull": 0,
@@ -258,39 +269,47 @@
     "by_topic": {
       "日経平均": {
         "count": 3,
-        "sentiment": "bullish",
+        "sentiment": "neutral",
         "sources": [
           "Sho's投資情報局"
         ]
       },
       "半導体": {
-        "count": 3,
-        "sentiment": "bullish",
+        "count": 4,
+        "sentiment": "neutral",
+        "sources": [
+          "たばたの投資ch",
+          "Sho's投資情報局"
+        ]
+      },
+      "AI関連": {
+        "count": 2,
+        "sentiment": "neutral",
         "sources": [
           "Sho's投資情報局"
         ]
       },
       "ナスダック": {
         "count": 3,
-        "sentiment": "bullish",
+        "sentiment": "neutral",
         "sources": [
           "Sho's投資情報局"
         ]
       },
       "ドル円": {
         "count": 4,
-        "sentiment": "bullish",
+        "sentiment": "neutral",
         "sources": [
-          "Sho's投資情報局",
-          "STOCKVOICE"
+          "STOCKVOICE",
+          "Sho's投資情報局"
         ]
       },
       "高配当": {
-        "count": 4,
+        "count": 3,
         "sentiment": "bullish",
         "sources": [
-          "株リアルライブ",
-          "トレードラボ"
+          "トレードラボ",
+          "株リアルライブ"
         ]
       },
       "防衛": {
@@ -299,23 +318,16 @@
         "sources": [
           "株リアルライブ"
         ]
-      },
-      "決算": {
-        "count": 1,
-        "sentiment": "bearish",
-        "sources": [
-          "優待ライダー"
-        ]
       }
     },
     "hot_words": [
-      "ドル円",
-      "高配当",
-      "日経平均",
       "半導体",
+      "ドル円",
+      "日経平均",
       "ナスダック",
-      "防衛",
-      "決算"
+      "高配当",
+      "AI関連",
+      "防衛"
     ]
   }
 }
