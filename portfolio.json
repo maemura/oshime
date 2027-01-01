@@ -140,6 +140,13 @@
       "cash": 2178320,
       "positions_value": 8119740,
       "nikkei": 61060.0
+    },
+    {
+      "date": "2027-01-01",
+      "nav": 10298060,
+      "cash": 2178320,
+      "positions_value": 8119740,
+      "nikkei": 61060.0
     }
   ],
   "history": [
