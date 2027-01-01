@@ -1,5 +1,5 @@
 {
- "updated_at": "2026/12/31 23:57",
+ "updated_at": "2027/01/01 12:00",
  "total": 184,
  "stocks": [
   {
@@ -18145,14 +18145,14 @@
  "nikkei_price": 61060.0,
  "nikkei_1d_chg": 0.5,
  "nikkei_ma25": 59825.0,
- "nasdaq_1d_chg": -0.58,
- "vix": 18.1,
- "usdjpy": 162.77,
- "us10y": 5.17,
- "ny_dow": 49689.08,
- "ny_dow_1d_chg": -0.55,
- "sp500": 7295.7,
- "sp500_1d_chg": -0.49,
+ "nasdaq_1d_chg": -0.96,
+ "vix": 17.7,
+ "usdjpy": 162.43,
+ "us10y": 5.2,
+ "ny_dow": 49520.78,
+ "ny_dow_1d_chg": -0.88,
+ "sp500": 7265.61,
+ "sp500_1d_chg": -0.9,
  "geo_risk": 0,
  "rate_cut_flag": 0,
  "prev_buy_count": 0
